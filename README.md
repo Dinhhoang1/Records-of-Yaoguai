@@ -1,2 +1,2 @@
-# GameCki
+# Records of Yaoguai
 
