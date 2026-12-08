@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa28a47360f280140a75558041333fa5, type: 3}
+  m_Name: monster_chuotquy
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterDataSO
+  monsterId: monster_chuotquy
+  monsterName: "Chu\u1ED9t Qu\u1EF7"
+  faction: 2
+  tier: 2
+  role: 3
+  description: "Boss \u1EA2i 10 \u2014 L\xE3o y\xEAu \u0111\u1ED9i n\xF3n l\xE1 d\xF9ng
+    b\xF9a ch\xFA v\xE0 tr\u01B0\u1EE3ng g\u1ED7 g\u1ECDi \xE2m kh\xED."
+  sprite: {fileID: 21300000, guid: 67292a4196b29e0409867ff1a4c6b54c, type: 3}
+  battleScale: 1.58
+  baseHp: 2800
+  baseAtk: 265
+  baseDef: 100
+  baseSpd: 70
+  hpPerLevel: 420
+  atkPerLevel: 32
+  defPerLevel: 12
+  spdPerLevel: 0.45
+  normalSkillName: "Ph\xF9 Ch\xFA Tr\u01B0\u1EE3ng"
+  normalSkillDesc: "\u0110\xE1nh 1 m\u1EE5c ti\xEAu h\xE0ng sau g\xE2y 100% ATK."
+  rageSkillName: "\xC1m Ch\xFA B\xE1ch Qu\u1EF7"
+  rageSkillDesc: "G\xE2y 145% ATK to\xE0n \u0111\u1ED9i v\xE0 Tr\xFAng \u0110\u1ED9c
+    2 l\u01B0\u1EE3t."
+  rageMultiplier: 1.45
+  maxRage: 100
+  rageGainOnAttack: 50
+  normalSkill:
+    skillName: "Ph\xF9 Ch\xFA Tr\u01B0\u1EE3ng"
+    description: "\u0110\xE1nh 1 m\u1EE5c ti\xEAu h\xE0ng sau g\xE2y 100% ATK."
+    targetType: 1
+    damageMultiplier: 1
+    effectType: 0
+    effectChance: 0
+    effectDuration: 0
+    effectValue: 0
+  rageSkill:
+    skillName: "\xC1m Ch\xFA B\xE1ch Qu\u1EF7"
+    description: "G\xE2y 145% ATK to\xE0n \u0111\u1ED9i v\xE0 Tr\xFAng \u0110\u1ED9c
+      2 l\u01B0\u1EE3t."
+    targetType: 5
+    damageMultiplier: 1.45
+    effectType: 4
+    effectChance: 0.75
+    effectDuration: 2
+    effectValue: 0.3

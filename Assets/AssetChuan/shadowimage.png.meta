@@ -1,0 +1,637 @@
+fileFormatVersion: 2
+guid: b1a3fdc6d4345e241a452d262182602b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5496094685319959106
+    second: shadowimage_0
+  - first:
+      213: 2503216340899583905
+    second: shadowimage_1
+  - first:
+      213: -6662030539480585720
+    second: shadowimage_2
+  - first:
+      213: 9215146183164230898
+    second: shadowimage_3
+  - first:
+      213: 5531332178208889771
+    second: shadowimage_4
+  - first:
+      213: 4451518910622896334
+    second: shadowimage_5
+  - first:
+      213: 1279133768650546775
+    second: shadowimage_6
+  - first:
+      213: 4327162647649278487
+    second: shadowimage_7
+  - first:
+      213: -1824750560829290402
+    second: shadowimage_8
+  - first:
+      213: 3387872730065502731
+    second: shadowimage_9
+  - first:
+      213: -2267621083922915013
+    second: shadowimage_10
+  - first:
+      213: -8391474534500051523
+    second: shadowimage_11
+  - first:
+      213: 1302676564157813759
+    second: shadowimage_12
+  - first:
+      213: -2669307480215873445
+    second: shadowimage_13
+  - first:
+      213: 6050327882533835823
+    second: shadowimage_14
+  - first:
+      213: -1714396327664686038
+    second: shadowimage_15
+  - first:
+      213: -4160812631470490733
+    second: shadowimage_16
+  - first:
+      213: 5221617843131322789
+    second: shadowimage_17
+  - first:
+      213: 3671902471425978629
+    second: shadowimage_18
+  - first:
+      213: -277806506350981170
+    second: shadowimage_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: shadowimage_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 351
+        width: 23
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd6795d003f9b3b0800000000000000
+      internalID: -5496094685319959106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadowimage_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 55
+        width: 582
+        height: 559
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a7d54bdff53db220800000000000000
+      internalID: 2503216340899583905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadowimage_2
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 365
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80aa4737586bb83a0800000000000000
+      internalID: -6662030539480585720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadowimage_3
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 331
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fcfcc031a6c2ef70800000000000000
+      internalID: 9215146183164230898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadowimage_4
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 329
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab14d05f4d33cc40800000000000000
+      internalID: 5531332178208889771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadowimage_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 339
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec09c923dd8f6cd30800000000000000
+      internalID: 4451518910622896334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadowimage_6
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 324
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e5f9ca26560c110800000000000000
+      internalID: 1279133768650546775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadowimage_7
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 310
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a5972708b2d0c30800000000000000
+      internalID: 4327162647649278487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadowimage_8
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 298
+        width: 10
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58431a680f2da6e0800000000000000
+      internalID: -1824750560829290402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadowimage_9
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 301
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0289cb5c44240f20800000000000000
+      internalID: 3387872730065502731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadowimage_10
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 295
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b31a69773aac780e0800000000000000
+      internalID: -2267621083922915013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadowimage_11
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 283
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db5536dee5e7b8b80800000000000000
+      internalID: -8391474534500051523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadowimage_12
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 279
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff35ad7ee69041210800000000000000
+      internalID: 1302676564157813759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadowimage_13
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 290
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5890754df6b4fad0800000000000000
+      internalID: -2669307480215873445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadowimage_14
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 254
+        width: 11
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f241215372517f350800000000000000
+      internalID: 6050327882533835823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadowimage_15
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 226
+        width: 22
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2cef4d8f9d3538e0800000000000000
+      internalID: -1714396327664686038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadowimage_16
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 272
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b3e34e4f2d146c0800000000000000
+      internalID: -4160812631470490733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadowimage_17
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 251
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a11fa453c9e67840800000000000000
+      internalID: 5221617843131322789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadowimage_18
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 238
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 501793bd7d735f230800000000000000
+      internalID: 3671902471425978629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadowimage_19
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 215
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf48a05478052cf0800000000000000
+      internalID: -277806506350981170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      shadowimage_0: -5496094685319959106
+      shadowimage_1: 2503216340899583905
+      shadowimage_10: -2267621083922915013
+      shadowimage_11: -8391474534500051523
+      shadowimage_12: 1302676564157813759
+      shadowimage_13: -2669307480215873445
+      shadowimage_14: 6050327882533835823
+      shadowimage_15: -1714396327664686038
+      shadowimage_16: -4160812631470490733
+      shadowimage_17: 5221617843131322789
+      shadowimage_18: 3671902471425978629
+      shadowimage_19: -277806506350981170
+      shadowimage_2: -6662030539480585720
+      shadowimage_3: 9215146183164230898
+      shadowimage_4: 5531332178208889771
+      shadowimage_5: 4451518910622896334
+      shadowimage_6: 1279133768650546775
+      shadowimage_7: 4327162647649278487
+      shadowimage_8: -1824750560829290402
+      shadowimage_9: 3387872730065502731
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

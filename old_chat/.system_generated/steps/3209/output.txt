@@ -1,0 +1,33 @@
+Created At: 2026-12-03T01:25:48+07:00
+Completed At: 2026-12-03T01:25:50+07:00
+Command exited with code 0.
+
+Command output:
+
+
+Id              : 16464
+ProcessName     : Unity
+Path            : C:\Program Files\Unity\Hub\Editor\6000.3.13f1\Editor\Unity.exe
+StartTime       : 12/2/2026 8:36:09 AM
+MainWindowTitle : 
+
+Id              : 31820
+ProcessName     : Unity
+Path            : C:\Program Files\Unity\Hub\Editor\6000.3.13f1\Editor\Unity.exe
+StartTime       : 12/2/2026 9:49:13 AM
+MainWindowTitle : 
+
+Id              : 34420
+ProcessName     : Unity
+Path            : C:\Program Files\Unity\Hub\Editor\6000.3.13f1\Editor\Unity.exe
+StartTime       : 12/2/2026 5:35:29 PM
+MainWindowTitle : 
+
+Id              : 37100
+ProcessName     : unity
+Path            : C:\Program Files\Unity Hub\resources\unity.exe
+StartTime       : 12/2/2026 8:36:08 AM
+MainWindowTitle : 
+
+
+

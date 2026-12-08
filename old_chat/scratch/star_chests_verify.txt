@@ -1,0 +1,7 @@
+PreviewChest10: title='Rương Mốc 10 Sao (0/10)', slots=1, stoneDelta=0
+Chapter1Stars=30
+Chest10: title='Đã Nhận Rương 10 Sao!', stoneGain=200, slot0='ChestReward_Đá Đột Phá', frame='khungqua'
+Chest20: title='Đã Nhận Rương 20 Sao!', goldGain=500, slot0='ChestReward_KNB'
+Chest30: title='Đã Nhận Rương 30 Sao!', ticketGain=10, slot0='ChestReward_Chiêu Yêu Phiên'
+Chest30Reclick: title='Rương 30 Sao (Đã Nhận)', ticketGain=0
+TOTAL_ISSUES=0

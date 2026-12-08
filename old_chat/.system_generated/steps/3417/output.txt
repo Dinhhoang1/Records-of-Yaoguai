@@ -1,0 +1,48 @@
+Created At: 2026-12-03T02:03:34+07:00
+Completed At: 2026-12-03T02:03:36+07:00
+Command exited with code 0.
+
+Command output:
+
+Name                           
+----                           
+frame khung.png                
+frame khung.png.meta           
+khung dai dien.jpg             
+khung dai dien.jpg.meta        
+khung hero 2-Photoroom.png     
+khung hero 2-Photoroom.png.meta
+khung hero 2.jpg               
+khung hero 2.jpg.meta          
+khung hero 3-Photoroom.png     
+khung hero 3-Photoroom.png.meta
+khung hero 3.jpg               
+khung hero 3.jpg.meta          
+khung hero-Photoroom.png       
+khung hero-Photoroom.png.meta  
+khung hero.jpg                 
+khung hero.jpg.meta            
+khung hp.png                   
+khung hp.png.meta              
+khungdaidien no bg.png         
+khungdaidien no bg.png.meta    
+khungdaidien.png               
+khungdaidien.png.meta          
+khungpackknb.png               
+khungpackknb.png.meta          
+khungqua.png                   
+khungqua.png.meta              
+khungvaogame-Photoroom.png     
+khungvaogame-Photoroom.png.meta
+khungvaogame.jpg               
+khungvaogame.jpg.meta          
+khungvatpham.png               
+khungvatpham.png.meta          
+test khungdaidien.png          
+test khungdaidien.png.meta     
+kgungqua.png                   
+kgungqua.png.meta              
+chieuhonphien.png              
+chieuhonphien.png.meta         
+
+

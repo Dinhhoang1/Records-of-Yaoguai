@@ -1,0 +1,53 @@
+Created At: 2026-12-03T01:41:26+07:00
+Completed At: 2026-12-03T01:41:29+07:00
+Command exited with code 0.
+
+Command output:
+
+Assets\Scripts\Core\PlayerDataManager.cs:371:    public void AddGold(long amount)
+Assets\Scripts\Core\PlayerDataManager.cs:383:    public bool SpendGold(long amount)
+Assets\Scripts\Core\PlayerDataManager.cs:1277:    public const long CodexActivationGoldReward = 100L;
+Assets\Scripts\Core\PlayerDataManager.cs:1295:    public bool TryActivateCodex(string heroId, out long goldGranted)
+  Assets\Scripts\Editor\GameDataGenerator.cs:274:        };
+  Assets\Scripts\Editor\GameDataGenerator.cs:275:
+> Assets\Scripts\Editor\GameDataGenerator.cs:276:        catalog.kbnPacks = new List<ShopCatalogSO.GiftPackEntry>
+  Assets\Scripts\Editor\GameDataGenerator.cs:277:        {
+> Assets\Scripts\Editor\GameDataGenerator.cs:278:            new ShopCatalogSO.GiftPackEntry { packId = "pack_60", 
+packTitle = "60 KNB", goldAmount = 60, bonusGold = 60, priceLabel = "22.000đ", icon = 
+LoadSprite("Assets/AssetChuan/charge_new_res__icon_60.png"), isHot = false },
+> Assets\Scripts\Editor\GameDataGenerator.cs:279:            new ShopCatalogSO.GiftPackEntry { packId = "pack_300", 
+packTitle = "300 KNB", goldAmount = 300, bonusGold = 300, priceLabel = "109.000đ", icon = 
+LoadSprite("Assets/AssetChuan/charge_new_res__icon_300.png"), isHot = false },
+> Assets\Scripts\Editor\GameDataGenerator.cs:280:            new ShopCatalogSO.GiftPackEntry { packId = "pack_680", 
+packTitle = "680 KNB", goldAmount = 680, bonusGold = 680, priceLabel = "249.000đ", icon = 
+LoadSprite("Assets/AssetChuan/charge_new_res__icon_680.png"), isHot = true },
+> Assets\Scripts\Editor\GameDataGenerator.cs:281:            new ShopCatalogSO.GiftPackEntry { packId = "pack_1280", 
+packTitle = "1280 KNB", goldAmount = 1280, bonusGold = 1280, priceLabel = "449.000đ", icon = 
+LoadSprite("Assets/AssetChuan/charge_new_res__icon_1280.png"), isHot = false },
+> Assets\Scripts\Editor\GameDataGenerator.cs:282:            new ShopCatalogSO.GiftPackEntry { packId = "pack_2880", 
+packTitle = "2880 KNB", goldAmount = 2880, bonusGold = 2880, priceLabel = "999.000đ", icon = 
+LoadSprite("Assets/AssetChuan/charge_new_res__icon_2880.png"), isHot = false },
+> Assets\Scripts\Editor\GameDataGenerator.cs:283:            new ShopCatalogSO.GiftPackEntry { packId = "pack_5480", 
+packTitle = "5480 KNB", goldAmount = 5480, bonusGold = 5480, priceLabel = "1.799.000đ", icon = 
+LoadSprite("Assets/AssetChuan/charge_new_res__icon_5480.png"), isHot = false },
+> Assets\Scripts\Editor\GameDataGenerator.cs:284:            new ShopCatalogSO.GiftPackEntry { packId = "pack_6480", 
+packTitle = "6480 KNB", goldAmount = 6480, bonusGold = 6480, priceLabel = "2.199.000đ", icon = 
+LoadSprite("Assets/AssetChuan/charge_new_res__icon_6480.png"), isHot = true }
+  Assets\Scripts\Editor\GameDataGenerator.cs:285:        };
+  Assets\Scripts\Editor\GameDataGenerator.cs:286:
+  Assets\Scripts\Editor\GameDataGenerator.cs:287:        EditorUtility.SetDirty(catalog);
+  Assets\Scripts\Editor\GameDataGenerator.cs:288:        return catalog;
+  Assets\Scripts\Editor\GameDataGenerator.cs:289:    }
+  Assets\Scripts\Editor\GameDataGenerator.cs:290:
+  Assets\Scripts\Editor\GameDataGenerator.cs:291:    [MenuItem("Tools/Game Data/Sync Summon Pool From Hero Assets")]
+  Assets\Scripts\Editor\GameDataGenerator.cs:292:    public static string SyncSummonPoolFromHeroes()
+  Assets\Scripts\Editor\GameDataGenerator.cs:293:    {
+  Assets\Scripts\Editor\GameDataGenerator.cs:294:        var db = 
+AssetDatabase.LoadAssetAtPath<GameDatabase>($"{DataRoot}/GameDatabase.asset");
+  Assets\Scripts\Editor\GameDataGenerator.cs:295:        if (db == null || db.heroes == null || db.summonPool == null)
+  Assets\Scripts\Editor\GameDataGenerator.cs:296:        {
+  Assets\Scripts\Editor\GameDataGenerator.cs:297:            return "ERR: GameDatabase or SummonPool not found.";
+  Assets\Scripts\Editor\GameDataGenerator.cs:298:        }
+  Assets\Scripts\Editor\GameDataGenerator.cs:299:
+
+

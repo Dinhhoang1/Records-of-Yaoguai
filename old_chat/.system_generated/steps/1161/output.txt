@@ -1,0 +1,105 @@
+Created At: 2026-12-02T09:57:31+07:00
+Completed At: 2026-12-02T09:57:33+07:00
+Command exited with code 0.
+
+Command output:
+
+FullName                                                                          
+--------                                                                          
+D:\CompleteBuild\GameCki\Assets\Scripts\GlobalTapSound.cs                         
+D:\CompleteBuild\GameCki\Assets\Scripts\Core\AudioManager.cs                      
+D:\CompleteBuild\GameCki\Assets\Scripts\Core\CampaignProgress.cs                  
+D:\CompleteBuild\GameCki\Assets\Scripts\Core\PlayerDataManager.cs                 
+D:\CompleteBuild\GameCki\Assets\Scripts\Core\SceneTransitionManager.cs            
+D:\CompleteBuild\GameCki\Assets\Scripts\Data\CampaignCatalogSO.cs                 
+D:\CompleteBuild\GameCki\Assets\Scripts\Data\GameDatabase.cs                      
+D:\CompleteBuild\GameCki\Assets\Scripts\Data\GameEnums.cs                         
+D:\CompleteBuild\GameCki\Assets\Scripts\Data\HeroDataSO.cs                        
+D:\CompleteBuild\GameCki\Assets\Scripts\Data\ItemDataSO.cs                        
+D:\CompleteBuild\GameCki\Assets\Scripts\Data\MonsterDataSO.cs                     
+D:\CompleteBuild\GameCki\Assets\Scripts\Data\PlayerData.cs                        
+D:\CompleteBuild\GameCki\Assets\Scripts\Data\ShopCatalogSO.cs                     
+D:\CompleteBuild\GameCki\Assets\Scripts\Data\SummonPoolSO.cs                      
+D:\CompleteBuild\GameCki\Assets\Scripts\Editor\GameDataGenerator.cs               
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\AmbientBackgroundDrift.cs              
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\AmbientPulseGlow.cs                    
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\BagFilterTabUI.cs                      
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\BottomTabManager.cs                    
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\CombatSceneUI.cs                       
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\FloatingFlame.cs                       
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\LoadingManager.cs                      
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\MainScreenUI.cs                        
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\PhuBanManager.cs                       
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\ResponsiveCanvasScaler.cs              
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\RuneGlowPulse.cs                       
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\SafeAreaFitter.cs                      
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\SceneBackButton.cs                     
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\ScrollingMistLayer.cs                  
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\SharedResourceBarUI.cs                 
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\SpiritEmberSpawner.cs                  
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\StageChestUI.cs                        
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\StageSelectManager.cs                  
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\SubTabGroupManager.cs                  
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\SummonSceneUI.cs                       
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\UpdateHeroUI.cs                        
+---FRAMES/ICONS---
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Frames                                 
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Frames\Frames                          
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Frames\Frames\Frame_0.png              
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Frames\Frames\Frame_0.png.meta         
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Frames\Frames\Frame_1.png              
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Frames\Frames\Frame_1.png.meta         
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Frames\Frames\Frame_2.png              
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Frames\Frames\Frame_2.png.meta         
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Frames\Frames\Frame_3.png              
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Frames\Frames\Frame_3.png.meta         
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Frames\Frames.meta                     
+D:\CompleteBuild\GameCki\Assets\AssetChuan\battleworld_mission__formation.png     
+D:\CompleteBuild\GameCki\Assets\AssetChuan\battleworld_mission__formation.png.meta
+D:\CompleteBuild\GameCki\Assets\AssetChuan\frame khung.png                        
+D:\CompleteBuild\GameCki\Assets\AssetChuan\frame khung.png.meta                   
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Frames.meta                            
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Frames.zip                             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Frames.zip.meta                        
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khung dai dien.jpg                     
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khung dai dien.jpg.meta                
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khung hero 2-Photoroom.png             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khung hero 2-Photoroom.png.meta        
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khung hero 2.jpg                       
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khung hero 2.jpg.meta                  
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khung hero 3-Photoroom.png             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khung hero 3-Photoroom.png.meta        
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khung hero 3.jpg                       
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khung hero 3.jpg.meta                  
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khung hero-Photoroom.png               
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khung hero-Photoroom.png.meta          
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khung hero.jpg                         
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khung hero.jpg.meta                    
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khung hp.png                           
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khung hp.png.meta                      
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khungdaidien no bg.png                 
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khungdaidien no bg.png.meta            
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khungdaidien.png                       
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khungdaidien.png.meta                  
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khungpackknb.png                       
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khungpackknb.png.meta                  
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khungvaogame-Photoroom.png             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khungvaogame-Photoroom.png.meta        
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khungvaogame.jpg                       
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khungvaogame.jpg.meta                  
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khungvatpham.png                       
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khungvatpham.png.meta                  
+D:\CompleteBuild\GameCki\Assets\AssetChuan\phuban.png                             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\phuban.png.meta                        
+D:\CompleteBuild\GameCki\Assets\AssetChuan\test khungdaidien.png                  
+D:\CompleteBuild\GameCki\Assets\AssetChuan\test khungdaidien.png.meta             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\testframecarrd.png                     
+D:\CompleteBuild\GameCki\Assets\AssetChuan\testframecarrd.png.meta                
+D:\CompleteBuild\GameCki\Assets\Scenes\phubanscreen.unity                         
+D:\CompleteBuild\GameCki\Assets\Scenes\phubanscreen.unity.meta                    
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\PhuBanManager.cs                       
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\PhuBanManager.cs.meta                  
+D:\CompleteBuild\GameCki\Assets\frameglow.mat                                     
+D:\CompleteBuild\GameCki\Assets\frameglow.mat.meta                                
+
+

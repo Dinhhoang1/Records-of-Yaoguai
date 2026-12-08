@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de5e4ea4a77abc34cbddf8cf084f3aa7, type: 3}
+  m_Name: hero_yeuho
+  m_EditorClassIdentifier: Assembly-CSharp::HeroDataSO
+  heroId: hero_yeuho
+  heroName: "Y\xEAu H\u1ED5"
+  faction: 0
+  rarity: 3
+  role: 1
+  description: "B\u1EA1ch H\u1ED5 y\xEAu t\u1ED9c hung m\xE3nh, s\xE1t th\u01B0\u01A1ng
+    \u0111\u01A1n m\u1EE5c ti\xEAu c\u1EF1c cao."
+  cardSprite: {fileID: 4133921875632689232, guid: 70f820fd61a3eda4397efc461c06cbfd, type: 3}
+  portraitSprite: {fileID: 7068480008967870543, guid: a8bb55c859242e94a82bbd1621c89ff6, type: 3}
+  avatarSprite: {fileID: 4133921875632689232, guid: 70f820fd61a3eda4397efc461c06cbfd, type: 3}
+  baseHp: 2585
+  baseAtk: 476
+  baseDef: 135
+  baseSpd: 82
+  hpPerLevel: 141
+  atkPerLevel: 31
+  defPerLevel: 10
+  spdPerLevel: 0.65
+  normalSkillName: "H\u1ED5 Tr\u1EA3o"
+  normalSkillDesc: "C\xE0o x\xE9 1 k\u1EBB \u0111\u1ECBch h\xE0ng tr\u01B0\u1EDBc
+    g\xE2y 100% ATK."
+  rageSkillName: "B\u1EA1ch H\u1ED5 Ph\xE1 Qu\xE2n"
+  rageSkillDesc: "Lao k\xEDch g\xE2y 230% ATK v\xE0 h\xFAt 30% s\xE1t th\u01B0\u01A1ng
+    th\xE0nh HP."
+  rageMultiplier: 2.3
+  maxRage: 100
+  rageGainOnAttack: 50
+  normalSkill:
+    skillName: "H\u1ED5 Tr\u1EA3o"
+    description: "C\xE0o x\xE9 1 k\u1EBB \u0111\u1ECBch h\xE0ng tr\u01B0\u1EDBc g\xE2y
+      100% ATK."
+    icon: {fileID: 21300000, guid: 9daadc54230ecbd40b8c35d67bd39df5, type: 3}
+    targetType: 0
+    damageMultiplier: 1
+    effectType: 0
+    effectChance: 0
+    effectDuration: 0
+    effectValue: 0
+  rageSkill:
+    skillName: "B\u1EA1ch H\u1ED5 Ph\xE1 Qu\xE2n"
+    description: "Lao k\xEDch g\xE2y 230% ATK v\xE0 h\xFAt 30% s\xE1t th\u01B0\u01A1ng
+      th\xE0nh HP."
+    icon: {fileID: 21300000, guid: cb541edcd73e1794c9adc2b0f6e74f6c, type: 3}
+    targetType: 0
+    damageMultiplier: 2.3
+    effectType: 8
+    effectChance: 1
+    effectDuration: 0
+    effectValue: 0.3

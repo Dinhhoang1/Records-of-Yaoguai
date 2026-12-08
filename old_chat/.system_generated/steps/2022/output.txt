@@ -1,0 +1,53 @@
+Created At: 2026-12-02T17:40:51+07:00
+Completed At: 2026-12-02T17:40:54+07:00
+Command exited with code 0.
+
+Command output:
+
+LineNumber Line                                                                                                        
+---------- ----                                                                                                        
+         9 public class PlayerDataManager : MonoBehaviour                                                              
+        15     public static PlayerDataManager Instance { get; private set; }                                          
+        17     public static event Action OnDataChanged;                                                               
+        22     public PlayerData Data                                                                                  
+        42     public static PlayerDataManager EnsureInstance()                                                        
+       100     public void Load()                                                                                      
+       239     public void Save()                                                                                      
+       262     public float GetExpNormalized()                                                                         
+       268     public void SetPlayerName(string newName)                                                               
+       280     public void AddExp(long amount)                                                                         
+       309     public void SetCombatPower(long power)                                                                  
+       316     public void AddSilver(long amount)                                                                      
+       328     public bool SpendSilver(long amount)                                                                    
+       346     public void AddGold(long amount)                                                                        
+       358     public bool SpendGold(long amount)                                                                      
+       376     public bool TrySpendStamina(int amount)                                                                 
+       401     public void AddStamina(int amount)                                                                      
+       413     public bool TrySpendActivity(int amount)                                                                
+       438     public void ResetToDefaults()                                                                           
+       447     public OwnedHeroData GetOwnedHero(string instanceId)                                                    
+       464     public OwnedHeroData GetOwnedHeroByHeroId(string heroId)                                                
+       481     public OwnedHeroData AddOrDuplicateHero(string heroId, int duplicateStarGain = 1)                       
+       512     public bool IsWaitingForBreakthrough(string instanceId, out int requiredLevel)                          
+       524     public bool GetNextLevelUpCost(string instanceId, out string itemId, out int itemCost, out long silve...
+       559     public bool LevelUpHero(string instanceId, string expItemId = "item_exp_pill", int expCost = 10)        
+       611     public bool GetNextBreakthroughCost(string instanceId, out int requiredLevel, out string itemId, out ...
+       640     public bool BreakthroughHero(string instanceId, string stoneItemId = "item_break_stone", int stoneCos...
+       692     public bool AssignFormationSlot(int slotIndex, string heroInstanceId)                                   
+       718     public void RecalculateCombatPower(bool saveAndNotify = true)                                           
+       769     public static string GetEquippedItemId(OwnedHeroData hero, EquipmentSlotType slot)                      
+       795     public bool EquipItem(string heroInstanceId, string equipItemId)                                        
+       823     public bool UnequipItem(string heroInstanceId, EquipmentSlotType slot)                                  
+       845     public OwnedHeroData SynthesizeHeroFromFragment(string fragmentItemId)                                  
+       879     public bool StarUpHeroWithFragments(string heroInstanceId, string fragmentItemId = null)                
+       934     public bool UseConsumableItem(string itemId, int count = 1)                                             
+       978     public int GetItemCount(string itemId)                                                                  
+       995     public void AddItem(string itemId, int quantity, bool notify = true)                                    
+      1024     public bool ConsumeItem(string itemId, int quantity, bool notify = true)                                
+      1064     public ChapterProgressData GetOrCreateChapterProgress(int chapterNumber)                                
+      1083     public int GetStageStars(int chapterNumber, int stageNumber)                                            
+      1093     public int GetChapterTotalStars(int chapterNumber)                                                      
+      1107     public void RecordStageClear(int chapterNumber, int stageNumber, int stars)                             
+      1138     public bool ClaimChapterChest(int chapterNumber, int chestIndex)                                        
+
+

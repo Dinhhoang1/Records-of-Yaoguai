@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de5e4ea4a77abc34cbddf8cf084f3aa7, type: 3}
+  m_Name: hero_thantrung
+  m_EditorClassIdentifier: Assembly-CSharp::HeroDataSO
+  heroId: hero_thantrung
+  heroName: "Th\u1EA7n Tr\xF9ng"
+  faction: 0
+  rarity: 3
+  role: 2
+  description: "Linh tr\xF9ng c\u1ED5 \u0111\u1EA1i, h\u1ED3i ph\u1EE5c v\xE0 t\u0103ng
+    t\u1ED1c \u0111\u1ED3ng \u0111\u1ED9i."
+  cardSprite: {fileID: 884152540402675175, guid: ebcf3ddaa1d5f01469ca50c32c67b8ca, type: 3}
+  portraitSprite: {fileID: 8245795068726203601, guid: fe09457eb7171ea49b247183d92d9ff4, type: 3}
+  avatarSprite: {fileID: 884152540402675175, guid: ebcf3ddaa1d5f01469ca50c32c67b8ca, type: 3}
+  baseHp: 2915
+  baseAtk: 394
+  baseDef: 156
+  baseSpd: 83
+  hpPerLevel: 159
+  atkPerLevel: 26
+  defPerLevel: 11
+  spdPerLevel: 0.65
+  normalSkillName: "Linh Tr\xF9ng Ch\xE2m"
+  normalSkillDesc: "T\u1EA5n c\xF4ng 1 k\u1EBB \u0111\u1ECBch h\xE0ng tr\u01B0\u1EDBc
+    g\xE2y 100% ATK."
+  rageSkillName: "Th\u1EA7n Tr\xF9ng T\u1EBF Th\u1EBF"
+  rageSkillDesc: "H\u1ED3i 140% ATK sinh l\u1EF1c cho to\xE0n \u0111\u1ED9i v\xE0
+    t\u0103ng 15% c\xF4ng."
+  rageMultiplier: 1.5
+  maxRage: 100
+  rageGainOnAttack: 50
+  normalSkill:
+    skillName: "Linh Tr\xF9ng Ch\xE2m"
+    description: "T\u1EA5n c\xF4ng 1 k\u1EBB \u0111\u1ECBch h\xE0ng tr\u01B0\u1EDBc
+      g\xE2y 100% ATK."
+    icon: {fileID: 21300000, guid: 44d375dabff701a4fbad39da8d174edf, type: 3}
+    targetType: 0
+    damageMultiplier: 1
+    effectType: 0
+    effectChance: 0
+    effectDuration: 0
+    effectValue: 0
+  rageSkill:
+    skillName: "Th\u1EA7n Tr\xF9ng T\u1EBF Th\u1EBF"
+    description: "H\u1ED3i 140% ATK sinh l\u1EF1c cho to\xE0n \u0111\u1ED9i v\xE0
+      t\u0103ng 15% c\xF4ng."
+    icon: {fileID: 21300000, guid: 0484c6aba6ef3444c8ac807dae915201, type: 3}
+    targetType: 7
+    damageMultiplier: 0
+    effectType: 1
+    effectChance: 1
+    effectDuration: 2
+    effectValue: 1.4

@@ -1,0 +1,14 @@
+﻿=== FINAL STATIC AUDIT (12 scenes) ===
+- bagscreen: EventSys=True, Responsive=True, SafeArea=True, MissingScripts=0, BrokenEvents=0, NullScrolls=0, ActivePopups=NONE
+- daocuscreen: EventSys=True, Responsive=True, SafeArea=True, MissingScripts=0, BrokenEvents=0, NullScrolls=0, ActivePopups=NONE
+- dogiamscreen: EventSys=True, Responsive=True, SafeArea=True, MissingScripts=0, BrokenEvents=0, NullScrolls=0, ActivePopups=NONE
+- heroscreen: EventSys=True, Responsive=True, SafeArea=True, MissingScripts=0, BrokenEvents=0, NullScrolls=0, ActivePopups=NONE
+- loadingscene: EventSys=True, Responsive=True, SafeArea=True, MissingScripts=0, BrokenEvents=0, NullScrolls=0, ActivePopups=NONE
+- mainscreen: EventSys=True, Responsive=True, SafeArea=True, MissingScripts=0, BrokenEvents=0, NullScrolls=0, ActivePopups=NONE
+- MHoi1: EventSys=True, Responsive=True, SafeArea=True, MissingScripts=0, BrokenEvents=0, NullScrolls=0, ActivePopups=NONE
+- phubanscreen: EventSys=True, Responsive=True, SafeArea=True, MissingScripts=0, BrokenEvents=0, NullScrolls=0, ActivePopups=NONE
+- quascreen: EventSys=True, Responsive=True, SafeArea=True, MissingScripts=0, BrokenEvents=0, NullScrolls=0, ActivePopups=NONE
+- sumscreen: EventSys=True, Responsive=True, SafeArea=True, MissingScripts=0, BrokenEvents=0, NullScrolls=0, ActivePopups=NONE
+- UICombat: EventSys=True, Responsive=True, SafeArea=True, MissingScripts=0, BrokenEvents=0, NullScrolls=0, ActivePopups=NONE
+- updatehero: EventSys=True, Responsive=True, SafeArea=True, MissingScripts=0, BrokenEvents=0, NullScrolls=0, ActivePopups=NONE
+TOTAL: missingScripts=0, brokenEvents=0, nullScrolls=0, sceneIssues=0

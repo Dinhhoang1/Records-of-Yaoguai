@@ -1,0 +1,5 @@
+ArmorIconSize: (287.00, 287.00)
+LockedAtLv10: lvBtn=False, lvText='Cần Đột phá', dataBlocked=True, btBtn=True
+UnlockedAfterBreak: unlocked=True, lvText='55/300', tier=1, lv=11
+RewardGrid: count=2, size=(170.00, 170.00), items=[Reward_Yêu Linh Đan, Reward_Đá Đột Phá]
+TOTAL_ISSUES=0

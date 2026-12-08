@@ -1,0 +1,5 @@
+Initial Lv1: lv=1/120, topExp=100, topStone=20, stats=(2400,340,110,68), lvCost=10/100, btCost=5/20 (Lv.10), btInteractable=False
+After LvUp: lv=2/120, topExp=90, hp=2400->2495, lvCost=15/90
+After EquipSlotClick: weapon=equip_weapon_1, atk=358->478
+After Break: topStone=15, hp=3255->3841, btCost=10/15 (Lv.20)
+TOTAL_ISSUES=0

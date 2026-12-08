@@ -1,0 +1,144 @@
+Created At: 2026-12-01T22:54:48+07:00
+Completed At: 2026-12-01T22:54:50+07:00
+Command exited with code 0.
+
+Command output:
+Assets/AssetChuan/formation_inspire_progress_dark.png.meta guid= b123c516521c0c843bfb9d147e042177 recycle= [('213', '1006721248460303077'), ('7', '0'), ('7', '0'), ('0', '1006721248460303077')]
+Assets/AssetChuan/formation_inspire_progress_light.png.meta guid= 5269194741218074e96816ba6cc8f51b recycle= [('213', '1251247544594987312'), ('7', '0'), ('7', '0'), ('0', '1251247544594987312')]
+Assets/AssetChuan/loading screen.jpg.meta guid= 072fb0645cce3ba40afd211245185c29 recycle= [('213', '1396309012710584450'), ('7', '0'), ('7', '0'), ('0', '1396309012710584450')]
+Assets/AssetChuan/startg2.png.meta guid= 1b0f0bd79858501448ef8d81d16b7bb6 recycle= [('213', '2877926633136483526'), ('213', '8649270429864924341'), ('213', '3805313258164808572'), ('213', '-5110094851922240482'), ('213', '8295263944661974446')]
+Assets/Sound/nhac-nen.ogg.meta guid= 70e57ee80a2fc224ca182eeb2ceee888 recycle= []
+Assets/Sound/click-sound.wav.meta guid= f90c08c923611684c8296708e07fb6ad recycle= []
+
+--- Scene GUIDs ---
+  Assets/Scenes/MHoi1.unity: 7a01204b02d440c4e8574ccd2bee22d4
+  Assets/Scenes/UICombat.unity: 89b0ebf8783740b45a59bccf7f4cc3c1
+  Assets/Scenes/bagscreen.unity: 2e3a84718a4b3df4ab5e7fe96eb2ff58
+  Assets/Scenes/daocuscreen.unity: 64536639ce782294489a759ed76b4fac
+  Assets/Scenes/dogiamscreen.unity: be90e41384e109e408cad6062258c3f9
+  Assets/Scenes/heroscreen.unity: 6ffd56a6e7f5b1b418dd0877efee529c
+  Assets/Scenes/loadingscene.unity: 8c9cfa26abfee488c85f1582747f6a02
+  Assets/Scenes/mainscreen.unity: ba2dcdd74573e8743b80fbd52f7b79ca
+  Assets/Scenes/phubanscreen.unity: 5ed51cb8da7be2840a16304f7c95a2a7
+  Assets/Scenes/quascreen.unity: 4f96c5a35f2cfc643991fc1b602ee505
+  Assets/Scenes/sumscreen.unity: e079104274923e647864ea7ca114b17a
+  Assets/Scenes/updatehero.unity: 933565421bc664f4692d4e478778a1d4
+
+--- Audio in mainscreen.unity ---
+--- !u!1 &588838452
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 588838453}
+  - component: {fileID: 588838454}
+  m_Layer: 5
+  m_Name: GameMusic
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+
+--- !u!1 &1246228372
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1246228373}
+  - component: {fileID: 1246228374}
+  m_Layer: 5
+  m_Name: BgMusic
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+
+--- !u!1 &1940630249
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1940630252}
+  - component: {fileID: 1940630251}
+  - component: {fileID: 1940630250}
+  m_Layer: 0
+  m_Name: TapSoundManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+
+--- !u!82 &1940630251
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1940630249}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+ 
+--- !u!1 &1961489071
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1961489073}
+  - component: {fileID: 1961489072}
+  m_Layer: 0
+  m_Name: musicbg
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+
+--- !u!82 &1961489072
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1961489071}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 70e57ee80a2fc224ca182eeb2ceee888, type: 3}
+  m_PlayOnAwake: 1
+  m_Volume: 0.62
+  m_Pitch: 1
+  Loop: 1
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 1

@@ -1,0 +1,121 @@
+Created At: 2026-12-02T21:45:53+07:00
+Completed At: 2026-12-02T21:45:56+07:00
+Command exited with code 0.
+
+Command output:
+
+Frames
+bg ava.png
+bg ava.png.meta
+bg bag.png
+bg bag.png.meta
+bg element.png
+bg element.png.meta
+bg sum.jpg
+bg sum.jpg.meta
+bg111.jpg
+bg111.jpg.meta
+bg2.jpg
+bg2.jpg.meta
+bg2.png
+bg2.png.meta
+frame khung.png
+frame khung.png.meta
+Frames.meta
+Frames.zip
+Frames.zip.meta
+fuben_bg.jpg
+fuben_bg.jpg.meta
+khung dai dien.jpg
+khung dai dien.jpg.meta
+khung hero 2-Photoroom.png
+khung hero 2-Photoroom.png.meta
+khung hero 2.jpg
+khung hero 2.jpg.meta
+khung hero 3-Photoroom.png
+khung hero 3-Photoroom.png.meta
+khung hero 3.jpg
+khung hero 3.jpg.meta
+khung hero-Photoroom.png
+khung hero-Photoroom.png.meta
+khung hero.jpg
+khung hero.jpg.meta
+khung hp.png
+khung hp.png.meta
+khungdaidien no bg.png
+khungdaidien no bg.png.meta
+khungdaidien.png
+khungdaidien.png.meta
+khungpackknb.png
+khungpackknb.png.meta
+khungvaogame-Photoroom.png
+khungvaogame-Photoroom.png.meta
+khungvaogame.jpg
+khungvaogame.jpg.meta
+khungvatpham.png
+khungvatpham.png.meta
+loading_bg_clean.png
+loading_bg_clean.png.meta
+mainscreen_bg_clean.png
+mainscreen_bg_clean.png.meta
+mission_bg.jpg
+mission_bg.jpg.meta
+shop_bg.jpg
+shop_bg.jpg.meta
+submission_bg.jpg
+submission_bg.jpg.meta
+super_citymission_bg_back upscale.jpg
+super_citymission_bg_back upscale.jpg.meta
+super_citymission_bg_back.jpg
+super_citymission_bg_back.jpg.meta
+test khungdaidien.png
+test khungdaidien.png.meta
+testframecarrd.png
+testframecarrd.png.meta
+
+Path       : D:\CompleteBuild\GameCki\Assets\Scripts\Battle\BattleController.cs
+LineNumber : 482
+Line       :             ? db.rarityConfig.GetConfig(HeroRarity.R)?.itemFrameSprite
+
+
+Path       : D:\CompleteBuild\GameCki\Assets\Scripts\Data\RarityConfigSO.cs
+LineNumber : 19
+Line       :         public Sprite itemFrameSprite;
+
+
+Path       : D:\CompleteBuild\GameCki\Assets\Scripts\Editor\GameDataGenerator.cs
+LineNumber : 666
+Line       :         Sprite itemFrame = LoadSprite("Assets/AssetChuan/khungvatpham.png");
+
+
+Path       : D:\CompleteBuild\GameCki\Assets\Scripts\Editor\GameDataGenerator.cs
+LineNumber : 677
+Line       :                 itemFrameSprite = itemFrame,
+
+
+Path       : D:\CompleteBuild\GameCki\Assets\Scripts\Editor\GameDataGenerator.cs
+LineNumber : 690
+Line       :                 itemFrameSprite = itemFrame,
+
+
+Path       : D:\CompleteBuild\GameCki\Assets\Scripts\Editor\GameDataGenerator.cs
+LineNumber : 703
+Line       :                 itemFrameSprite = itemFrame,
+
+
+Path       : D:\CompleteBuild\GameCki\Assets\Scripts\Editor\GameDataGenerator.cs
+LineNumber : 716
+Line       :                 itemFrameSprite = itemFrame,
+
+
+Path       : D:\CompleteBuild\GameCki\Assets\Scripts\Editor\GameDataGenerator.cs
+LineNumber : 729
+Line       :                 itemFrameSprite = itemFrame,
+
+
+Path       : D:\CompleteBuild\GameCki\Assets\Scripts\UI\StageChestUI.cs
+LineNumber : 287
+Line       :             ? db.rarityConfig.GetConfig(HeroRarity.R)?.itemFrameSprite
+
+
+

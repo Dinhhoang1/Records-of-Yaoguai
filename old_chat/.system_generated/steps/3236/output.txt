@@ -1,0 +1,40 @@
+Created At: 2026-12-03T01:28:16+07:00
+Completed At: 2026-12-03T01:28:17+07:00
+Command exited with code 0.
+
+Command output:
+
+   Id ProcessName            MainWindowTitle
+   -- -----------            ---------------
+37100 unity                                 
+ 6888 Unity Hub                             
+20800 Unity Hub                             
+26492 Unity Hub                             
+31816 Unity Hub                             
+32276 Unity Hub                             
+ 8436 Unity.Licensing.Client                
+True
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+
+

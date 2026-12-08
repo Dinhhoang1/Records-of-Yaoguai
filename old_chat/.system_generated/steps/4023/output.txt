@@ -1,0 +1,37 @@
+Created At: 2026-12-03T10:27:08+07:00
+Completed At: 2026-12-03T10:27:10+07:00
+Command exited with code 0.
+
+Command output:
+
+Assets\Scripts\Battle\BattleModels.cs:45:    public Sprite cardSprite;
+Assets\Scripts\Battle\BattleSimulation.cs:306:            cardSprite = heroSo.cardSprite,
+Assets\Scripts\Battle\BattleSimulation.cs:307:            portraitSprite = heroSo.portraitSprite != null ? 
+heroSo.portraitSprite : heroSo.cardSprite,
+Assets\Scripts\Battle\BattleSimulation.cs:414:                cardSprite = monster.sprite,
+Assets\Scripts\Battle\BattleUnitView.cs:254:            Sprite art = state.portraitSprite != null ? 
+state.portraitSprite : state.cardSprite;
+Assets\Scripts\Data\HeroDataSO.cs:18:    public Sprite cardSprite;
+Assets\Scripts\Editor\GameDataGenerator.cs:170:            so.cardSprite = LoadSprite(s.cardPath);
+Assets\Scripts\Editor\GameDataGenerator.cs:171:            so.portraitSprite = LoadSprite(s.portraitPath) ?? 
+so.cardSprite;
+Assets\Scripts\Editor\GameDataGenerator.cs:172:            so.avatarSprite = so.cardSprite ?? so.portraitSprite;
+Assets\Scripts\Editor\GameDataGenerator.cs:820:                so.icon = hero.cardSprite != null ? hero.cardSprite : 
+hero.portraitSprite;
+Assets\Scripts\UI\DoGiamUI.cs:190:            Sprite art = hero.cardSprite != null ? hero.cardSprite : 
+hero.portraitSprite;
+Assets\Scripts\UI\DoGiamUI.cs:360:            detailPortrait.sprite = hero.portraitSprite != null ? 
+hero.portraitSprite : hero.cardSprite;
+Assets\Scripts\UI\FormationUI.cs:404:                        Sprite art = hero.portraitSprite != null ? 
+hero.portraitSprite : hero.cardSprite;
+Assets\Scripts\UI\FormationUI.cs:531:            Sprite art = hero.portraitSprite != null ? hero.portraitSprite : 
+hero.cardSprite;
+Assets\Scripts\UI\HeroScreenUI.cs:152:            Sprite art = heroSo.cardSprite != null ? heroSo.cardSprite : 
+heroSo.portraitSprite;
+Assets\Scripts\UI\SummonSceneUI.cs:303:        Sprite cardSprite = hero != null ? (hero.cardSprite != null ? 
+hero.cardSprite : hero.portraitSprite) : null;
+Assets\Scripts\UI\SummonSceneUI.cs:304:        if (cardSprite != null) artImg.sprite = cardSprite;
+Assets\Scripts\UI\UpdateHeroUI.cs:345:                Sprite art = currentHeroSo.portraitSprite != null ? 
+currentHeroSo.portraitSprite : currentHeroSo.cardSprite;
+
+

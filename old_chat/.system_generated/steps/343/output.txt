@@ -1,0 +1,9 @@
+Created At: 2026-12-01T23:59:17+07:00
+Completed At: 2026-12-01T23:59:18+07:00
+Command exited with code 0.
+
+Command output:
+vien trang size: (126, 121) center pixel: [255 255 255   0] edge pixel: [255 255 255 255]
+Assets/AssetChuan/vien@2x.png (1316, 1894) center: [0 0 0 0] edge: [0 0 0 0]
+Assets/AssetChuan/vien2@2x.png (1316, 554) center: [249 234 200 255] edge: [0 0 0 0]
+Assets/AssetChuan/vien3@2x.png (1180, 780) center: [39 35 30 39] edge: [11 10  6  0]

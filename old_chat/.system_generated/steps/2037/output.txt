@@ -1,0 +1,154 @@
+Created At: 2026-12-02T17:47:55+07:00
+Completed At: 2026-12-02T17:48:00+07:00
+Command exited with code 0.
+
+Command output:
+
+  Assets\Scenes\dogiamscreen.unity:64:    m_ExtractAmbientOcclusion: 0
+> Assets\Scenes\dogiamscreen.unity:65:    m_Padding: 2
+  Assets\Scenes\dogiamscreen.unity:66:    m_LightmapParameters: {fileID: 0}
+  Assets\Scenes\dogiamscreen.unity:67:    m_LightmapsBakeMode: 1
+  Assets\Scenes\dogiamscreen.unity:111:    minRegionArea: 2
+> Assets\Scenes\dogiamscreen.unity:112:    manualCellSize: 0
+> Assets\Scenes\dogiamscreen.unity:113:    cellSize: 0.16666667
+  Assets\Scenes\dogiamscreen.unity:114:    manualTileSize: 0
+  Assets\Scenes\dogiamscreen.unity:115:    tileSize: 256
+  Assets\Scenes\dogiamscreen.unity:265:    m_VerticalOverflow: 0
+> Assets\Scenes\dogiamscreen.unity:266:    m_LineSpacing: 1
+  Assets\Scenes\dogiamscreen.unity:267:  m_Text: "T\u01B0\u1EDBng"
+  Assets\Scenes\dogiamscreen.unity:268:--- !u!222 &33723935
+  Assets\Scenes\dogiamscreen.unity:1089:  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.VerticalLayoutGroup
+> Assets\Scenes\dogiamscreen.unity:1090:  m_Padding:
+  Assets\Scenes\dogiamscreen.unity:1091:    m_Left: 0
+  Assets\Scenes\dogiamscreen.unity:1092:    m_Right: 0
+  Assets\Scenes\dogiamscreen.unity:1095:  m_ChildAlignment: 1
+> Assets\Scenes\dogiamscreen.unity:1096:  m_Spacing: 25
+  Assets\Scenes\dogiamscreen.unity:1097:  m_ChildForceExpandWidth: 1
+  Assets\Scenes\dogiamscreen.unity:1098:  m_ChildForceExpandHeight: 0
+  Assets\Scenes\dogiamscreen.unity:1161:  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.RectMask2D
+> Assets\Scenes\dogiamscreen.unity:1162:  m_Padding: {x: 0, y: 0, z: 0, w: 0}
+  Assets\Scenes\dogiamscreen.unity:1163:  m_Softness: {x: 0, y: 50}
+  Assets\Scenes\dogiamscreen.unity:1164:--- !u!1 &522679628
+  Assets\Scenes\dogiamscreen.unity:1408:  m_textAlignment: 65535
+> Assets\Scenes\dogiamscreen.unity:1409:  m_characterSpacing: 0
+  Assets\Scenes\dogiamscreen.unity:1410:  m_characterHorizontalScale: 1
+> Assets\Scenes\dogiamscreen.unity:1411:  m_wordSpacing: 0
+> Assets\Scenes\dogiamscreen.unity:1412:  m_lineSpacing: 0
+> Assets\Scenes\dogiamscreen.unity:1413:  m_lineSpacingMax: 0
+> Assets\Scenes\dogiamscreen.unity:1414:  m_paragraphSpacing: 0
+  Assets\Scenes\dogiamscreen.unity:1415:  m_charWidthMaxAdj: 0
+  Assets\Scenes\dogiamscreen.unity:1416:  m_TextWrappingMode: 1
+  Assets\Scenes\dogiamscreen.unity:1575:  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.GridLayoutGroup
+> Assets\Scenes\dogiamscreen.unity:1576:  m_Padding:
+  Assets\Scenes\dogiamscreen.unity:1577:    m_Left: 0
+  Assets\Scenes\dogiamscreen.unity:1578:    m_Right: 0
+  Assets\Scenes\dogiamscreen.unity:1583:  m_StartAxis: 0
+> Assets\Scenes\dogiamscreen.unity:1584:  m_CellSize: {x: 200, y: 200}
+> Assets\Scenes\dogiamscreen.unity:1585:  m_Spacing: {x: 20, y: 10}
+> Assets\Scenes\dogiamscreen.unity:1586:  m_Constraint: 1
+> Assets\Scenes\dogiamscreen.unity:1587:  m_ConstraintCount: 4
+  Assets\Scenes\dogiamscreen.unity:1588:--- !u!1 &607162765
+  Assets\Scenes\dogiamscreen.unity:1589:GameObject:
+  Assets\Scenes\dogiamscreen.unity:1656:    m_VerticalOverflow: 0
+> Assets\Scenes\dogiamscreen.unity:1657:    m_LineSpacing: 1
+  Assets\Scenes\dogiamscreen.unity:1658:  m_Text: "Ph\u1EE5 b\u1EA3n"
+  Assets\Scenes\dogiamscreen.unity:1659:--- !u!222 &607162768
+  Assets\Scenes\dogiamscreen.unity:1852:    m_VerticalOverflow: 0
+> Assets\Scenes\dogiamscreen.unity:1853:    m_LineSpacing: 1
+  Assets\Scenes\dogiamscreen.unity:1854:  m_Text: "Ch\xEDnh"
+  Assets\Scenes\dogiamscreen.unity:1855:--- !u!222 &623020555
+  Assets\Scenes\dogiamscreen.unity:2053:  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.HorizontalLayoutGroup
+> Assets\Scenes\dogiamscreen.unity:2054:  m_Padding:
+  Assets\Scenes\dogiamscreen.unity:2055:    m_Left: 0
+  Assets\Scenes\dogiamscreen.unity:2056:    m_Right: 0
+  Assets\Scenes\dogiamscreen.unity:2059:  m_ChildAlignment: 4
+> Assets\Scenes\dogiamscreen.unity:2060:  m_Spacing: 0
+  Assets\Scenes\dogiamscreen.unity:2061:  m_ChildForceExpandWidth: 1
+  Assets\Scenes\dogiamscreen.unity:2062:  m_ChildForceExpandHeight: 1
+  Assets\Scenes\dogiamscreen.unity:2276:  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.GridLayoutGroup
+> Assets\Scenes\dogiamscreen.unity:2277:  m_Padding:
+  Assets\Scenes\dogiamscreen.unity:2278:    m_Left: 15
+  Assets\Scenes\dogiamscreen.unity:2279:    m_Right: 0
+  Assets\Scenes\dogiamscreen.unity:2284:  m_StartAxis: 0
+> Assets\Scenes\dogiamscreen.unity:2285:  m_CellSize: {x: 250, y: 250}
+> Assets\Scenes\dogiamscreen.unity:2286:  m_Spacing: {x: 20, y: 20}
+> Assets\Scenes\dogiamscreen.unity:2287:  m_Constraint: 1
+> Assets\Scenes\dogiamscreen.unity:2288:  m_ConstraintCount: 3
+  Assets\Scenes\dogiamscreen.unity:2289:--- !u!1 &644672005
+  Assets\Scenes\dogiamscreen.unity:2290:GameObject:
+  Assets\Scenes\dogiamscreen.unity:2357:    m_VerticalOverflow: 0
+> Assets\Scenes\dogiamscreen.unity:2358:    m_LineSpacing: 1
+  Assets\Scenes\dogiamscreen.unity:2359:  m_Text: "Tri\u1EC7u h\u1ED3i"
+  Assets\Scenes\dogiamscreen.unity:2360:--- !u!222 &644672008
+  Assets\Scenes\dogiamscreen.unity:2946:  m_textAlignment: 65535
+> Assets\Scenes\dogiamscreen.unity:2947:  m_characterSpacing: 0
+  Assets\Scenes\dogiamscreen.unity:2948:  m_characterHorizontalScale: 1
+> Assets\Scenes\dogiamscreen.unity:2949:  m_wordSpacing: 0
+> Assets\Scenes\dogiamscreen.unity:2950:  m_lineSpacing: 0
+> Assets\Scenes\dogiamscreen.unity:2951:  m_lineSpacingMax: 0
+> Assets\Scenes\dogiamscreen.unity:2952:  m_paragraphSpacing: 0
+  Assets\Scenes\dogiamscreen.unity:2953:  m_charWidthMaxAdj: 0
+  Assets\Scenes\dogiamscreen.unity:2954:  m_TextWrappingMode: 1
+  Assets\Scenes\dogiamscreen.unity:3159:  m_textAlignment: 65535
+> Assets\Scenes\dogiamscreen.unity:3160:  m_characterSpacing: 0
+  Assets\Scenes\dogiamscreen.unity:3161:  m_characterHorizontalScale: 1
+> Assets\Scenes\dogiamscreen.unity:3162:  m_wordSpacing: 0
+> Assets\Scenes\dogiamscreen.unity:3163:  m_lineSpacing: 0
+> Assets\Scenes\dogiamscreen.unity:3164:  m_lineSpacingMax: 0
+> Assets\Scenes\dogiamscreen.unity:3165:  m_paragraphSpacing: 0
+  Assets\Scenes\dogiamscreen.unity:3166:  m_charWidthMaxAdj: 0
+  Assets\Scenes\dogiamscreen.unity:3167:  m_TextWrappingMode: 1
+  Assets\Scenes\dogiamscreen.unity:3428:  m_textAlignment: 65535
+> Assets\Scenes\dogiamscreen.unity:3429:  m_characterSpacing: 0
+  Assets\Scenes\dogiamscreen.unity:3430:  m_characterHorizontalScale: 1
+> Assets\Scenes\dogiamscreen.unity:3431:  m_wordSpacing: 0
+> Assets\Scenes\dogiamscreen.unity:3432:  m_lineSpacing: 0
+> Assets\Scenes\dogiamscreen.unity:3433:  m_lineSpacingMax: 0
+> Assets\Scenes\dogiamscreen.unity:3434:  m_paragraphSpacing: 0
+  Assets\Scenes\dogiamscreen.unity:3435:  m_charWidthMaxAdj: 0
+  Assets\Scenes\dogiamscreen.unity:3436:  m_TextWrappingMode: 1
+  Assets\Scenes\dogiamscreen.unity:4067:  m_VerticalScrollbarVisibility: 2
+> Assets\Scenes\dogiamscreen.unity:4068:  m_HorizontalScrollbarSpacing: -3
+> Assets\Scenes\dogiamscreen.unity:4069:  m_VerticalScrollbarSpacing: -3
+  Assets\Scenes\dogiamscreen.unity:4070:  m_OnValueChanged:
+  Assets\Scenes\dogiamscreen.unity:4071:    m_PersistentCalls:
+  Assets\Scenes\dogiamscreen.unity:4363:  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.GridLayoutGroup
+> Assets\Scenes\dogiamscreen.unity:4364:  m_Padding:
+  Assets\Scenes\dogiamscreen.unity:4365:    m_Left: 25
+  Assets\Scenes\dogiamscreen.unity:4366:    m_Right: 25
+  Assets\Scenes\dogiamscreen.unity:4371:  m_StartAxis: 0
+> Assets\Scenes\dogiamscreen.unity:4372:  m_CellSize: {x: 300, y: 415}
+> Assets\Scenes\dogiamscreen.unity:4373:  m_Spacing: {x: 25, y: 25}
+> Assets\Scenes\dogiamscreen.unity:4374:  m_Constraint: 1
+> Assets\Scenes\dogiamscreen.unity:4375:  m_ConstraintCount: 3
+  Assets\Scenes\dogiamscreen.unity:4376:--- !u!114 &1346667674
+  Assets\Scenes\dogiamscreen.unity:4377:MonoBehaviour:
+  Assets\Scenes\dogiamscreen.unity:4458:    m_VerticalOverflow: 0
+> Assets\Scenes\dogiamscreen.unity:4459:    m_LineSpacing: 1
+  Assets\Scenes\dogiamscreen.unity:4460:  m_Text: "T\xFAi"
+  Assets\Scenes\dogiamscreen.unity:4461:--- !u!222 &1364560478
+  Assets\Scenes\dogiamscreen.unity:5061:  m_textAlignment: 65535
+> Assets\Scenes\dogiamscreen.unity:5062:  m_characterSpacing: 0
+  Assets\Scenes\dogiamscreen.unity:5063:  m_characterHorizontalScale: 1
+> Assets\Scenes\dogiamscreen.unity:5064:  m_wordSpacing: 0
+> Assets\Scenes\dogiamscreen.unity:5065:  m_lineSpacing: 0
+> Assets\Scenes\dogiamscreen.unity:5066:  m_lineSpacingMax: 0
+> Assets\Scenes\dogiamscreen.unity:5067:  m_paragraphSpacing: 0
+  Assets\Scenes\dogiamscreen.unity:5068:  m_charWidthMaxAdj: 0
+  Assets\Scenes\dogiamscreen.unity:5069:  m_TextWrappingMode: 1
+  Assets\Scenes\dogiamscreen.unity:5204:  m_VerticalScrollbarVisibility: 2
+> Assets\Scenes\dogiamscreen.unity:5205:  m_HorizontalScrollbarSpacing: -3
+> Assets\Scenes\dogiamscreen.unity:5206:  m_VerticalScrollbarSpacing: -3
+  Assets\Scenes\dogiamscreen.unity:5207:  m_OnValueChanged:
+  Assets\Scenes\dogiamscreen.unity:5208:    m_PersistentCalls:
+  Assets\Scenes\dogiamscreen.unity:6459:  m_textAlignment: 65535
+> Assets\Scenes\dogiamscreen.unity:6460:  m_characterSpacing: 0
+  Assets\Scenes\dogiamscreen.unity:6461:  m_characterHorizontalScale: 1
+> Assets\Scenes\dogiamscreen.unity:6462:  m_wordSpacing: 0
+> Assets\Scenes\dogiamscreen.unity:6463:  m_lineSpacing: 0
+> Assets\Scenes\dogiamscreen.unity:6464:  m_lineSpacingMax: 0
+> Assets\Scenes\dogiamscreen.unity:6465:  m_paragraphSpacing: 0
+  Assets\Scenes\dogiamscreen.unity:6466:  m_charWidthMaxAdj: 0
+  Assets\Scenes\dogiamscreen.unity:6467:  m_TextWrappingMode: 1
+
+

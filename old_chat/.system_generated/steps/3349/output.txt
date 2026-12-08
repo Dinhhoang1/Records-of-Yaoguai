@@ -1,0 +1,69 @@
+Created At: 2026-12-03T01:46:33+07:00
+Completed At: 2026-12-03T01:46:35+07:00
+Command exited with code 0.
+
+Command output:
+
+FullName                                                                                                          
+--------                                                                                                          
+D:\CompleteBuild\GameCki\Assets\Sound\2026-11-25-12-14-51_1.wav                                                   
+D:\CompleteBuild\GameCki\Assets\Sound\click-sound.wav                                                             
+D:\CompleteBuild\GameCki\Assets\Sound\freesound_community-clouds-29191.mp3                                        
+D:\CompleteBuild\GameCki\Assets\Sound\lose(1).WAV                                                                 
+D:\CompleteBuild\GameCki\Assets\Sound\lose.WAV                                                                    
+D:\CompleteBuild\GameCki\Assets\Sound\musicbgcb.WAV                                                               
+D:\CompleteBuild\GameCki\Assets\Sound\sfxcbrage.WAV                                                               
+D:\CompleteBuild\GameCki\Assets\Sound\sfxcombat.WAV                                                               
+D:\CompleteBuild\GameCki\Assets\Sound\stage_lose_sound.wav                                                        
+D:\CompleteBuild\GameCki\Assets\Sound\stage_win_fanfare.wav                                                       
+D:\CompleteBuild\GameCki\Assets\Sound\sumcard.WAV                                                                 
+D:\CompleteBuild\GameCki\Assets\Sound\uplv(1).WAV                                                                 
+D:\CompleteBuild\GameCki\Assets\Sound\uplv.WAV                                                                    
+D:\CompleteBuild\GameCki\Assets\Sound\Victory-Sound-Effect.wav                                                    
+D:\CompleteBuild\GameCki\Assets\Sound\win(1).WAV                                                                  
+D:\CompleteBuild\GameCki\Assets\Sound\win(2).WAV                                                                  
+D:\CompleteBuild\GameCki\Assets\Sound\win.WAV                                                                     
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Fonts\Fz-Thu-Phap-Giao-Long-Full SDF.asset                           
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Fonts\Fz-Thu-Phap-Giao-Long-Full SDF.asset.meta                      
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Fonts\Fz-Thu-Phap-Giao-Long-Full.ttf                                 
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Fonts\LiberationSans.ttf                                             
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Resources\Fonts & Materials\LiberationSans SDF - Drop Shadow.mat     
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Resources\Fonts & Materials\LiberationSans SDF - Drop Shadow.mat.meta
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Resources\Fonts & Materials\LiberationSans SDF - Fallback.asset      
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Resources\Fonts & Materials\LiberationSans SDF - Fallback.asset.meta 
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Resources\Fonts & Materials\LiberationSans SDF - Outline.mat         
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Resources\Fonts & Materials\LiberationSans SDF - Outline.mat.meta    
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Resources\Fonts & Materials\LiberationSans SDF.asset                 
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Resources\Fonts & Materials\LiberationSans SDF.asset.meta            
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\SDFFunctions.hlsl                                            
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\SDFFunctions.hlsl.meta                                       
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\TMP_SDF Overlay.shader                                       
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\TMP_SDF Overlay.shader.meta                                  
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\TMP_SDF SSD.shader                                           
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\TMP_SDF SSD.shader.meta                                      
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\TMP_SDF-HDRP LIT.shadergraph                                 
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\TMP_SDF-HDRP LIT.shadergraph.meta                            
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\TMP_SDF-HDRP UNLIT.shadergraph                               
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\TMP_SDF-HDRP UNLIT.shadergraph.meta                          
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Masking.shader                                
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Masking.shader.meta                           
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Overlay.shader                                
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Overlay.shader.meta                           
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile SSD.shader                                    
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile SSD.shader.meta                               
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile-2-Pass.shader                                 
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile-2-Pass.shader.meta                            
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile.shader                                        
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile.shader.meta                                   
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\TMP_SDF-Surface-Mobile.shader                                
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\TMP_SDF-Surface-Mobile.shader.meta                           
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\TMP_SDF-Surface.shader                                       
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\TMP_SDF-Surface.shader.meta                                  
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\TMP_SDF-URP Lit.shadergraph                                  
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\TMP_SDF-URP Lit.shadergraph.meta                             
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\TMP_SDF-URP Unlit.shadergraph                                
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\TMP_SDF-URP Unlit.shadergraph.meta                           
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\TMP_SDF.shader                                               
+D:\CompleteBuild\GameCki\Assets\TextMesh Pro\Shaders\TMP_SDF.shader.meta                                          
+
+

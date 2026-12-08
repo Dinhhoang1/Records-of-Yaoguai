@@ -1,0 +1,147 @@
+Created At: 2026-12-02T17:47:54+07:00
+Completed At: 2026-12-02T17:47:58+07:00
+Command exited with code 0.
+
+Command output:
+
+  Assets\Scenes\heroscreen.unity:111:    minRegionArea: 2
+> Assets\Scenes\heroscreen.unity:112:    manualCellSize: 0
+> Assets\Scenes\heroscreen.unity:113:    cellSize: 0.16666667
+  Assets\Scenes\heroscreen.unity:114:    manualTileSize: 0
+  Assets\Scenes\heroscreen.unity:115:    tileSize: 256
+  Assets\Scenes\heroscreen.unity:265:    m_VerticalOverflow: 0
+> Assets\Scenes\heroscreen.unity:266:    m_LineSpacing: 1
+  Assets\Scenes\heroscreen.unity:267:  m_Text: "T\u01B0\u1EDBng"
+  Assets\Scenes\heroscreen.unity:268:--- !u!222 &33723935
+  Assets\Scenes\heroscreen.unity:346:  m_StartAxis: 0
+> Assets\Scenes\heroscreen.unity:347:  m_CellSize: {x: 300, y: 415}
+> Assets\Scenes\heroscreen.unity:348:  m_Spacing: {x: 25, y: 25}
+> Assets\Scenes\heroscreen.unity:349:  m_Constraint: 1
+> Assets\Scenes\heroscreen.unity:350:  m_ConstraintCount: 3
+  Assets\Scenes\heroscreen.unity:351:--- !u!1 &134343596
+  Assets\Scenes\heroscreen.unity:352:GameObject:
+  Assets\Scenes\heroscreen.unity:674:  m_EditorClassIdentifier: Assembly-CSharp::HeroScreenUI
+> Assets\Scenes\heroscreen.unity:675:  heroCardPrefab: {fileID: 7138838619758976032, guid: 
+9a575eacd0c5530479d5282e9d8d064e, type: 3}
+  Assets\Scenes\heroscreen.unity:676:  ownedGrid: {fileID: 1686821209}
+  Assets\Scenes\heroscreen.unity:677:  unownedGrid: {fileID: 119780678}
+  Assets\Scenes\heroscreen.unity:851:  m_ChildAlignment: 1
+> Assets\Scenes\heroscreen.unity:852:  m_Spacing: 25
+  Assets\Scenes\heroscreen.unity:853:  m_ChildForceExpandWidth: 1
+  Assets\Scenes\heroscreen.unity:854:  m_ChildForceExpandHeight: 0
+  Assets\Scenes\heroscreen.unity:1464:  m_textAlignment: 65535
+> Assets\Scenes\heroscreen.unity:1465:  m_characterSpacing: 0
+  Assets\Scenes\heroscreen.unity:1466:  m_characterHorizontalScale: 1
+> Assets\Scenes\heroscreen.unity:1467:  m_wordSpacing: 0
+> Assets\Scenes\heroscreen.unity:1468:  m_lineSpacing: 0
+> Assets\Scenes\heroscreen.unity:1469:  m_lineSpacingMax: 0
+> Assets\Scenes\heroscreen.unity:1470:  m_paragraphSpacing: 0
+  Assets\Scenes\heroscreen.unity:1471:  m_charWidthMaxAdj: 0
+  Assets\Scenes\heroscreen.unity:1472:  m_TextWrappingMode: 1
+  Assets\Scenes\heroscreen.unity:1651:    m_VerticalOverflow: 0
+> Assets\Scenes\heroscreen.unity:1652:    m_LineSpacing: 1
+  Assets\Scenes\heroscreen.unity:1653:  m_Text: "Ph\u1EE5 b\u1EA3n"
+  Assets\Scenes\heroscreen.unity:1654:--- !u!222 &607162768
+  Assets\Scenes\heroscreen.unity:1905:    m_VerticalOverflow: 0
+> Assets\Scenes\heroscreen.unity:1906:    m_LineSpacing: 1
+  Assets\Scenes\heroscreen.unity:1907:  m_Text: "Ch\xEDnh"
+  Assets\Scenes\heroscreen.unity:1908:--- !u!222 &623020555
+  Assets\Scenes\heroscreen.unity:2112:  m_ChildAlignment: 4
+> Assets\Scenes\heroscreen.unity:2113:  m_Spacing: 0
+  Assets\Scenes\heroscreen.unity:2114:  m_ChildForceExpandWidth: 1
+  Assets\Scenes\heroscreen.unity:2115:  m_ChildForceExpandHeight: 1
+  Assets\Scenes\heroscreen.unity:2312:    m_VerticalOverflow: 0
+> Assets\Scenes\heroscreen.unity:2313:    m_LineSpacing: 1
+  Assets\Scenes\heroscreen.unity:2314:  m_Text: "Tri\u1EC7u h\u1ED3i"
+  Assets\Scenes\heroscreen.unity:2315:--- !u!222 &644672008
+  Assets\Scenes\heroscreen.unity:3018:  m_textAlignment: 65535
+> Assets\Scenes\heroscreen.unity:3019:  m_characterSpacing: 0
+  Assets\Scenes\heroscreen.unity:3020:  m_characterHorizontalScale: 1
+> Assets\Scenes\heroscreen.unity:3021:  m_wordSpacing: 0
+> Assets\Scenes\heroscreen.unity:3022:  m_lineSpacing: 0
+> Assets\Scenes\heroscreen.unity:3023:  m_lineSpacingMax: 0
+> Assets\Scenes\heroscreen.unity:3024:  m_paragraphSpacing: 0
+  Assets\Scenes\heroscreen.unity:3025:  m_charWidthMaxAdj: 0
+  Assets\Scenes\heroscreen.unity:3026:  m_TextWrappingMode: 1
+  Assets\Scenes\heroscreen.unity:3381:  m_textAlignment: 65535
+> Assets\Scenes\heroscreen.unity:3382:  m_characterSpacing: 0
+  Assets\Scenes\heroscreen.unity:3383:  m_characterHorizontalScale: 1
+> Assets\Scenes\heroscreen.unity:3384:  m_wordSpacing: 0
+> Assets\Scenes\heroscreen.unity:3385:  m_lineSpacing: 0
+> Assets\Scenes\heroscreen.unity:3386:  m_lineSpacingMax: 0
+> Assets\Scenes\heroscreen.unity:3387:  m_paragraphSpacing: 0
+  Assets\Scenes\heroscreen.unity:3388:  m_charWidthMaxAdj: 0
+  Assets\Scenes\heroscreen.unity:3389:  m_TextWrappingMode: 1
+  Assets\Scenes\heroscreen.unity:3518:  m_StartAxis: 0
+> Assets\Scenes\heroscreen.unity:3519:  m_CellSize: {x: 250, y: 250}
+> Assets\Scenes\heroscreen.unity:3520:  m_Spacing: {x: 20, y: 20}
+> Assets\Scenes\heroscreen.unity:3521:  m_Constraint: 1
+> Assets\Scenes\heroscreen.unity:3522:  m_ConstraintCount: 3
+  Assets\Scenes\heroscreen.unity:3523:--- !u!1 &1038154255
+  Assets\Scenes\heroscreen.unity:3524:GameObject:
+  Assets\Scenes\heroscreen.unity:3616:  m_textAlignment: 65535
+> Assets\Scenes\heroscreen.unity:3617:  m_characterSpacing: 0
+  Assets\Scenes\heroscreen.unity:3618:  m_characterHorizontalScale: 1
+> Assets\Scenes\heroscreen.unity:3619:  m_wordSpacing: 0
+> Assets\Scenes\heroscreen.unity:3620:  m_lineSpacing: 0
+> Assets\Scenes\heroscreen.unity:3621:  m_lineSpacingMax: 0
+> Assets\Scenes\heroscreen.unity:3622:  m_paragraphSpacing: 0
+  Assets\Scenes\heroscreen.unity:3623:  m_charWidthMaxAdj: 0
+  Assets\Scenes\heroscreen.unity:3624:  m_TextWrappingMode: 1
+  Assets\Scenes\heroscreen.unity:4068:  m_VerticalScrollbarVisibility: 2
+> Assets\Scenes\heroscreen.unity:4069:  m_HorizontalScrollbarSpacing: -3
+> Assets\Scenes\heroscreen.unity:4070:  m_VerticalScrollbarSpacing: -3
+  Assets\Scenes\heroscreen.unity:4071:  m_OnValueChanged:
+  Assets\Scenes\heroscreen.unity:4072:    m_PersistentCalls:
+  Assets\Scenes\heroscreen.unity:4369:    m_VerticalOverflow: 0
+> Assets\Scenes\heroscreen.unity:4370:    m_LineSpacing: 1
+  Assets\Scenes\heroscreen.unity:4371:  m_Text: "T\xFAi"
+  Assets\Scenes\heroscreen.unity:4372:--- !u!222 &1364560478
+  Assets\Scenes\heroscreen.unity:4841:  m_StartAxis: 0
+> Assets\Scenes\heroscreen.unity:4842:  m_CellSize: {x: 200, y: 200}
+> Assets\Scenes\heroscreen.unity:4843:  m_Spacing: {x: 20, y: 10}
+> Assets\Scenes\heroscreen.unity:4844:  m_Constraint: 1
+> Assets\Scenes\heroscreen.unity:4845:  m_ConstraintCount: 4
+  Assets\Scenes\heroscreen.unity:4846:--- !u!1 &1479743101
+  Assets\Scenes\heroscreen.unity:4847:GameObject:
+  Assets\Scenes\heroscreen.unity:5434:  m_textAlignment: 65535
+> Assets\Scenes\heroscreen.unity:5435:  m_characterSpacing: 0
+  Assets\Scenes\heroscreen.unity:5436:  m_characterHorizontalScale: 1
+> Assets\Scenes\heroscreen.unity:5437:  m_wordSpacing: 0
+> Assets\Scenes\heroscreen.unity:5438:  m_lineSpacing: 0
+> Assets\Scenes\heroscreen.unity:5439:  m_lineSpacingMax: 0
+> Assets\Scenes\heroscreen.unity:5440:  m_paragraphSpacing: 0
+  Assets\Scenes\heroscreen.unity:5441:  m_charWidthMaxAdj: 0
+  Assets\Scenes\heroscreen.unity:5442:  m_TextWrappingMode: 1
+  Assets\Scenes\heroscreen.unity:5703:  m_textAlignment: 65535
+> Assets\Scenes\heroscreen.unity:5704:  m_characterSpacing: 0
+  Assets\Scenes\heroscreen.unity:5705:  m_characterHorizontalScale: 1
+> Assets\Scenes\heroscreen.unity:5706:  m_wordSpacing: 0
+> Assets\Scenes\heroscreen.unity:5707:  m_lineSpacing: 0
+> Assets\Scenes\heroscreen.unity:5708:  m_lineSpacingMax: 0
+> Assets\Scenes\heroscreen.unity:5709:  m_paragraphSpacing: 0
+  Assets\Scenes\heroscreen.unity:5710:  m_charWidthMaxAdj: 0
+  Assets\Scenes\heroscreen.unity:5711:  m_TextWrappingMode: 1
+  Assets\Scenes\heroscreen.unity:5817:  m_StartAxis: 0
+> Assets\Scenes\heroscreen.unity:5818:  m_CellSize: {x: 300, y: 415}
+> Assets\Scenes\heroscreen.unity:5819:  m_Spacing: {x: 25, y: 25}
+> Assets\Scenes\heroscreen.unity:5820:  m_Constraint: 1
+> Assets\Scenes\heroscreen.unity:5821:  m_ConstraintCount: 3
+  Assets\Scenes\heroscreen.unity:5822:--- !u!1 &1699572684
+  Assets\Scenes\heroscreen.unity:5823:GameObject:
+  Assets\Scenes\heroscreen.unity:6896:  m_VerticalScrollbarVisibility: 2
+> Assets\Scenes\heroscreen.unity:6897:  m_HorizontalScrollbarSpacing: -3
+> Assets\Scenes\heroscreen.unity:6898:  m_VerticalScrollbarSpacing: -3
+  Assets\Scenes\heroscreen.unity:6899:  m_OnValueChanged:
+  Assets\Scenes\heroscreen.unity:6900:    m_PersistentCalls:
+  Assets\Scenes\heroscreen.unity:7162:  m_textAlignment: 65535
+> Assets\Scenes\heroscreen.unity:7163:  m_characterSpacing: 0
+  Assets\Scenes\heroscreen.unity:7164:  m_characterHorizontalScale: 1
+> Assets\Scenes\heroscreen.unity:7165:  m_wordSpacing: 0
+> Assets\Scenes\heroscreen.unity:7166:  m_lineSpacing: 0
+> Assets\Scenes\heroscreen.unity:7167:  m_lineSpacingMax: 0
+> Assets\Scenes\heroscreen.unity:7168:  m_paragraphSpacing: 0
+  Assets\Scenes\heroscreen.unity:7169:  m_charWidthMaxAdj: 0
+  Assets\Scenes\heroscreen.unity:7170:  m_TextWrappingMode: 1
+
+

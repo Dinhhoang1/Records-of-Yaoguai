@@ -1,0 +1,5 @@
+ScenarioA (1-1 Win): won=True, stars=3, rounds=1, events=5, rageUsed=False, exp=27, silver=1500, gold=30
+ScenarioB (1-10 Boss): won=True, stars=3, rounds=3, effectsTriggered=True, enemies=3
+ScenarioC (15-10 Loss): won=False, stars=0, rounds=1, silver=0, gold=0
+ScenarioD (Fallback): fallback=True, pCount=1, eCount=2, won=True
+TOTAL_ISSUES=0

@@ -1,0 +1,7 @@
+StarterChest: ok=True, silver=50000->60000, gold=500->550, pills=100->130
+EquipChestR: ok=True, w1=1, a1=1
+EquipSwapUnequip: eq1=True, eq2=True, uneq=True, cpBase=1720, cpEq1=1980, cpEq2=2280, cpAfterUneq=1720
+Synthesize: created=hero_conhau, dupBlocked=True
+StarUpWithFrag: ok=True, star=2, remFrag=5, cpAfterStar=1885
+ConsumablePeach: ok=True, stamina=100->130
+TOTAL_ISSUES=0

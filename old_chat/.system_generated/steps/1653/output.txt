@@ -1,0 +1,16 @@
+Created At: 2026-12-02T12:54:03+07:00
+Completed At: 2026-12-02T12:54:09+07:00
+Command exited with code 0.
+
+Command output:
+
+Name              
+----              
+danhlai.png       
+danhlai.png.meta  
+exp char.png      
+exp char.png.meta 
+thanh exp.png     
+thanh exp.png.meta
+
+

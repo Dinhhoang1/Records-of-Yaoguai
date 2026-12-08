@@ -1,0 +1,9 @@
+RowCount=3
+  [0] shop_ticket: name="Chiêu Yêu Phiên", price="200", desc="Dùng để triệu hồi Yêu Ma trong điện Triệu Hồi."
+  [1] shop_long_chau: name="Long Châu", price="25", desc="Dùng để hồi ngay 25 Thể lực. | Ưu đãi 25 KNB: còn 5/5 lượt đầu."
+  [2] shop_hon_dang: name="Hồn Đăng", price="25", desc="Dùng để khôi phục ngay 10 Pháp lực. | Ưu đãi 25 KNB: còn 5/5 lượt đầu."
+Buy Ticket: gold 1000 -> 800, tickets 16 -> 17
+Buy LongChau: after5=675 (priceNow=50), after6=625, count=10
+Buy HonDang: after5=500 (priceNow=50), after6=450, count=17
+Use in Bag: stamina 50->75, activity 20->30, lcLeft=9, hdLeft=16
+TOTAL_ISSUES=0

@@ -1,0 +1,111 @@
+Created At: 2026-12-03T01:29:18+07:00
+Completed At: 2026-12-03T01:29:19+07:00
+Command exited with code 0.
+
+Command output:
+Usage: unity open [options] [project]
+
+Open a Unity project with the correct Editor version
+
+Arguments:
+  project                       Project name, glob pattern, or file path
+                                (defaults to current directory)
+
+Options:
+  --editor-version <version>    Override project Editor version (e.g.
+                                2021.3.4f1) (env: UNITY_EDITOR_VERSION)
+  -e, --editor-path <path>      Use this Unity Editor application path
+  -a, --architecture <arch>     Editor architecture (x86_64 or arm64) (default:
+                                "unknown", env: UNITY_ARCHITECTURE)
+  --build-target <target>       Pass -buildTarget to Unity (e.g. StandaloneOSX)
+  --build-target-group <group>  Pass -buildTargetGroup to Unity
+  --args <string>               Extra arguments passed to Unity
+  --wait                        Wait for the Editor to exit instead of returning
+                                right away
+  -h, --help                    display help for command
+
+Global Options:
+  -V, --version                 output the version number
+  --format <format>             Output format: human, json, tsv, ndjson, github
+                                (env: UNITY_FORMAT)
+  --json                        Shorthand for --format json
+  --no-banner                   Suppress the startup banner (env:
+                                UNITY_NO_BANNER)
+  --no-pager                    Disable the pager for long output (env:
+                                UNITY_NO_PAGER)
+  --non-interactive             Disable interactive prompts. Useful in CI/CD
+                                environments. (env: UNITY_NON_INTERACTIVE)
+  --quiet                       Suppress informational output (env: UNITY_QUIET)
+  --verbose                     Show full error details including stack traces
+                                on failure (env: UNITY_VERBOSE)
+  --color <mode>                Control colored output (choices: "auto",
+                                "always", "never")
+  --no-color                    Disable colored output (shorthand for --color
+                                never)
+  --proxy <url>                 HTTP/HTTPS/SOCKS/PAC proxy URL. Examples:
+                                http://<user>:<pass>@host:8080,
+                                socks5://host:1080, pac+http://wpad/proxy.pac
+                                (env: UNITY_PROXY)
+  --proxy-disable               Disable proxy for this invocation, ignoring all
+                                sources
+  --log-proxy                   Log every outbound request to proxy-request.json
+                                for this run. Off by default; typically used
+                                once when reproducing a proxy issue for support.
+                                Also settable via UNITY_LOG_PROXY=1 or the
+                                proxyRequestLogging user setting. (env:
+                                UNITY_LOG_PROXY)
+  --no-log-proxy                Opt out of --log-proxy / UNITY_LOG_PROXY / the
+                                persisted user setting for this run. Use when
+                                logging is enabled globally but you want one
+                                clean invocation.
+
+The project argument is matched against the Hub project registry first:
+  - Exact name or path → opens immediately
+  - Glob pattern (e.g. "My Game*") → prompts to select when multiple match
+  - No registry match → falls back to treating the argument as a file system path
+
+Examples:
+  $ unity open
+  $ unity open "My Game"
+  $ unity open "My Game*"
+  $ unity open /path/to/project
+  $ unity open . --editor-version 6000.0.0f1
+
+Name                 LastWriteTime        
+----                 -------------        
+Editor-prev.log      12/3/2026 1:27:21 AM 
+Editor.log           12/3/2026 1:28:26 AM 
+UnityBugReporter.log 10/10/2026 9:44:35 PM
+upm.log              12/3/2026 1:28:26 AM 
+  External correlation Id: 7324123139146857232
+  Machine Id:              QigxdPwjNDFc648gUd4Dhk3YZs4=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-dinhhoang" (connect: 0.00s, validation: 0.00s, handshake: 0.03s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-dinhhoang-notifications" at "2026-12-02T18:27:20.9756812Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968263798237-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.04s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.13f1\Editor\Unity.exe
+-projectpath
+D:\CompleteBuild\GameCki
+-acceptSoftwareTermsForThisRunOnly
+-useHub
+-hubIPC
+-cloudEnvironment
+production
+-hubSessionId
+115f834e-23fa-433d-a38c-a2c3b6a96d67
+-accessToken
+-KfeosE1DsWwguIpF5PxkJVFdRFP9y7WZn_T2Z16v9w011f
+Successfully changed project path to: D:\CompleteBuild\GameCki
+D:/CompleteBuild/GameCki
+
+

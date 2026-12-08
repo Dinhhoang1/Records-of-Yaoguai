@@ -1,0 +1,3 @@
+DuringCombat: bgmVol=0.65, combatSfxVol=0.42, bgmOnNormal=True, bgmOnRage=True
+AtWinResult: bgmOff=True, winSfxPlaying=True
+TOTAL_ISSUES=0

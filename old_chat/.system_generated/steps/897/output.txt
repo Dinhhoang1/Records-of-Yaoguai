@@ -1,0 +1,17 @@
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+editor.set_auto_tick	true	{"enabled":true,"intervalMs":16,"persisted":true}	{"enabled":"true"}
+Command	Success	Result	Parameters
+script	true	{"result":"OK: Applied non-data UI polish across sumscreen, UICombat, heroscreen, dogiamscreen, MHoi1, mainscreen, updatehero.","diagnostics":[],"compileMs":2858,"executeMs":4699,"assemblyName":"PipelineRunScript_ApplyNonDataUIPolish_35ff6dc364cc456a86125262d7f2a935"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\ApplyNonDataUIPolish.cs","entry":"ApplyNonDataUIPolish.ApplyAll"}
+Command	Success	Result	Parameters
+editor.playmode	true	null	
+Command	Success	Result	Parameters
+script	true	{"result":"afterXepTran_storageActive=False, afterPlus_storageActive=True","diagnostics":[],"compileMs":2266,"executeMs":1242,"assemblyName":"PipelineRunScript_VerifyPolishedTour_76473167f0214015a9a57872ba465ec4"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\VerifyPolishedTour.cs","entry":"VerifyPolishedTour.GoHeroXepTran"}
+Command	Success	Result	Parameters
+editor.playmode	true	null	
+Command	Success	Result	Parameters
+editor.set_auto_tick	true	{"enabled":false,"intervalMs":16,"persisted":true}	{"enabled":"false"}
+Command	Success	Result	Parameters
+console	true	{"entries":[],"cursor":353,"session":"2a63a28ac3e44d2b8e75d46c4a578537","returned":0,"dropped":false,"reset":false,"counts":{"error":14,"warn":0,"log":339},"groundTruth":{"sampledUtc":"2026-12-01T19:13:35.7304363Z","ageMs":177,"compilationFailed":false,"compiling":false,"consoleErrors":0,"consoleWarnings":0,"consoleLogs":5,"seeded":true}}	

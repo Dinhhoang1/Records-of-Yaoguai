@@ -1,0 +1,14 @@
+Created At: 2026-12-02T23:14:11+07:00
+Completed At: 2026-12-02T23:14:14+07:00
+Command exited with code 0.
+
+Command output:
+
+Name                               Length LastWriteTime        
+----                               ------ -------------        
+uploaded_media_0_1796228022295.wav 426062 12/2/2026 11:13:42 PM
+uploaded_media_1_1796228022295.wav 495694 12/2/2026 11:13:42 PM
+uploaded_media_1796227328485.wav   786510 12/2/2026 11:02:08 PM
+media_1796226706349_42295bfd.png    25228 12/2/2026 10:52:06 PM
+
+

@@ -1,0 +1,18 @@
+Created At: 2026-12-03T10:28:49+07:00
+Completed At: 2026-12-03T10:28:53+07:00
+Command exited with code 0.
+
+Command output:
+hero_bachmuc     | Bách Mục Quỷ       | bachmucquycard.png   | x=[105..1505] y=[2025..2252] h=227 bg=(254, 254, 254)
+hero_conhau      | Côn Hầu            | conhau.png           | x=[89..1509] y=[2024..2286] h=262 bg=(255, 255, 255)
+hero_hoyeu       | Hồ Yêu             | hoyeu.png            | x=[161..1458] y=[2004..2227] h=223 bg=(255, 255, 255)
+hero_macay       | Ma Cây             | macaycard.png        | x=[89..1509] y=[2024..2286] h=262 bg=(255, 255, 255)
+hero_mamecon     | Ma Mẹ Con          | mamecon.png          | x=[161..1458] y=[2004..2227] h=223 bg=(255, 255, 255)
+hero_quancu      | Quân Cù            | quancu.png           | x=[89..1509] y=[2024..2286] h=262 bg=(255, 255, 255)
+hero_quanma      | Quân Ma            | quanmacard.png       | x=[89..1509] y=[2024..2286] h=262 bg=(255, 255, 255)
+hero_quydaxoa    | Quỷ Dạ Xoa         | quydaxoa.png         | x=[161..1458] y=[2004..2227] h=223 bg=(255, 255, 255)
+hero_quytannuong | Quỷ Tân Nương      | quytannuongcard.png  | x=[161..1458] y=[2004..2227] h=223 bg=(255, 255, 255)
+hero_ruayeu      | Rùa Yêu            | ruayeu.png           | x=[89..1509] y=[2024..2286] h=262 bg=(255, 255, 255)
+hero_thantrung   | Thần Trùng         | thantrung.png        | x=[161..1458] y=[2004..2227] h=223 bg=(255, 255, 255)
+hero_yeuho       | Yêu Hổ             | yeuho.png            | x=[161..1458] y=[2004..2227] h=223 bg=(255, 255, 255)
+hero_yeuke       | Yêu Kê             | yeuke.png            | x=[105..1505] y=[2025..2252] h=227 bg=(254, 254, 254)

@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0de81a8149594d1438e4bca4fd7726cd, type: 3}
+  m_Name: HeroUpgradeConfig
+  m_EditorClassIdentifier: Assembly-CSharp::HeroUpgradeConfigSO
+  levelUpItemId: item_exp_pill
+  baseExpItemCost: 30
+  expItemCostPerLevel: 15
+  baseLevelSilverCost: 0
+  silverCostPerLevel: 0
+  maxHeroLevel: 100
+  levelCapBonusPerStar: 20
+  maxBreakthroughTier: 10
+  breakthroughTiers:
+  - targetTier: 1
+    requiredHeroLevel: 20
+    materialItemId: item_break_stone
+    materialCost: 15
+    silverCost: 0
+  - targetTier: 2
+    requiredHeroLevel: 40
+    materialItemId: item_break_stone
+    materialCost: 30
+    silverCost: 0
+  - targetTier: 3
+    requiredHeroLevel: 60
+    materialItemId: item_break_stone
+    materialCost: 45
+    silverCost: 0
+  - targetTier: 4
+    requiredHeroLevel: 80
+    materialItemId: item_break_stone
+    materialCost: 60
+    silverCost: 0
+  - targetTier: 5
+    requiredHeroLevel: 100
+    materialItemId: item_break_stone
+    materialCost: 75
+    silverCost: 0
+  - targetTier: 6
+    requiredHeroLevel: 120
+    materialItemId: item_break_stone
+    materialCost: 90
+    silverCost: 0
+  - targetTier: 7
+    requiredHeroLevel: 140
+    materialItemId: item_break_stone
+    materialCost: 105
+    silverCost: 0
+  - targetTier: 8
+    requiredHeroLevel: 160
+    materialItemId: item_break_stone
+    materialCost: 120
+    silverCost: 0
+  - targetTier: 9
+    requiredHeroLevel: 180
+    materialItemId: item_break_stone
+    materialCost: 135
+    silverCost: 0
+  - targetTier: 10
+    requiredHeroLevel: 200
+    materialItemId: item_break_stone
+    materialCost: 150
+    silverCost: 0
+  maxStarLevel: 5
+  starUpTiers:
+  - targetStar: 1
+    fragmentCost: 30
+    silverCost: 5000
+  - targetStar: 2
+    fragmentCost: 90
+    silverCost: 10000
+  - targetStar: 3
+    fragmentCost: 150
+    silverCost: 15000
+  - targetStar: 4
+    fragmentCost: 210
+    silverCost: 20000
+  - targetStar: 5
+    fragmentCost: 270
+    silverCost: 25000

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11bdabe00bd94e1438f81005955a7c15, type: 3}
+  m_Name: item_hon_dang
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDataSO
+  itemId: item_hon_dang
+  itemName: "H\u1ED3n \u0110\u0103ng"
+  category: 0
+  rarity: 2
+  icon: {fileID: 21300000, guid: 531d30468913e3647ab3ec45c1a2508c, type: 3}
+  maxStack: 9999
+  description: "D\xF9ng \u0111\u1EC3 kh\xF4i ph\u1EE5c ngay 10 Ph\xE1p l\u1EF1c."
+  equipSlot: 0
+  bonusHp: 0
+  bonusAtk: 0
+  bonusDef: 0
+  bonusSpd: 0
+  staminaRestore: 0
+  activityRestore: 10
+  silverGrant: 0
+  goldGrant: 0
+  expGrant: 0
+  isChest: 0
+  chestRewards: []
+  targetHeroId: 
+  requiredFragments: 50

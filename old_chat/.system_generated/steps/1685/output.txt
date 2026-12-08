@@ -1,0 +1,9 @@
+Created At: 2026-12-02T12:59:02+07:00
+Completed At: 2026-12-02T12:59:07+07:00
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+scene.list_open	true	[{"name":"loadingscene","path":"Assets/Scenes/loadingscene.unity","isLoaded":true,"isDirty":false,"isActive":true,"rootCount":7}]	
+Command	Success	Result	Parameters
+console	true	{"entries":[],"cursor":172,"session":"142d62d2f2534e10a75f653b35790213","returned":0,"dropped":false,"reset":false,"counts":{"error":12,"warn":1,"log":159},"groundTruth":{"sampledUtc":"2026-12-02T05:59:06.5728171Z","ageMs":7,"compilationFailed":false,"compiling":false,"consoleErrors":0,"consoleWarnings":1,"consoleLogs":5,"seeded":true}}	

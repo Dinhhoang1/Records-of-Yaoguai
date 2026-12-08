@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+editor.playmode	true	null	
+Command	Success	Result	Parameters
+editor	true	{"status":"playing","compiling":false,"domainReloadInProgress":false,"codeLoadCount":32,"autoRefresh":"enabled","playMode":"playing","frameCount":1,"playerLoopTicking":false,"runInBackground":true,"lastHeartbeat":"2026-12-02T20:19:52.0822368Z","projectPath":"D:\\CompleteBuild\\GameCki","unityVersion":"6000.3.13f1","role":"main","instanceName":"Main Editor"}	

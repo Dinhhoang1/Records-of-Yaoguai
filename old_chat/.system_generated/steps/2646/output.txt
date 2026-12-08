@@ -1,0 +1,10 @@
+Created At: 2026-12-02T22:14:09+07:00
+Completed At: 2026-12-02T22:14:14+07:00
+Command exited with code 0.
+
+Command output:
+
+AssetChuan\Flames\mist_tile.png
+AssetChuan\Flames\soft_glow.png
+
+

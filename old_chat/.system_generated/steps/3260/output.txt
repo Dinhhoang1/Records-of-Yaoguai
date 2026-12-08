@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+editor	true	{"status":"ready","compiling":false,"domainReloadInProgress":false,"codeLoadCount":1,"autoRefresh":"enabled","playMode":"stopped","runInBackground":false,"lastHeartbeat":"2026-12-02T18:30:55.8127282Z","projectPath":"D:\\CompleteBuild\\GameCki","unityVersion":"6000.3.13f1","role":"main","instanceName":"Main Editor"}	

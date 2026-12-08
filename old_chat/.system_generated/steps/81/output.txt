@@ -1,0 +1,8 @@
+Command exited with code 1.
+
+Command output:
+Command	Success	Result	Parameters
+editor	true	{"enabled":true,"intervalMs":16,"persisted":true}	{"enabled":"true"}
+Error: ❌ Command 'script' failed:
+Error:    Pipeline server returned 400 Bad Request: Command Execution Failed. COMPILATION_ERROR: Compilation Failed: 1 error(s)
+line 1, col 89: error CS1012: Too many characters in character literal

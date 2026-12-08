@@ -1,0 +1,5 @@
+HeroCheck: ruayeu='Rùa Yêu'(yeu2_0), hoyeu='Hồ Yêu'(yeu5-Photoroom_0)
+UniSlotTeams: pViews=6, eViews=6, activePlayers=3, hiddenEmptyPlayers=3
+ExpPillsGained=1727 (total=1827)
+RewardGrid: count=3, size=(165.00, 165.00), items=[Reward_EXP, Reward_Yêu Linh Đan, Reward_Đá Đột Phá]
+TOTAL_ISSUES=0

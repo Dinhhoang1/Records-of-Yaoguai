@@ -1,0 +1,51 @@
+Command exited with code 1.
+
+Command output:
+Error: No Unity Editor instances found with reachable Pipeline servers.
+
+Make sure:
+• Unity Editor is running with a project open
+• The Pipeline package is installed in the project
+• The Pipeline HTTP server is running
+
+You can check available instances with: unity pipeline list
+Error: No Unity Editor instances found with reachable Pipeline servers.
+
+Make sure:
+• Unity Editor is running with a project open
+• The Pipeline package is installed in the project
+• The Pipeline HTTP server is running
+
+You can check available instances with: unity pipeline list
+Error: No Unity Editor instances found with reachable Pipeline servers.
+
+Make sure:
+• Unity Editor is running with a project open
+• The Pipeline package is installed in the project
+• The Pipeline HTTP server is running
+
+You can check available instances with: unity pipeline list
+Error: No Unity Editor instances found with reachable Pipeline servers.
+
+Make sure:
+• Unity Editor is running with a project open
+• The Pipeline package is installed in the project
+• The Pipeline HTTP server is running
+
+You can check available instances with: unity pipeline list
+Error: No Unity Editor instances found with reachable Pipeline servers.
+
+Make sure:
+• Unity Editor is running with a project open
+• The Pipeline package is installed in the project
+• The Pipeline HTTP server is running
+
+You can check available instances with: unity pipeline list
+Error: No Unity Editor instances found with reachable Pipeline servers.
+
+Make sure:
+• Unity Editor is running with a project open
+• The Pipeline package is installed in the project
+• The Pipeline HTTP server is running
+
+You can check available instances with: unity pipeline list

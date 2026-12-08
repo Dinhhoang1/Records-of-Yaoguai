@@ -1,0 +1,17 @@
+Command exited with code 1.
+
+Command output:
+Command	Success	Result	Parameters
+script	true	{"status":"compiling"}	
+Port	State	Project	Version	PID
+7801	ready	D:\CompleteBuild\GameCki	6000.3.13f1	2368
+Error: Found a running Unity Editor with the Pipeline package installed, but its Pipeline server isn't reachable:
+
+  1. GameCki - D:\CompleteBuild\GameCki
+
+This can happen if the Editor just started, a domain reload is in progress, or the Pipeline package is too old. Check with unity pipeline list.
+Error: Found a running Unity Editor with the Pipeline package installed, but its Pipeline server isn't reachable:
+
+  1. GameCki - D:\CompleteBuild\GameCki
+
+This can happen if the Editor just started, a domain reload is in progress, or the Pipeline package is too old. Check with unity pipeline list.

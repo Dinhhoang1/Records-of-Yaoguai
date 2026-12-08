@@ -1,0 +1,2298 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cf537435561eb744b7147972213cba4, type: 3}
+  m_Name: CampaignCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::CampaignCatalogSO
+  chapters:
+  - chapterNumber: 1
+    chapterName: "H\u1ED3i 1"
+    stages:
+    - stageNumber: 1
+      stageName: "H\u1ED3i 1 - \u1EA2i 1"
+      bossName: "Y\xEAu C\xF2"
+      icon: {fileID: 5432883363105672513, guid: a8de67b83ebdf91469576219f6bdfecf, type: 3}
+      staminaCost: 5
+      recommendedPower: 650
+      enemyMonsterIds:
+      - monster_yeuco
+      - monster_yeuco
+      playerExpReward: 2420
+      silverReward: 6500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 2
+      stageName: "H\u1ED3i 1 - \u1EA2i 2"
+      bossName: "L\xE2n Y\xEAu"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 1300
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      playerExpReward: 2640
+      silverReward: 8000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 3
+      stageName: "H\u1ED3i 1 - \u1EA2i 3"
+      bossName: "Y\xEAu C\xF2"
+      icon: {fileID: 5432883363105672513, guid: a8de67b83ebdf91469576219f6bdfecf, type: 3}
+      staminaCost: 5
+      recommendedPower: 1950
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      playerExpReward: 2860
+      silverReward: 9500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 4
+      stageName: "H\u1ED3i 1 - \u1EA2i 4"
+      bossName: "Chu\u1ED9t Qu\u1EF7"
+      icon: {fileID: 21300000, guid: 67292a4196b29e0409867ff1a4c6b54c, type: 3}
+      staminaCost: 5
+      recommendedPower: 2600
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      playerExpReward: 3080
+      silverReward: 11000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 5
+      stageName: "H\u1ED3i 1 - \u1EA2i 5"
+      bossName: "L\xE2n Y\xEAu (Boss)"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 4650
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_yeuco
+      playerExpReward: 3900
+      silverReward: 12500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1500
+      - itemId: item_break_stone
+        quantity: 6
+    - stageNumber: 6
+      stageName: "H\u1ED3i 1 - \u1EA2i 6"
+      bossName: "L\xE2n Y\xEAu"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 3900
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      playerExpReward: 3520
+      silverReward: 14000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 7
+      stageName: "H\u1ED3i 1 - \u1EA2i 7"
+      bossName: "L\xE2n Y\xEAu"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 4550
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      playerExpReward: 3740
+      silverReward: 15500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 8
+      stageName: "H\u1ED3i 1 - \u1EA2i 8"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 5200
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      playerExpReward: 3960
+      silverReward: 17000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 9
+      stageName: "H\u1ED3i 1 - \u1EA2i 9"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 5850
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      playerExpReward: 4180
+      silverReward: 18500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 10
+      stageName: "H\u1ED3i 1 - \u1EA2i 10"
+      bossName: "Chu\u1ED9t Qu\u1EF7 (Boss)"
+      icon: {fileID: 21300000, guid: 67292a4196b29e0409867ff1a4c6b54c, type: 3}
+      staminaCost: 5
+      recommendedPower: 9500
+      enemyMonsterIds:
+      - monster_chuotquy
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      playerExpReward: 5000
+      silverReward: 20000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1800
+      - itemId: item_break_stone
+        quantity: 12
+    milestoneChests:
+    - requiredStars: 10
+      goldReward: 0
+      silverReward: 0
+      itemRewards:
+      - itemId: item_break_stone
+        quantity: 200
+    - requiredStars: 20
+      goldReward: 500
+      silverReward: 0
+      itemRewards: []
+    - requiredStars: 30
+      goldReward: 0
+      silverReward: 0
+      itemRewards:
+      - itemId: item_summon_ticket
+        quantity: 10
+  - chapterNumber: 2
+    chapterName: "H\u1ED3i 2"
+    stages:
+    - stageNumber: 1
+      stageName: "H\u1ED3i 2 - \u1EA2i 1"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 9650
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 2960
+      silverReward: 11500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 2
+      stageName: "H\u1ED3i 2 - \u1EA2i 2"
+      bossName: "L\xE2n Y\xEAu"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 10300
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_chuotquy
+      playerExpReward: 3080
+      silverReward: 13000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 3
+      stageName: "H\u1ED3i 2 - \u1EA2i 3"
+      bossName: "Y\xEAu C\xF2"
+      icon: {fileID: 5432883363105672513, guid: a8de67b83ebdf91469576219f6bdfecf, type: 3}
+      staminaCost: 5
+      recommendedPower: 10950
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_lanyeu
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 3200
+      silverReward: 14500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 4
+      stageName: "H\u1ED3i 2 - \u1EA2i 4"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 11600
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 3320
+      silverReward: 16000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 5
+      stageName: "H\u1ED3i 2 - \u1EA2i 5"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng (Boss)"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 13650
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 3740
+      silverReward: 17500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1500
+      - itemId: item_break_stone
+        quantity: 6
+    - stageNumber: 6
+      stageName: "H\u1ED3i 2 - \u1EA2i 6"
+      bossName: "Y\xEAu C\xF2"
+      icon: {fileID: 5432883363105672513, guid: a8de67b83ebdf91469576219f6bdfecf, type: 3}
+      staminaCost: 5
+      recommendedPower: 12900
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_lanyeu
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 3560
+      silverReward: 19000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 7
+      stageName: "H\u1ED3i 2 - \u1EA2i 7"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 13550
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 3680
+      silverReward: 20500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 8
+      stageName: "H\u1ED3i 2 - \u1EA2i 8"
+      bossName: "L\xE2n Y\xEAu"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 14200
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_chuotquy
+      playerExpReward: 3800
+      silverReward: 22000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 9
+      stageName: "H\u1ED3i 2 - \u1EA2i 9"
+      bossName: "Y\xEAu C\xF2"
+      icon: {fileID: 5432883363105672513, guid: a8de67b83ebdf91469576219f6bdfecf, type: 3}
+      staminaCost: 5
+      recommendedPower: 14850
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_lanyeu
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 3920
+      silverReward: 23500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 10
+      stageName: "H\u1ED3i 2 - \u1EA2i 10"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng (Boss)"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 18500
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      playerExpReward: 4640
+      silverReward: 25000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1800
+      - itemId: item_break_stone
+        quantity: 12
+    milestoneChests:
+    - requiredStars: 10
+      goldReward: 0
+      silverReward: 0
+      itemRewards:
+      - itemId: item_break_stone
+        quantity: 200
+    - requiredStars: 20
+      goldReward: 500
+      silverReward: 0
+      itemRewards: []
+    - requiredStars: 30
+      goldReward: 0
+      silverReward: 0
+      itemRewards:
+      - itemId: item_summon_ticket
+        quantity: 10
+  - chapterNumber: 3
+    chapterName: "H\u1ED3i 3"
+    stages:
+    - stageNumber: 1
+      stageName: "H\u1ED3i 3 - \u1EA2i 1"
+      bossName: "L\xE2n Y\xEAu"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 18650
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_chuotquy
+      playerExpReward: 3280
+      silverReward: 16500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 2
+      stageName: "H\u1ED3i 3 - \u1EA2i 2"
+      bossName: "Y\xEAu C\xF2"
+      icon: {fileID: 5432883363105672513, guid: a8de67b83ebdf91469576219f6bdfecf, type: 3}
+      staminaCost: 5
+      recommendedPower: 19300
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_lanyeu
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 3400
+      silverReward: 18000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 3
+      stageName: "H\u1ED3i 3 - \u1EA2i 3"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 19950
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 3520
+      silverReward: 19500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 4
+      stageName: "H\u1ED3i 3 - \u1EA2i 4"
+      bossName: "L\xE2n Y\xEAu"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 20600
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_chuotquy
+      playerExpReward: 3640
+      silverReward: 21000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 5
+      stageName: "H\u1ED3i 3 - \u1EA2i 5"
+      bossName: "L\xE2n Y\xEAu (Boss)"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 22650
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 4060
+      silverReward: 22500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1500
+      - itemId: item_break_stone
+        quantity: 6
+    - stageNumber: 6
+      stageName: "H\u1ED3i 3 - \u1EA2i 6"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 21900
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 3880
+      silverReward: 24000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 7
+      stageName: "H\u1ED3i 3 - \u1EA2i 7"
+      bossName: "L\xE2n Y\xEAu"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 22550
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_chuotquy
+      playerExpReward: 4000
+      silverReward: 25500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 8
+      stageName: "H\u1ED3i 3 - \u1EA2i 8"
+      bossName: "Y\xEAu C\xF2"
+      icon: {fileID: 5432883363105672513, guid: a8de67b83ebdf91469576219f6bdfecf, type: 3}
+      staminaCost: 5
+      recommendedPower: 23200
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_lanyeu
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 4120
+      silverReward: 27000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 9
+      stageName: "H\u1ED3i 3 - \u1EA2i 9"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 23850
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 4240
+      silverReward: 28500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 10
+      stageName: "H\u1ED3i 3 - \u1EA2i 10"
+      bossName: "Chu\u1ED9t Qu\u1EF7 (Boss)"
+      icon: {fileID: 21300000, guid: 67292a4196b29e0409867ff1a4c6b54c, type: 3}
+      staminaCost: 5
+      recommendedPower: 27500
+      enemyMonsterIds:
+      - monster_chuotquy
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      playerExpReward: 4960
+      silverReward: 30000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1800
+      - itemId: item_break_stone
+        quantity: 12
+    milestoneChests:
+    - requiredStars: 10
+      goldReward: 0
+      silverReward: 0
+      itemRewards:
+      - itemId: item_break_stone
+        quantity: 200
+    - requiredStars: 20
+      goldReward: 500
+      silverReward: 0
+      itemRewards: []
+    - requiredStars: 30
+      goldReward: 0
+      silverReward: 0
+      itemRewards:
+      - itemId: item_summon_ticket
+        quantity: 10
+  - chapterNumber: 4
+    chapterName: "H\u1ED3i 4"
+    stages:
+    - stageNumber: 1
+      stageName: "H\u1ED3i 4 - \u1EA2i 1"
+      bossName: "Y\xEAu C\xF2"
+      icon: {fileID: 5432883363105672513, guid: a8de67b83ebdf91469576219f6bdfecf, type: 3}
+      staminaCost: 5
+      recommendedPower: 27650
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_lanyeu
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 3600
+      silverReward: 21500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 2
+      stageName: "H\u1ED3i 4 - \u1EA2i 2"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 28300
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 3720
+      silverReward: 23000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 3
+      stageName: "H\u1ED3i 4 - \u1EA2i 3"
+      bossName: "L\xE2n Y\xEAu"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 28950
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_chuotquy
+      playerExpReward: 3840
+      silverReward: 24500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 4
+      stageName: "H\u1ED3i 4 - \u1EA2i 4"
+      bossName: "Y\xEAu C\xF2"
+      icon: {fileID: 5432883363105672513, guid: a8de67b83ebdf91469576219f6bdfecf, type: 3}
+      staminaCost: 5
+      recommendedPower: 29600
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_lanyeu
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 3960
+      silverReward: 26000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 5
+      stageName: "H\u1ED3i 4 - \u1EA2i 5"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng (Boss)"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 31650
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 4380
+      silverReward: 27500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1500
+      - itemId: item_break_stone
+        quantity: 6
+    - stageNumber: 6
+      stageName: "H\u1ED3i 4 - \u1EA2i 6"
+      bossName: "L\xE2n Y\xEAu"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 30900
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_chuotquy
+      playerExpReward: 4200
+      silverReward: 29000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 7
+      stageName: "H\u1ED3i 4 - \u1EA2i 7"
+      bossName: "Y\xEAu C\xF2"
+      icon: {fileID: 5432883363105672513, guid: a8de67b83ebdf91469576219f6bdfecf, type: 3}
+      staminaCost: 5
+      recommendedPower: 31550
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_lanyeu
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 4320
+      silverReward: 30500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 8
+      stageName: "H\u1ED3i 4 - \u1EA2i 8"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 32200
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 4440
+      silverReward: 32000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 9
+      stageName: "H\u1ED3i 4 - \u1EA2i 9"
+      bossName: "L\xE2n Y\xEAu"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 32850
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_chuotquy
+      playerExpReward: 4560
+      silverReward: 33500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 10
+      stageName: "H\u1ED3i 4 - \u1EA2i 10"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng (Boss)"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 36500
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      playerExpReward: 5280
+      silverReward: 35000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1800
+      - itemId: item_break_stone
+        quantity: 12
+    milestoneChests:
+    - requiredStars: 10
+      goldReward: 0
+      silverReward: 0
+      itemRewards:
+      - itemId: item_break_stone
+        quantity: 200
+    - requiredStars: 20
+      goldReward: 500
+      silverReward: 0
+      itemRewards: []
+    - requiredStars: 30
+      goldReward: 0
+      silverReward: 0
+      itemRewards:
+      - itemId: item_summon_ticket
+        quantity: 10
+  - chapterNumber: 5
+    chapterName: "H\u1ED3i 5"
+    stages:
+    - stageNumber: 1
+      stageName: "H\u1ED3i 5 - \u1EA2i 1"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 36650
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 3920
+      silverReward: 26500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 2
+      stageName: "H\u1ED3i 5 - \u1EA2i 2"
+      bossName: "L\xE2n Y\xEAu"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 37300
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_chuotquy
+      playerExpReward: 4040
+      silverReward: 28000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 3
+      stageName: "H\u1ED3i 5 - \u1EA2i 3"
+      bossName: "Y\xEAu C\xF2"
+      icon: {fileID: 5432883363105672513, guid: a8de67b83ebdf91469576219f6bdfecf, type: 3}
+      staminaCost: 5
+      recommendedPower: 37950
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_lanyeu
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 4160
+      silverReward: 29500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 4
+      stageName: "H\u1ED3i 5 - \u1EA2i 4"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 38600
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 4280
+      silverReward: 31000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 5
+      stageName: "H\u1ED3i 5 - \u1EA2i 5"
+      bossName: "L\xE2n Y\xEAu (Boss)"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 40650
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 4700
+      silverReward: 32500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1500
+      - itemId: item_break_stone
+        quantity: 6
+    - stageNumber: 6
+      stageName: "H\u1ED3i 5 - \u1EA2i 6"
+      bossName: "Y\xEAu C\xF2"
+      icon: {fileID: 5432883363105672513, guid: a8de67b83ebdf91469576219f6bdfecf, type: 3}
+      staminaCost: 5
+      recommendedPower: 39900
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_lanyeu
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 4520
+      silverReward: 34000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 7
+      stageName: "H\u1ED3i 5 - \u1EA2i 7"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 40550
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 4640
+      silverReward: 35500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 8
+      stageName: "H\u1ED3i 5 - \u1EA2i 8"
+      bossName: "L\xE2n Y\xEAu"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 41200
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_chuotquy
+      playerExpReward: 4760
+      silverReward: 37000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 9
+      stageName: "H\u1ED3i 5 - \u1EA2i 9"
+      bossName: "Y\xEAu C\xF2"
+      icon: {fileID: 5432883363105672513, guid: a8de67b83ebdf91469576219f6bdfecf, type: 3}
+      staminaCost: 5
+      recommendedPower: 41850
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_lanyeu
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 4880
+      silverReward: 38500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 10
+      stageName: "H\u1ED3i 5 - \u1EA2i 10"
+      bossName: "Chu\u1ED9t Qu\u1EF7 (Boss)"
+      icon: {fileID: 21300000, guid: 67292a4196b29e0409867ff1a4c6b54c, type: 3}
+      staminaCost: 5
+      recommendedPower: 45500
+      enemyMonsterIds:
+      - monster_chuotquy
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      playerExpReward: 5600
+      silverReward: 40000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1800
+      - itemId: item_break_stone
+        quantity: 12
+    milestoneChests:
+    - requiredStars: 10
+      goldReward: 0
+      silverReward: 0
+      itemRewards:
+      - itemId: item_break_stone
+        quantity: 200
+    - requiredStars: 20
+      goldReward: 500
+      silverReward: 0
+      itemRewards: []
+    - requiredStars: 30
+      goldReward: 0
+      silverReward: 0
+      itemRewards:
+      - itemId: item_summon_ticket
+        quantity: 10
+  - chapterNumber: 6
+    chapterName: "H\u1ED3i 6"
+    stages:
+    - stageNumber: 1
+      stageName: "H\u1ED3i 6 - \u1EA2i 1"
+      bossName: "L\xE2n Y\xEAu"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 45650
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_chuotquy
+      playerExpReward: 4240
+      silverReward: 31500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 2
+      stageName: "H\u1ED3i 6 - \u1EA2i 2"
+      bossName: "Y\xEAu C\xF2"
+      icon: {fileID: 5432883363105672513, guid: a8de67b83ebdf91469576219f6bdfecf, type: 3}
+      staminaCost: 5
+      recommendedPower: 46300
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_lanyeu
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 4360
+      silverReward: 33000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 3
+      stageName: "H\u1ED3i 6 - \u1EA2i 3"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 46950
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 4480
+      silverReward: 34500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 4
+      stageName: "H\u1ED3i 6 - \u1EA2i 4"
+      bossName: "L\xE2n Y\xEAu"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 47600
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_chuotquy
+      playerExpReward: 4600
+      silverReward: 36000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 5
+      stageName: "H\u1ED3i 6 - \u1EA2i 5"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng (Boss)"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 49650
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 5020
+      silverReward: 37500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1500
+      - itemId: item_break_stone
+        quantity: 6
+    - stageNumber: 6
+      stageName: "H\u1ED3i 6 - \u1EA2i 6"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 48900
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 4840
+      silverReward: 39000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 7
+      stageName: "H\u1ED3i 6 - \u1EA2i 7"
+      bossName: "L\xE2n Y\xEAu"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 49550
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_chuotquy
+      playerExpReward: 4960
+      silverReward: 40500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 8
+      stageName: "H\u1ED3i 6 - \u1EA2i 8"
+      bossName: "Y\xEAu C\xF2"
+      icon: {fileID: 5432883363105672513, guid: a8de67b83ebdf91469576219f6bdfecf, type: 3}
+      staminaCost: 5
+      recommendedPower: 50200
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_lanyeu
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 5080
+      silverReward: 42000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 9
+      stageName: "H\u1ED3i 6 - \u1EA2i 9"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 50850
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 5200
+      silverReward: 43500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 10
+      stageName: "H\u1ED3i 6 - \u1EA2i 10"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng (Boss)"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 54500
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      playerExpReward: 5920
+      silverReward: 45000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1800
+      - itemId: item_break_stone
+        quantity: 12
+    milestoneChests:
+    - requiredStars: 10
+      goldReward: 0
+      silverReward: 0
+      itemRewards:
+      - itemId: item_break_stone
+        quantity: 200
+    - requiredStars: 20
+      goldReward: 500
+      silverReward: 0
+      itemRewards: []
+    - requiredStars: 30
+      goldReward: 0
+      silverReward: 0
+      itemRewards:
+      - itemId: item_summon_ticket
+        quantity: 10
+  - chapterNumber: 7
+    chapterName: "H\u1ED3i 7"
+    stages:
+    - stageNumber: 1
+      stageName: "H\u1ED3i 7 - \u1EA2i 1"
+      bossName: "Y\xEAu C\xF2"
+      icon: {fileID: 5432883363105672513, guid: a8de67b83ebdf91469576219f6bdfecf, type: 3}
+      staminaCost: 5
+      recommendedPower: 54650
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_lanyeu
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 4560
+      silverReward: 36500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 2
+      stageName: "H\u1ED3i 7 - \u1EA2i 2"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 55300
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 4680
+      silverReward: 38000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 3
+      stageName: "H\u1ED3i 7 - \u1EA2i 3"
+      bossName: "L\xE2n Y\xEAu"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 55950
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_chuotquy
+      playerExpReward: 4800
+      silverReward: 39500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 4
+      stageName: "H\u1ED3i 7 - \u1EA2i 4"
+      bossName: "Y\xEAu C\xF2"
+      icon: {fileID: 5432883363105672513, guid: a8de67b83ebdf91469576219f6bdfecf, type: 3}
+      staminaCost: 5
+      recommendedPower: 56600
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_lanyeu
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 4920
+      silverReward: 41000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 5
+      stageName: "H\u1ED3i 7 - \u1EA2i 5"
+      bossName: "L\xE2n Y\xEAu (Boss)"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 58650
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 5340
+      silverReward: 42500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1500
+      - itemId: item_break_stone
+        quantity: 6
+    - stageNumber: 6
+      stageName: "H\u1ED3i 7 - \u1EA2i 6"
+      bossName: "L\xE2n Y\xEAu"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 57900
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_chuotquy
+      playerExpReward: 5160
+      silverReward: 44000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 7
+      stageName: "H\u1ED3i 7 - \u1EA2i 7"
+      bossName: "Y\xEAu C\xF2"
+      icon: {fileID: 5432883363105672513, guid: a8de67b83ebdf91469576219f6bdfecf, type: 3}
+      staminaCost: 5
+      recommendedPower: 58550
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_lanyeu
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 5280
+      silverReward: 45500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 8
+      stageName: "H\u1ED3i 7 - \u1EA2i 8"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 59200
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 5400
+      silverReward: 47000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 9
+      stageName: "H\u1ED3i 7 - \u1EA2i 9"
+      bossName: "L\xE2n Y\xEAu"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 59850
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_chuotquy
+      playerExpReward: 5520
+      silverReward: 48500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 10
+      stageName: "H\u1ED3i 7 - \u1EA2i 10"
+      bossName: "Chu\u1ED9t Qu\u1EF7 (Boss)"
+      icon: {fileID: 21300000, guid: 67292a4196b29e0409867ff1a4c6b54c, type: 3}
+      staminaCost: 5
+      recommendedPower: 63500
+      enemyMonsterIds:
+      - monster_chuotquy
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      playerExpReward: 6240
+      silverReward: 50000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1800
+      - itemId: item_break_stone
+        quantity: 12
+    milestoneChests:
+    - requiredStars: 10
+      goldReward: 0
+      silverReward: 0
+      itemRewards:
+      - itemId: item_break_stone
+        quantity: 200
+    - requiredStars: 20
+      goldReward: 500
+      silverReward: 0
+      itemRewards: []
+    - requiredStars: 30
+      goldReward: 0
+      silverReward: 0
+      itemRewards:
+      - itemId: item_summon_ticket
+        quantity: 10
+  - chapterNumber: 8
+    chapterName: "H\u1ED3i 8"
+    stages:
+    - stageNumber: 1
+      stageName: "H\u1ED3i 8 - \u1EA2i 1"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 63650
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 4880
+      silverReward: 41500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 2
+      stageName: "H\u1ED3i 8 - \u1EA2i 2"
+      bossName: "L\xE2n Y\xEAu"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 64300
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_chuotquy
+      playerExpReward: 5000
+      silverReward: 43000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 3
+      stageName: "H\u1ED3i 8 - \u1EA2i 3"
+      bossName: "Y\xEAu C\xF2"
+      icon: {fileID: 5432883363105672513, guid: a8de67b83ebdf91469576219f6bdfecf, type: 3}
+      staminaCost: 5
+      recommendedPower: 64950
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_lanyeu
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 5120
+      silverReward: 44500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 4
+      stageName: "H\u1ED3i 8 - \u1EA2i 4"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 65600
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 5240
+      silverReward: 46000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 5
+      stageName: "H\u1ED3i 8 - \u1EA2i 5"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng (Boss)"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 67650
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 5660
+      silverReward: 47500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1500
+      - itemId: item_break_stone
+        quantity: 6
+    - stageNumber: 6
+      stageName: "H\u1ED3i 8 - \u1EA2i 6"
+      bossName: "Y\xEAu C\xF2"
+      icon: {fileID: 5432883363105672513, guid: a8de67b83ebdf91469576219f6bdfecf, type: 3}
+      staminaCost: 5
+      recommendedPower: 66900
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_lanyeu
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 5480
+      silverReward: 49000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 7
+      stageName: "H\u1ED3i 8 - \u1EA2i 7"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 67550
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 5600
+      silverReward: 50500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 8
+      stageName: "H\u1ED3i 8 - \u1EA2i 8"
+      bossName: "L\xE2n Y\xEAu"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 68200
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_chuotquy
+      playerExpReward: 5720
+      silverReward: 52000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 9
+      stageName: "H\u1ED3i 8 - \u1EA2i 9"
+      bossName: "Y\xEAu C\xF2"
+      icon: {fileID: 5432883363105672513, guid: a8de67b83ebdf91469576219f6bdfecf, type: 3}
+      staminaCost: 5
+      recommendedPower: 68850
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_lanyeu
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 5840
+      silverReward: 53500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 10
+      stageName: "H\u1ED3i 8 - \u1EA2i 10"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng (Boss)"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 72500
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      playerExpReward: 6560
+      silverReward: 55000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1800
+      - itemId: item_break_stone
+        quantity: 12
+    milestoneChests:
+    - requiredStars: 10
+      goldReward: 0
+      silverReward: 0
+      itemRewards:
+      - itemId: item_break_stone
+        quantity: 200
+    - requiredStars: 20
+      goldReward: 500
+      silverReward: 0
+      itemRewards: []
+    - requiredStars: 30
+      goldReward: 0
+      silverReward: 0
+      itemRewards:
+      - itemId: item_summon_ticket
+        quantity: 10
+  - chapterNumber: 9
+    chapterName: "H\u1ED3i 9"
+    stages:
+    - stageNumber: 1
+      stageName: "H\u1ED3i 9 - \u1EA2i 1"
+      bossName: "L\xE2n Y\xEAu"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 72650
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_chuotquy
+      playerExpReward: 5200
+      silverReward: 46500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 2
+      stageName: "H\u1ED3i 9 - \u1EA2i 2"
+      bossName: "Y\xEAu C\xF2"
+      icon: {fileID: 5432883363105672513, guid: a8de67b83ebdf91469576219f6bdfecf, type: 3}
+      staminaCost: 5
+      recommendedPower: 73300
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_lanyeu
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 5320
+      silverReward: 48000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 3
+      stageName: "H\u1ED3i 9 - \u1EA2i 3"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 73950
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 5440
+      silverReward: 49500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 4
+      stageName: "H\u1ED3i 9 - \u1EA2i 4"
+      bossName: "L\xE2n Y\xEAu"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 74600
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_chuotquy
+      playerExpReward: 5560
+      silverReward: 51000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 5
+      stageName: "H\u1ED3i 9 - \u1EA2i 5"
+      bossName: "L\xE2n Y\xEAu (Boss)"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 76650
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 5980
+      silverReward: 52500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1500
+      - itemId: item_break_stone
+        quantity: 6
+    - stageNumber: 6
+      stageName: "H\u1ED3i 9 - \u1EA2i 6"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 75900
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 5800
+      silverReward: 54000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 7
+      stageName: "H\u1ED3i 9 - \u1EA2i 7"
+      bossName: "L\xE2n Y\xEAu"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 76550
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_chuotquy
+      playerExpReward: 5920
+      silverReward: 55500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 8
+      stageName: "H\u1ED3i 9 - \u1EA2i 8"
+      bossName: "Y\xEAu C\xF2"
+      icon: {fileID: 5432883363105672513, guid: a8de67b83ebdf91469576219f6bdfecf, type: 3}
+      staminaCost: 5
+      recommendedPower: 77200
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_lanyeu
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 6040
+      silverReward: 57000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 9
+      stageName: "H\u1ED3i 9 - \u1EA2i 9"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 77850
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 6160
+      silverReward: 58500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 10
+      stageName: "H\u1ED3i 9 - \u1EA2i 10"
+      bossName: "Chu\u1ED9t Qu\u1EF7 (Boss)"
+      icon: {fileID: 21300000, guid: 67292a4196b29e0409867ff1a4c6b54c, type: 3}
+      staminaCost: 5
+      recommendedPower: 81500
+      enemyMonsterIds:
+      - monster_chuotquy
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      playerExpReward: 6880
+      silverReward: 60000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1800
+      - itemId: item_break_stone
+        quantity: 12
+    milestoneChests:
+    - requiredStars: 10
+      goldReward: 0
+      silverReward: 0
+      itemRewards:
+      - itemId: item_break_stone
+        quantity: 200
+    - requiredStars: 20
+      goldReward: 500
+      silverReward: 0
+      itemRewards: []
+    - requiredStars: 30
+      goldReward: 0
+      silverReward: 0
+      itemRewards:
+      - itemId: item_summon_ticket
+        quantity: 10
+  - chapterNumber: 10
+    chapterName: "H\u1ED3i 10"
+    stages:
+    - stageNumber: 1
+      stageName: "H\u1ED3i 10 - \u1EA2i 1"
+      bossName: "Y\xEAu C\xF2"
+      icon: {fileID: 5432883363105672513, guid: a8de67b83ebdf91469576219f6bdfecf, type: 3}
+      staminaCost: 5
+      recommendedPower: 81650
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_lanyeu
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 5520
+      silverReward: 51500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 2
+      stageName: "H\u1ED3i 10 - \u1EA2i 2"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 82300
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 5640
+      silverReward: 53000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 3
+      stageName: "H\u1ED3i 10 - \u1EA2i 3"
+      bossName: "L\xE2n Y\xEAu"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 82950
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_chuotquy
+      playerExpReward: 5760
+      silverReward: 54500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 4
+      stageName: "H\u1ED3i 10 - \u1EA2i 4"
+      bossName: "Y\xEAu C\xF2"
+      icon: {fileID: 5432883363105672513, guid: a8de67b83ebdf91469576219f6bdfecf, type: 3}
+      staminaCost: 5
+      recommendedPower: 83600
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_lanyeu
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 5880
+      silverReward: 56000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 5
+      stageName: "H\u1ED3i 10 - \u1EA2i 5"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng (Boss)"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 85650
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 6300
+      silverReward: 57500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1500
+      - itemId: item_break_stone
+        quantity: 6
+    - stageNumber: 6
+      stageName: "H\u1ED3i 10 - \u1EA2i 6"
+      bossName: "L\xE2n Y\xEAu"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 84900
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_chuotquy
+      playerExpReward: 6120
+      silverReward: 59000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 7
+      stageName: "H\u1ED3i 10 - \u1EA2i 7"
+      bossName: "Y\xEAu C\xF2"
+      icon: {fileID: 5432883363105672513, guid: a8de67b83ebdf91469576219f6bdfecf, type: 3}
+      staminaCost: 5
+      recommendedPower: 85550
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_lanyeu
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 6240
+      silverReward: 60500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 8
+      stageName: "H\u1ED3i 10 - \u1EA2i 8"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 86200
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_yeuco
+      playerExpReward: 6360
+      silverReward: 62000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 9
+      stageName: "H\u1ED3i 10 - \u1EA2i 9"
+      bossName: "L\xE2n Y\xEAu"
+      icon: {fileID: 21300000, guid: aca85c0cfe31ee047a00b2991103d091, type: 3}
+      staminaCost: 5
+      recommendedPower: 86850
+      enemyMonsterIds:
+      - monster_lanyeu
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      - monster_chuotquy
+      playerExpReward: 6480
+      silverReward: 63500
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1200
+      - itemId: item_break_stone
+        quantity: 3
+    - stageNumber: 10
+      stageName: "H\u1ED3i 10 - \u1EA2i 10"
+      bossName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng (Boss)"
+      icon: {fileID: -4958423250447829837, guid: 14595e71335951944a4b32b8ded30778, type: 3}
+      staminaCost: 5
+      recommendedPower: 90500
+      enemyMonsterIds:
+      - monster_quytuong
+      - monster_quytuong
+      - monster_lanyeu
+      - monster_lanyeu
+      - monster_yeuco
+      - monster_chuotquy
+      playerExpReward: 7200
+      silverReward: 65000
+      firstClearGold: 0
+      dropRewards:
+      - itemId: item_exp_pill
+        quantity: 1800
+      - itemId: item_break_stone
+        quantity: 12
+    milestoneChests:
+    - requiredStars: 10
+      goldReward: 0
+      silverReward: 0
+      itemRewards:
+      - itemId: item_break_stone
+        quantity: 200
+    - requiredStars: 20
+      goldReward: 500
+      silverReward: 0
+      itemRewards: []
+    - requiredStars: 30
+      goldReward: 0
+      silverReward: 0
+      itemRewards:
+      - itemId: item_summon_ticket
+        quantity: 10

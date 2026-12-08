@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e513ef9b017fd304cadf9007dcb1f595, type: 3}
+  m_Name: SummonPool
+  m_EditorClassIdentifier: Assembly-CSharp::SummonPoolSO
+  ticketItemId: item_summon_ticket
+  singlePullGoldCost: 200
+  tenPullGoldCost: 1800
+  pityGuaranteeCount: 30
+  entries:
+  - heroId: hero_yeuho
+    rarity: 3
+    weight: 28
+  - heroId: hero_conhau
+    rarity: 1
+    weight: 160
+  - heroId: hero_hoyeu
+    rarity: 3
+    weight: 28
+  - heroId: hero_quancu
+    rarity: 1
+    weight: 160
+  - heroId: hero_ruayeu
+    rarity: 1
+    weight: 160
+  - heroId: hero_thantrung
+    rarity: 3
+    weight: 28
+  - heroId: hero_yeuke
+    rarity: 2
+    weight: 90
+  - heroId: hero_quanma
+    rarity: 1
+    weight: 160
+  - heroId: hero_macay
+    rarity: 1
+    weight: 160
+  - heroId: hero_mamecon
+    rarity: 3
+    weight: 28
+  - heroId: hero_bachmuc
+    rarity: 2
+    weight: 90
+  - heroId: hero_quydaxoa
+    rarity: 3
+    weight: 28
+  - heroId: hero_quytannuong
+    rarity: 3
+    weight: 28

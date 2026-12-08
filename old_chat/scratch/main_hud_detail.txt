@@ -1,0 +1,54 @@
+﻿- TopHUD
+  - KhungAva
+    - AvaBg [Img: bg ava_0 type=Simple fill=1.00]
+    - ava [Img: ava type=Simple fill=1.00]
+    - Frame_Main [Img: khungdaidien no bg type=Simple fill=1.00]
+  - NameandLV
+    - name [TMP: "Name"]
+    - lv [TMP: "Lv."]
+    - Text (TMP) [TMP: "88"]
+  - thanh exp
+    - exp [Img: thanh exp type=Filled fill=1.00]
+  - lc
+    - Image [Img: title power2 type=Simple fill=1.00]
+    - Text (TMP) (1) [TMP: "9999999999
+"]
+    - icpw [Img: iclcsum-Photoroom type=Simple fill=1.00]
+  - TaiNguyen
+    - Khungnen
+      - theluc [Img: vuotai__unionmission_res__main_progress1_0 type=Simple fill=1.00]
+      - hoatluc [Img: vuotai__unionmission_res__main_progress1_0 type=Simple fill=1.00]
+      - bac [Img: vuotai__unionmission_res__main_progress1_0 type=Simple fill=1.00]
+      - vang [Img: vuotai__unionmission_res__main_progress1_0 type=Simple fill=1.00]
+    - icon
+      - theluc [Img: theluc type=Simple fill=1.00]
+      - hoatluc [Img: phapbao type=Simple fill=1.00]
+      - bac [Img: vangbac__base_res__money type=Simple fill=1.00]
+      - vang [Img: vangbac__base_res__yuanbao type=Simple fill=1.00]
+    - Text
+      - theluc [TMP: "100/100"]
+      - hoatluc [TMP: "60/60
+"]
+      - bac [TMP: "100 vạn "]
+        - TMP SubMeshUI [LiberationSans SDF Material + LiberationSans SDF Atlas]
+      - vang [TMP: "999999"]
+
+=== Shared Top Bar (lcvangbvac in heroscreen) ===
+- lcvangbvac [Img: Background type=Sliced fill=1.00]
+  - Image [Img: vuotai__unionmission_res__main_progress1_0 type=Simple fill=1.00]
+  - lc [TMP: "123456789
+
+"]
+  - iconpw [Img: iclcsum-Photoroom type=Simple fill=1.00]
+  - vip [TMP: "VIP 1 "]
+  - vang
+    - bg [Img: vuotai__unionmission_res__main_progress1_0 type=Simple fill=1.00]
+    - ic [Img: vangbac__base_res__yuanbao type=Simple fill=1.00]
+    - text [TMP: "123456789
+"]
+  - bac
+    - bg [Img: vuotai__unionmission_res__main_progress1_0 type=Simple fill=1.00]
+    - ic [Img: vangbac__base_res__money type=Simple fill=1.00]
+    - Text (TMP) [TMP: "123456789
+
+"]

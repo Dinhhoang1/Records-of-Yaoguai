@@ -1,0 +1,40 @@
+Created At: 2026-12-02T22:30:02+07:00
+Completed At: 2026-12-02T22:30:05+07:00
+Command exited with code 0.
+
+Command output:
+
+Path                                                              LineNumber Line                                      
+----                                                              ---------- ----                                      
+D:\CompleteBuild\GameCki\Assets\Scripts\Core\PlayerDataManager.cs        135         if (string.IsNullOrWhiteSpace(p...
+D:\CompleteBuild\GameCki\Assets\Scripts\Core\PlayerDataManager.cs        137             playerData.playerName = "Yê...
+D:\CompleteBuild\GameCki\Assets\Scripts\Core\PlayerDataManager.cs        273     public void SetPlayerName(string ne...
+D:\CompleteBuild\GameCki\Assets\Scripts\Core\PlayerDataManager.cs        280         Data.playerName = newName.Trim(); 
+D:\CompleteBuild\GameCki\Assets\Scripts\Data\PlayerData.cs                50     public string playerName = "Yêu Sư";  
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\MainScreenUI.cs                30     [SerializeField] private TMPro.Text...
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\MainScreenUI.cs                78         if (playerNameText != null)       
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\MainScreenUI.cs                80             playerNameText.text = data....
+InputStream                                                               27 backbutton.png                            
+InputStream                                                               28 backbutton.png.meta                       
+InputStream                                                               71 button shop.png                           
+InputStream                                                               72 button shop.png.meta                      
+InputStream                                                               73 button sum.png                            
+InputStream                                                               74 button sum.png.meta                       
+InputStream                                                               75 buttonpack.png                            
+InputStream                                                               76 buttonpack.png.meta                       
+InputStream                                                              103 checkbox.png                              
+InputStream                                                              104 checkbox.png.meta                         
+InputStream                                                              221 kgungqua.png                              
+InputStream                                                              222 kgungqua.png.meta                         
+InputStream                                                              245 khungqua.png                              
+InputStream                                                              246 khungqua.png.meta                         
+InputStream                                                              321 quai1.png                                 
+InputStream                                                              322 quai1.png.meta                            
+InputStream                                                              323 quai2.png                                 
+InputStream                                                              324 quai2.png.meta                            
+InputStream                                                              325 quai3.png                                 
+InputStream                                                              326 quai3.png.meta                            
+InputStream                                                              327 quai4.png                                 
+InputStream                                                              328 quai4.png.meta                            
+
+

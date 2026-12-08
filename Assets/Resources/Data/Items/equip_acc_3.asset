@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11bdabe00bd94e1438f81005955a7c15, type: 3}
+  m_Name: equip_acc_3
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDataSO
+  itemId: equip_acc_3
+  itemName: "Ch\xE2n Long Ch\xE2u"
+  category: 2
+  rarity: 3
+  icon: {fileID: 8906506471987097127, guid: 4fd46f6f872594140b7731bbf7c3fb62, type: 3}
+  maxStack: 9999
+  description: "Long ch\xE2u ch\xED b\u1EA3o ch\u1EE9a linh l\u1EF1c v\xF4 t\u1EADn."
+  equipSlot: 4
+  bonusHp: 1400
+  bonusAtk: 190
+  bonusDef: 90
+  bonusSpd: 15
+  staminaRestore: 0
+  activityRestore: 0
+  silverGrant: 0
+  goldGrant: 0
+  expGrant: 0

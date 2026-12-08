@@ -1,0 +1,61 @@
+Created At: 2026-12-02T09:30:10+07:00
+Completed At: 2026-12-02T09:30:12+07:00
+Command exited with code 0.
+
+Command output:
+hero_bachmuc | "B\xE1ch M\u1EE5c Qu\u1EF7" | rarity=2
+hero_conhau | "C\xF4n H\u1EA7u" | rarity=1
+hero_hoyeu | "H\u1ED3 Y\xEAu" | rarity=3
+hero_macay | "Ma C\xE2y" | rarity=1
+hero_mamecon | "Ma M\u1EB9 Con" | rarity=3
+hero_quancu | "Qu\xE2n C\xF9" | rarity=1
+hero_quanma | "Qu\xE2n Ma" | rarity=1
+hero_quydaxoa | "Qu\u1EF7 D\u1EA1 Xoa" | rarity=3
+hero_quytannuong | "Qu\u1EF7 T\xE2n N\u01B0\u01A1ng" | rarity=3
+hero_ruayeu | "Quy Y\xEAu" | rarity=1
+hero_thantrung | "Th\u1EA7n Tr\xF9ng" | rarity=3
+hero_yeuho | "Y\xEAu H\u1ED5" | rarity=3
+hero_yeuke | "Y\xEAu K\xEA" | rarity=2
+--- SUMMON POOL ---
+
+Assets\Resources\Data\SummonPool.asset:20:  - heroId: hero_yeuho
+Assets\Resources\Data\SummonPool.asset:21:    rarity: 3
+Assets\Resources\Data\SummonPool.asset:22:    weight: 28
+Assets\Resources\Data\SummonPool.asset:23:  - heroId: hero_conhau
+Assets\Resources\Data\SummonPool.asset:24:    rarity: 2
+Assets\Resources\Data\SummonPool.asset:25:    weight: 90
+Assets\Resources\Data\SummonPool.asset:26:  - heroId: hero_hoyeu
+Assets\Resources\Data\SummonPool.asset:27:    rarity: 3
+Assets\Resources\Data\SummonPool.asset:28:    weight: 28
+Assets\Resources\Data\SummonPool.asset:29:  - heroId: hero_quancu
+Assets\Resources\Data\SummonPool.asset:30:    rarity: 2
+Assets\Resources\Data\SummonPool.asset:31:    weight: 90
+Assets\Resources\Data\SummonPool.asset:32:  - heroId: hero_ruayeu
+Assets\Resources\Data\SummonPool.asset:33:    rarity: 1
+Assets\Resources\Data\SummonPool.asset:34:    weight: 160
+Assets\Resources\Data\SummonPool.asset:35:  - heroId: hero_thantrung
+Assets\Resources\Data\SummonPool.asset:36:    rarity: 2
+Assets\Resources\Data\SummonPool.asset:37:    weight: 90
+Assets\Resources\Data\SummonPool.asset:38:  - heroId: hero_yeuke
+Assets\Resources\Data\SummonPool.asset:39:    rarity: 1
+Assets\Resources\Data\SummonPool.asset:40:    weight: 160
+Assets\Resources\Data\SummonPool.asset:41:  - heroId: hero_quanma
+Assets\Resources\Data\SummonPool.asset:42:    rarity: 4
+Assets\Resources\Data\SummonPool.asset:43:    weight: 8
+Assets\Resources\Data\SummonPool.asset:44:  - heroId: hero_macay
+Assets\Resources\Data\SummonPool.asset:45:    rarity: 2
+Assets\Resources\Data\SummonPool.asset:46:    weight: 90
+Assets\Resources\Data\SummonPool.asset:47:  - heroId: hero_mamecon
+Assets\Resources\Data\SummonPool.asset:48:    rarity: 3
+Assets\Resources\Data\SummonPool.asset:49:    weight: 28
+Assets\Resources\Data\SummonPool.asset:50:  - heroId: hero_bachmuc
+Assets\Resources\Data\SummonPool.asset:51:    rarity: 3
+Assets\Resources\Data\SummonPool.asset:52:    weight: 28
+Assets\Resources\Data\SummonPool.asset:53:  - heroId: hero_quydaxoa
+Assets\Resources\Data\SummonPool.asset:54:    rarity: 2
+Assets\Resources\Data\SummonPool.asset:55:    weight: 90
+Assets\Resources\Data\SummonPool.asset:56:  - heroId: hero_quytannuong
+Assets\Resources\Data\SummonPool.asset:57:    rarity: 3
+Assets\Resources\Data\SummonPool.asset:58:    weight: 28
+
+

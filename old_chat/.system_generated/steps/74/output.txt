@@ -1,0 +1,32 @@
+Created At: 2026-12-01T22:54:57+07:00
+Completed At: 2026-12-01T22:54:59+07:00
+Command exited with code 0.
+
+Command output:
+
+ProcessName               Id MainWindowTitle
+-----------               -- ---------------
+Unity                   2368                
+unity                   5268                
+Unity                  19544                
+Unity                  20184                
+Unity Hub               1904                
+Unity Hub               1992                
+Unity Hub               9840                
+Unity Hub              13960                
+Unity Hub              16880                
+Unity.ILPP.Runner      22896                
+Unity.Licensing.Client 10232                
+UnityAutoQuitter        4936                
+UnityAutoQuitter       13084                
+UnityAutoQuitter       20108                
+UnityCrashHandler64     5360                
+UnityCrashHandler64    18056                
+UnityCrashHandler64    22252                
+UnityPackageManager    21424                
+UnityShaderCompiler     2460                
+UnityShaderCompiler     2920                
+UnityShaderCompiler    23756                
+True
+
+

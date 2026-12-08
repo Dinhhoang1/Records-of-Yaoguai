@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+Port	State	Project	Version	PID
+7801	ready	D:\CompleteBuild\GameCki	6000.3.13f1	2368
+Command	Success	Result	Parameters
+script	true	{"status":"completed","failed":false,"errors":[],"compilationFailed":false}	
+Command	Success	Result	Parameters
+script	true	{"result":"OK: Polished sub-tabs, dogiam XepTran, updatehero back/responsive, bagscreen tabs/audio, MHoi1 open chest popup, UICombat pause/speed, and SafeArea across all scenes.","diagnostics":[],"compileMs":3540,"executeMs":14294,"assemblyName":"PipelineRunScript_PolishAllRemainingBasics_5663288968ae4e288cad1f6562c4f866"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\PolishAllRemainingBasics.cs","entry":"PolishAllRemainingBasics.ApplyAll"}

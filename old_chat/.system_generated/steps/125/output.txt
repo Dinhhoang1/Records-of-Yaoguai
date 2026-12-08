@@ -1,0 +1,9 @@
+Created At: 2026-12-01T22:59:13+07:00
+Completed At: 2026-12-01T22:59:18+07:00
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+editor	true	{"enabled":false,"intervalMs":16,"persisted":true}	{"enabled":"false"}
+Command	Success	Result	Parameters
+console	true	{"entries":[],"cursor":22,"session":"2a63a28ac3e44d2b8e75d46c4a578537","returned":0,"dropped":false,"reset":false,"counts":{"error":0,"warn":0,"log":22},"groundTruth":{"sampledUtc":"2026-12-01T15:59:17.5150697Z","ageMs":165,"compilationFailed":false,"compiling":false,"consoleErrors":0,"consoleWarnings":0,"consoleLogs":5,"seeded":true}}	

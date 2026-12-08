@@ -1,0 +1,20 @@
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+editor	true	{"status":"ready","compiling":false,"domainReloadInProgress":false,"codeLoadCount":27,"autoRefresh":"enabled","playMode":"stopped","runInBackground":false,"lastHeartbeat":"2026-12-02T20:05:59.9317106Z","projectPath":"D:\\CompleteBuild\\GameCki","unityVersion":"6000.3.13f1","role":"main","instanceName":"Main Editor"}	
+Command	Success	Result	Parameters
+editor	true	{"enabled":true,"intervalMs":16,"persisted":true}	{"enabled":"true"}
+Command	Success	Result	Parameters
+script	true	{"result":"OK: Updated HeroStorage & Viewport RectMask2D in heroscreen & dogiamscreen","diagnostics":[],"compileMs":2200,"executeMs":3068,"assemblyName":"PipelineRunScript_WireFormationBoxes_9473649ca9df46c1aa3ad82066d6ebf2"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\WireFormationBoxes.cs","entry":"WireFormationBoxes.Go"}
+Command	Success	Result	Parameters
+editor.playmode	true	null	{"run-in-background":"true"}
+Error: ❌ Command 'script' failed:
+Error:    Pipeline server returned 400 Bad Request: Command Execution Failed. Code compilation failed:
+  line 49, col 21: error CS0104: 'Object' is an ambiguous reference between 'UnityEngine.Object' and 'object'
+Command	Success	Result	Parameters
+editor.playmode	true	null	
+Command	Success	Result	Parameters
+editor	true	{"enabled":false,"intervalMs":16,"persisted":true}	{"enabled":"false"}
+Command	Success	Result	Parameters
+console	true	{"entries":[],"cursor":139,"session":"2910491a648e41bdad50a81219f69c25","returned":0,"dropped":false,"reset":false,"counts":{"error":0,"warn":0,"log":139},"groundTruth":{"sampledUtc":"2026-12-02T20:06:33.4586721Z","ageMs":219,"compilationFailed":false,"compiling":false,"consoleErrors":0,"consoleWarnings":0,"consoleLogs":5,"seeded":true}}	

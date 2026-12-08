@@ -1,0 +1,128 @@
+Created At: 2026-12-03T03:26:38+07:00
+Completed At: 2026-12-03T03:26:41+07:00
+Command exited with code 0.
+
+Command output:
+
+Filename               LineNumber Line                                                                                 
+--------               ---------- ----                                                                                 
+BattleController.cs            48     private readonly List<Sprite> unlitStarSprites = new List<Sprite>();             
+BattleController.cs           758             if (unlitStarSprites.Count != childCount)                                
+BattleController.cs           760                 unlitStarSprites.Clear();                                            
+BattleController.cs           764                     unlitStarSprites.Add(img != null ? img.sprite : null);           
+BattleController.cs           768             Sprite goldStar = db != null ? db.litStarSprite : null;                  
+BattleController.cs           782                         if (i < unlitStarSprites.Count && unlitStarSprites[i] != n...
+BattleController.cs           784                             img.sprite = unlitStarSprites[i];                        
+BattleSimulation.cs           262                     starLevel = 1                                                    
+BattleSimulation.cs           288         heroSo.GetStats(owned.level, owned.breakthroughTier, owned.starLevel, out ...
+BattleSimulation.cs           316             normalSkill = heroSo.GetScaledNormalSkill(owned.starLevel),              
+BattleSimulation.cs           317             rageSkill = heroSo.GetScaledRageSkill(owned.starLevel)                   
+PlayerDataManager.cs          521             existing.starLevel = Mathf.Min(10, existing.starLevel + Mathf.Max(1, d...
+PlayerDataManager.cs          534             starLevel = 1                                                            
+PlayerDataManager.cs          783                 total += heroSo.CalculateCombatPower(owned.level, owned.breakthrou...
+PlayerDataManager.cs          910             starLevel = 1                                                            
+PlayerDataManager.cs          918     public bool CanStarUpHero(                                                       
+PlayerDataManager.cs          944         nextStar = hero.starLevel + 1;                                               
+PlayerDataManager.cs          948             if (!db.upgradeConfig.GetStarUpCost(hero.starLevel, out fragCost, out ...
+PlayerDataManager.cs          955             if (hero.starLevel >= 10) return false;                                  
+PlayerDataManager.cs          956             fragCost = 20 * hero.starLevel;                                          
+PlayerDataManager.cs          957             silverCost = 5000L * hero.starLevel;                                     
+PlayerDataManager.cs          963     public bool StarUpHeroWithFragments(string heroInstanceId, string fragmentItem...
+PlayerDataManager.cs          982         int fragCost = 20 * hero.starLevel;                                          
+PlayerDataManager.cs          983         long silverCost = 5000L * hero.starLevel;                                    
+PlayerDataManager.cs          986             if (!db.upgradeConfig.GetStarUpCost(hero.starLevel, out fragCost, out ...
+PlayerDataManager.cs          991         else if (hero.starLevel >= 10)                                               
+PlayerDataManager.cs         1011         hero.starLevel++;                                                            
+PlayerDataManager.cs         1341         public int newStarLevel;                                                     
+PlayerDataManager.cs         1445                 newStarLevel = ownedHero != null ? ownedHero.starLevel : 1,          
+GameDatabase.cs                33     public Sprite litStarSprite;                                                     
+HeroDataSO.cs                  47     public void GetStats(int level, int breakthroughTier, int starLevel, out int h...
+HeroDataSO.cs                  52         float tierMult = 1f + Mathf.Max(0, breakthroughTier) * breakPerTier + Math...
+HeroDataSO.cs                  88     public long CalculateCombatPower(int level, int breakthroughTier, int starLevel) 
+HeroDataSO.cs                  90         GetStats(level, breakthroughTier, starLevel, out int hp, out int atk, out ...
+HeroDataSO.cs                  94     public static int GetSkillLevel(int starLevel)                                   
+HeroDataSO.cs                  96         return Mathf.Clamp(starLevel, 1, 10);                                        
+HeroDataSO.cs                  99     public static float GetSkillPowerScale(int starLevel)                            
+HeroDataSO.cs                 101         int skillLv = GetSkillLevel(starLevel);                                      
+HeroDataSO.cs                 105     public SkillConfig GetScaledNormalSkill(int starLevel)                           
+HeroDataSO.cs                 110         return ScaleSkillConfig(src, starLevel);                                     
+HeroDataSO.cs                 113     public SkillConfig GetScaledRageSkill(int starLevel)                             
+HeroDataSO.cs                 118         return ScaleSkillConfig(src, starLevel);                                     
+HeroDataSO.cs                 121     private static SkillConfig ScaleSkillConfig(SkillConfig src, int starLevel)      
+HeroDataSO.cs                 123         float scale = GetSkillPowerScale(starLevel);                                 
+HeroUpgradeConfigSO.cs         22     public class StarUpTierCost                                                      
+HeroUpgradeConfigSO.cs         42     public int maxStarLevel = 10;                                                    
+HeroUpgradeConfigSO.cs         43     public List<StarUpTierCost> starUpTiers = new List<StarUpTierCost>();            
+HeroUpgradeConfigSO.cs         96     public bool GetStarUpCost(int currentStar, out int fragmentCost, out long silv...
+HeroUpgradeConfigSO.cs         99         if (currentStar < 1 || nextStar > maxStarLevel)                              
+HeroUpgradeConfigSO.cs        106         if (starUpTiers != null)                                                     
+HeroUpgradeConfigSO.cs        108             for (int i = 0; i < starUpTiers.Count; i++)                              
+HeroUpgradeConfigSO.cs        110                 var row = starUpTiers[i];                                            
+PlayerData.cs                  15     public int starLevel = 1;                                                        
+GameDataGenerator.cs          592         db.litStarSprite = LoadSprite("Assets/AssetChuan/saoheroandmap.png")         
+GameDataGenerator.cs          607         return $"OK: Updated CampaignCatalog (chapters={catalog.chapters.Count}, s...
+GameDataGenerator.cs          760         upgradeCfg.maxStarLevel = 10;                                                
+GameDataGenerator.cs          761         upgradeCfg.starUpTiers = new List<HeroUpgradeConfigSO.StarUpTierCost>();     
+GameDataGenerator.cs          765             upgradeCfg.starUpTiers.Add(new HeroUpgradeConfigSO.StarUpTierCost        
+GameDataGenerator.cs          781         return $"OK: Generated Part 2 configs (Rarity entries={rarityCfg.entries.C...
+DoGiamUI.cs                    15     [SerializeField] private GameObject heroCardPrefab;                              
+DoGiamUI.cs                    21     [SerializeField] private AudioClip starUpSound;                                  
+DoGiamUI.cs                    35     private Button detailStarUpButton;                                               
+DoGiamUI.cs                    36     private Image detailStarUpBg;                                                    
+DoGiamUI.cs                    37     private TextMeshProUGUI detailStarUpText;                                        
+DoGiamUI.cs                    56         if (starUpSound != null && starUpSound.loadState != AudioDataLoadState.Loa...
+DoGiamUI.cs                    58             starUpSound.LoadAudioData();                                             
+DoGiamUI.cs                   172         if (heroCardPrefab != null)                                                  
+DoGiamUI.cs                   174             cardGo = Instantiate(heroCardPrefab, catalogGrid, false);                
+DoGiamUI.cs                   210             CreateCardStarBadge(cardGo.transform, Mathf.Max(1, owned.starLevel), d...
+DoGiamUI.cs                   227         bool canStarUp = isOwned && pdm != null && pdm.CanStarUpHero(owned.instanc...
+DoGiamUI.cs                   228         bool isMaxStar = isOwned && db.upgradeConfig != null && owned.starLevel >=...
+DoGiamUI.cs                   230         if (isOwned && !canStarUp && pdm != null)                                    
+DoGiamUI.cs                   236                 db.upgradeConfig.GetStarUpCost(owned.starLevel, out needFrag, out ...
+DoGiamUI.cs                   238             nextStar = owned.starLevel + 1;                                          
+DoGiamUI.cs                   257         else if (isOwned && canStarUp)                                               
+DoGiamUI.cs                   264             pillText = $"{owned.starLevel} Sao (Tối đa)";                            
+DoGiamUI.cs                   269             pillText = $"{owned.starLevel} Sao ({haveFrag}/{needFrag})";             
+DoGiamUI.cs                   329     private void CreateCardStarBadge(Transform cardParent, int starLevel, Sprite s...
+DoGiamUI.cs                   364         tmp.text = starSprite != null ? $"{starLevel}" : $"{starLevel}S";            
+DoGiamUI.cs                   399         int curStar = isOwned ? Mathf.Max(1, owned.starLevel) : 1;                   
+DoGiamUI.cs                   442             int maxStar = db.upgradeConfig != null ? db.upgradeConfig.maxStarLevel...
+DoGiamUI.cs                   468             int maxStar = db.upgradeConfig != null ? db.upgradeConfig.maxStarLevel...
+DoGiamUI.cs                   522         if (detailStarUpButton != null)                                              
+DoGiamUI.cs                   528                 int nextStar = owned.starLevel + 1;                                  
+DoGiamUI.cs                   530                     ? db.upgradeConfig.GetStarUpCost(owned.starLevel, out needFrag...
+DoGiamUI.cs                   531                     : (owned.starLevel < 10 && SetFallbackStarCost(owned.starLevel...
+DoGiamUI.cs                   535                     detailStarUpButton.interactable = false;                         
+DoGiamUI.cs                   536                     if (detailStarUpBg != null) detailStarUpBg.color = new Color(0...
+DoGiamUI.cs                   537                     if (detailStarUpText != null) detailStarUpText.text = $"Tối đa...
+DoGiamUI.cs                   542                     detailStarUpButton.interactable = true;                          
+DoGiamUI.cs                   543                     if (detailStarUpBg != null)                                      
+DoGiamUI.cs                   545                         detailStarUpBg.color = canPay                                
+DoGiamUI.cs                   549                     if (detailStarUpText != null)                                    
+DoGiamUI.cs                   551                         detailStarUpText.text =                                      
+DoGiamUI.cs                   560                 detailStarUpButton.interactable = canSynth;                          
+DoGiamUI.cs                   561                 if (detailStarUpBg != null)                                          
+DoGiamUI.cs                   563                     detailStarUpBg.color = canSynth                                  
+DoGiamUI.cs                   567                 if (detailStarUpText != null)                                        
+DoGiamUI.cs                   569                     detailStarUpText.text = canSynth                                 
+DoGiamUI.cs                   646                 PlayStarUp();                                                        
+DoGiamUI.cs                   652         var starGo = new GameObject("StarUpBtn", typeof(RectTransform), typeof(Can...
+DoGiamUI.cs                   659         detailStarUpBg = starGo.GetComponent<Image>();                               
+DoGiamUI.cs                   660         detailStarUpButton = starGo.GetComponent<Button>();                          
+DoGiamUI.cs                   661         detailStarUpText = CreateButtonLabel(starRt, 24f);                           
+DoGiamUI.cs                   663         detailStarUpButton.onClick.AddListener(OnDetailStarUpClicked);               
+DoGiamUI.cs                   673     private void OnDetailStarUpClicked()                                             
+DoGiamUI.cs                   683             if (pdm.StarUpHeroWithFragments(owned.instanceId))                       
+DoGiamUI.cs                   685                 PlayStarUp();                                                        
+DoGiamUI.cs                   686                 int newStar = owned.starLevel;                                       
+DoGiamUI.cs                   693                 pdm.CanStarUpHero(owned.instanceId, out int needF, out long needS,...
+DoGiamUI.cs                   705                 PlayStarUp();                                                        
+DoGiamUI.cs                   754     private void PlayStarUp()                                                        
+DoGiamUI.cs                   756         AudioClip clip = starUpSound != null ? starUpSound : clickSound;             
+HeroScreenUI.cs                13     [SerializeField] private GameObject heroCardPrefab;                              
+HeroScreenUI.cs               135         if (heroCardPrefab != null)                                                  
+HeroScreenUI.cs               137             cardGo = Instantiate(heroCardPrefab, parent, false);                     
+StageSelectManager.cs          93         Sprite litStar = db != null ? db.litStarSprite : null;                       
+UpdateHeroUI.cs               339         int star = currentOwned != null ? Mathf.Max(1, currentOwned.starLevel) : 1;  
+
+

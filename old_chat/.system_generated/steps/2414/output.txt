@@ -1,0 +1,113 @@
+Created At: 2026-12-02T21:22:12+07:00
+Completed At: 2026-12-02T21:22:15+07:00
+Command exited with code 0.
+
+Command output:
+
+Path                                                                LineNumber Line                                    
+----                                                                ---------- ----                                    
+D:\CompleteBuild\GameCki\Assets\Scripts\Core\PlayerDataManager.cs         1178     /// (falling back to Gold/KNB if ...
+D:\CompleteBuild\GameCki\Assets\Scripts\Core\PlayerDataManager.cs         1202         string ticketId = string.IsNu...
+D:\CompleteBuild\GameCki\Assets\Scripts\Core\PlayerDataManager.cs         1210                 failReason = "Không t...
+D:\CompleteBuild\GameCki\Assets\Scripts\Core\PlayerDataManager.cs         1222             failReason = $"Cần {pullC...
+D:\CompleteBuild\GameCki\Assets\Scripts\Data\PlayerData.cs                 107                 new InventoryItemData...
+D:\CompleteBuild\GameCki\Assets\Scripts\Data\SummonPoolSO.cs                17     public string ticketItemId = "ite...
+D:\CompleteBuild\GameCki\Assets\Scripts\Editor\GameDataGenerator.cs        186             ("item_summon_ticket", "C...
+D:\CompleteBuild\GameCki\Assets\Scripts\Editor\GameDataGenerator.cs        268             new ShopCatalogSO.ShopOff...
+D:\CompleteBuild\GameCki\Assets\Scripts\Editor\GameDataGenerator.cs        278             new ShopCatalogSO.GiftPac...
+D:\CompleteBuild\GameCki\Assets\Scripts\Editor\GameDataGenerator.cs        279             new ShopCatalogSO.GiftPac...
+D:\CompleteBuild\GameCki\Assets\Scripts\Editor\GameDataGenerator.cs        280             new ShopCatalogSO.GiftPac...
+D:\CompleteBuild\GameCki\Assets\Scripts\Editor\GameDataGenerator.cs        281             new ShopCatalogSO.GiftPac...
+D:\CompleteBuild\GameCki\Assets\Scripts\Editor\GameDataGenerator.cs        282             new ShopCatalogSO.GiftPac...
+D:\CompleteBuild\GameCki\Assets\Scripts\Editor\GameDataGenerator.cs        283             new ShopCatalogSO.GiftPac...
+D:\CompleteBuild\GameCki\Assets\Scripts\Editor\GameDataGenerator.cs        284             new ShopCatalogSO.GiftPac...
+D:\CompleteBuild\GameCki\Assets\Scripts\Editor\GameDataGenerator.cs        460         pool.ticketItemId = "item_sum...
+D:\CompleteBuild\GameCki\Assets\Scripts\Editor\GameDataGenerator.cs        529                             new Campa...
+D:\CompleteBuild\GameCki\Assets\Scripts\Editor\GameDataGenerator.cs        842             new CampaignCatalogSO.Rew...
+D:\CompleteBuild\GameCki\Assets\Scripts\Editor\GameDataGenerator.cs        845         starterChest.description = "M...
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\DoGiamUI.cs                       9 /// from GameDatabase, showing activa...
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\DoGiamUI.cs                      10 /// granting +100 KNB on first activa...
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\DoGiamUI.cs                     195         // Bottom Codex Status Pill: ...
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\DoGiamUI.cs                     220         pillTmp.text = canActivate ? ...
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\DoGiamUI.cs                     283                 ? "<color=#FFD966>Đã ...
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\DoGiamUI.cs                     286                     : (isOwned ? "<co...
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\DoGiamUI.cs                     333                 ? "Kích hoạt (+100 KNB)"
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\SharedResourceBarUI.cs            5 /// Binds the shared top resource bar...
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\SummonSceneUI.cs                151             : "item_summon_ticket";     
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\SummonSceneUI.cs                220             popupTitleText.text = spe...
+InputStream                                                                 77 change_identity_res__change_identity_...
+InputStream                                                                 78 change_identity_res__change_identity_...
+InputStream                                                                 79 charge_new_res__icon_1280.png           
+InputStream                                                                 80 charge_new_res__icon_1280.png.meta      
+InputStream                                                                 81 charge_new_res__icon_2880.png           
+InputStream                                                                 82 charge_new_res__icon_2880.png.meta      
+InputStream                                                                 83 charge_new_res__icon_300.png            
+InputStream                                                                 84 charge_new_res__icon_300.png.meta       
+InputStream                                                                 85 charge_new_res__icon_5480.png           
+InputStream                                                                 86 charge_new_res__icon_5480.png.meta      
+InputStream                                                                 87 charge_new_res__icon_60.png             
+InputStream                                                                 88 charge_new_res__icon_60.png.meta        
+InputStream                                                                 89 charge_new_res__icon_6480.png           
+InputStream                                                                 90 charge_new_res__icon_6480.png.meta      
+InputStream                                                                 91 charge_new_res__icon_680.png            
+InputStream                                                                 92 charge_new_res__icon_680.png.meta       
+InputStream                                                                 93 charge_new_res__icon_chaozhi.png        
+InputStream                                                                 94 charge_new_res__icon_chaozhi.png.meta   
+InputStream                                                                 95 charge_new_res__icon_first_charge.png   
+InputStream                                                                 96 charge_new_res__icon_first_charge.png...
+InputStream                                                                 97 charge_new_res__icon_hot.png            
+InputStream                                                                 98 charge_new_res__icon_hot.png.meta       
+InputStream                                                                 99 charge_new_res__icon_zengsong.png       
+InputStream                                                                100 charge_new_res__icon_zengsong.png.meta  
+InputStream                                                                101 check-mark-icon-right-side-with-white...
+InputStream                                                                102 check-mark-icon-right-side-with-white...
+InputStream                                                                103 checkbox.png                            
+InputStream                                                                104 checkbox.png.meta                       
+InputStream                                                                105 chieuhonphien.png                       
+InputStream                                                                106 chieuhonphien.png.meta                  
+InputStream                                                                115 daychuyen3.png                          
+InputStream                                                                116 daychuyen3.png.meta                     
+InputStream                                                                117 daychuyenset1.png                       
+InputStream                                                                118 daychuyenset1.png.meta                  
+InputStream                                                                119 daychuyenset2.png                       
+InputStream                                                                120 daychuyenset2.png.meta                  
+InputStream                                                                125 exp char.png                            
+InputStream                                                                126 exp char.png.meta                       
+InputStream                                                                143 Game_character_breathing_movement_5a3...
+InputStream                                                                144 Game_character_breathing_movement_5a3...
+InputStream                                                                243 khungpackknb.png                        
+InputStream                                                                244 khungpackknb.png.meta                   
+InputStream                                                                257 longchauset1.png                        
+InputStream                                                                258 longchauset1.png.meta                   
+InputStream                                                                259 lucchien.png                            
+InputStream                                                                260 lucchien.png.meta                       
+InputStream                                                                261 lucchien@2x.png                         
+InputStream                                                                262 lucchien@2x.png.meta                    
+InputStream                                                                263 lucchien@4x.png                         
+InputStream                                                                264 lucchien@4x.png.meta                    
+InputStream                                                                265 lucchiensum.anim                        
+InputStream                                                                266 lucchiensum.anim.meta                   
+InputStream                                                                267 lucchiensum.png                         
+InputStream                                                                268 lucchiensum.png.meta                    
+InputStream                                                                293 ngancach2@2x.png                        
+InputStream                                                                294 ngancach2@2x.png.meta                   
+InputStream                                                                295 ngancach@2x.png                         
+InputStream                                                                296 ngancach@2x.png.meta                    
+InputStream                                                                301 open_chest_reward.png                   
+InputStream                                                                302 open_chest_reward.png.meta              
+InputStream                                                                303 packknb.png                             
+InputStream                                                                304 packknb.png.meta                        
+InputStream                                                                305 packknb2.png                            
+InputStream                                                                306 packknb2.png.meta                       
+InputStream                                                                393 tickcheck.png                           
+InputStream                                                                394 tickcheck.png.meta                      
+InputStream                                                                397 tile lucchien.png                       
+InputStream                                                                398 tile lucchien.png.meta                  
+InputStream                                                                411 ts_ft.png                               
+InputStream                                                                412 ts_ft.png.meta                          
+InputStream                                                                415 vangbac__base_res__money.png            
+InputStream                                                                416 vangbac__base_res__money.png.meta       
+InputStream                                                                417 vangbac__base_res__yuanbao.png          
+InputStream                                                                418 vangbac__base_res__yuanbao.png.meta     
+
+

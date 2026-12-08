@@ -1,0 +1,590 @@
+Created At: 2026-12-03T02:02:43+07:00
+Completed At: 2026-12-03T02:02:45+07:00
+Command exited with code 0.
+
+Command output:
+
+Name                                                          
+----                                                          
+chest_equip_r.asset                                           
+chest_equip_sr.asset                                          
+chest_starter.asset                                           
+equip_acc_1.asset                                             
+equip_acc_2.asset                                             
+equip_acc_3.asset                                             
+equip_armor_1.asset                                           
+equip_armor_2.asset                                           
+equip_armor_3.asset                                           
+equip_boots_1.asset                                           
+equip_boots_2.asset                                           
+equip_boots_3.asset                                           
+equip_weapon_1.asset                                          
+equip_weapon_2.asset                                          
+equip_weapon_3.asset                                          
+frag_bachmuc.asset                                            
+frag_conhau.asset                                             
+frag_hoyeu.asset                                              
+frag_macay.asset                                              
+frag_mamecon.asset                                            
+frag_quancu.asset                                             
+frag_quanma.asset                                             
+frag_quydaxoa.asset                                           
+frag_quytannuong.asset                                        
+frag_ruayeu.asset                                             
+frag_thantrung.asset                                          
+frag_yeuho.asset                                              
+frag_yeuke.asset                                              
+item_activity_elixir.asset                                    
+item_break_stone.asset                                        
+item_exp_pill.asset                                           
+item_silver_pouch.asset                                       
+item_stamina_peach.asset                                      
+item_summon_ticket.asset                                      
+Flames                                                        
+Frames                                                        
+Runes                                                         
+Thetuong                                                      
+12zhuangbei.png                                               
+12zhuangbei.png.meta                                          
+12_zb_yh2.png                                                 
+12_zb_yh2.png.meta                                            
+12_zb_yh3.png                                                 
+12_zb_yh3.png.meta                                            
+12_zb_yh4.png                                                 
+12_zb_yh4.png.meta                                            
+12_zb_yh5.png                                                 
+12_zb_yh5.png.meta                                            
+aoset1.png                                                    
+aoset1.png.meta                                               
+aoset2.png                                                    
+aoset2.png.meta                                               
+aoset3.png                                                    
+aoset3.png.meta                                               
+arlii.jpg                                                     
+arlii.jpg.meta                                                
+attack.png                                                    
+attack.png.meta                                               
+ava.png                                                       
+ava.png.meta                                                  
+backbutton.png                                                
+backbutton.png.meta                                           
+background mainscreen.jpg                                     
+background mainscreen.jpg.meta                                
+bag.png                                                       
+bag.png.meta                                                  
+battleworld_mission__formation.png                            
+battleworld_mission__formation.png.meta                       
+bg ava.png                                                    
+bg ava.png.meta                                               
+bg bag.png                                                    
+bg bag.png.meta                                               
+bg element.png                                                
+bg element.png.meta                                           
+bg sum.jpg                                                    
+bg sum.jpg.meta                                               
+bg111.jpg                                                     
+bg111.jpg.meta                                                
+bg2.jpg                                                       
+bg2.jpg.meta                                                  
+bg2.png                                                       
+bg2.png.meta                                                  
+bot2.png                                                      
+bot2.png.meta                                                 
+bottom.ai                                                     
+bottom.ai.meta                                                
+bottom.jpg                                                    
+bottom.jpg.meta                                               
+bottom1.svg                                                   
+bottom1.svg.meta                                              
+bottom1hdpi.png                                               
+bottom1hdpi.png.meta                                          
+bottom1ldpi.png                                               
+bottom1ldpi.png.meta                                          
+bottom1mdpi.png                                               
+bottom1mdpi.png.meta                                          
+bottom1xhdpi.png                                              
+bottom1xhdpi.png.meta                                         
+bottom1xxhdpi.png                                             
+bottom1xxhdpi.png.meta                                        
+bottom1xxxhdpi.png                                            
+bottom1xxxhdpi.png.meta                                       
+breakstone.png                                                
+breakstone.png.meta                                           
+button shop.png                                               
+button shop.png.meta                                          
+button sum.png                                                
+button sum.png.meta                                           
+buttonpack.png                                                
+buttonpack.png.meta                                           
+change_identity_res__change_identity_add.png                  
+change_identity_res__change_identity_add.png.meta             
+charge_new_res__icon_1280.png                                 
+charge_new_res__icon_1280.png.meta                            
+charge_new_res__icon_2880.png                                 
+charge_new_res__icon_2880.png.meta                            
+charge_new_res__icon_300.png                                  
+charge_new_res__icon_300.png.meta                             
+charge_new_res__icon_5480.png                                 
+charge_new_res__icon_5480.png.meta                            
+charge_new_res__icon_60.png                                   
+charge_new_res__icon_60.png.meta                              
+charge_new_res__icon_6480.png                                 
+charge_new_res__icon_6480.png.meta                            
+charge_new_res__icon_680.png                                  
+charge_new_res__icon_680.png.meta                             
+charge_new_res__icon_chaozhi.png                              
+charge_new_res__icon_chaozhi.png.meta                         
+charge_new_res__icon_first_charge.png                         
+charge_new_res__icon_first_charge.png.meta                    
+charge_new_res__icon_hot.png                                  
+charge_new_res__icon_hot.png.meta                             
+charge_new_res__icon_zengsong.png                             
+charge_new_res__icon_zengsong.png.meta                        
+check-mark-icon-right-side-with-white-background.png          
+check-mark-icon-right-side-with-white-background.png.meta     
+checkbox.png                                                  
+checkbox.png.meta                                             
+chieuhonphien.png                                             
+chieuhonphien.png.meta                                        
+close icon.png                                                
+close icon.png.meta                                           
+danhlai.png                                                   
+danhlai.png.meta                                              
+dao va lua-Photoroom.png                                      
+dao va lua-Photoroom.png.meta                                 
+dao va lua.jpg                                                
+dao va lua.jpg.meta                                           
+daychuyen3.png                                                
+daychuyen3.png.meta                                           
+daychuyenset1.png                                             
+daychuyenset1.png.meta                                        
+daychuyenset2.png                                             
+daychuyenset2.png.meta                                        
+def.png                                                       
+def.png.meta                                                  
+evt.png                                                       
+evt.png.meta                                                  
+exp char.png                                                  
+exp char.png.meta                                             
+Flames.meta                                                   
+formation_inspire_progress_dark.png                           
+formation_inspire_progress_dark.png.meta                      
+formation_inspire_progress_light.png                          
+formation_inspire_progress_light.png.meta                     
+frame khung.png                                               
+frame khung.png.meta                                          
+Frames.meta                                                   
+Frames.zip                                                    
+Frames.zip.meta                                               
+fuben_bg.jpg                                                  
+fuben_bg.jpg.meta                                             
+gamename.png                                                  
+gamename.png.meta                                             
+gamename_0.controller                                         
+gamename_0.controller.meta                                    
+Game_character_breathing_movement_5a39d80b_1080p.mp4          
+Game_character_breathing_movement_5a39d80b_1080p.mp4.meta     
+Gemini_Generated_Image_6c72yr6c72yr6c72.png                   
+Gemini_Generated_Image_6c72yr6c72yr6c72.png.meta              
+Gemini_Generated_Image_9q9dn39q9dn39q9d-Photoroom.png         
+Gemini_Generated_Image_9q9dn39q9dn39q9d-Photoroom.png.meta    
+Gemini_Generated_Image_9q9dn39q9dn39q9d.png                   
+Gemini_Generated_Image_9q9dn39q9dn39q9d.png.meta              
+Gemini_Generated_Image_f2hnm7f2hnm7f2hn.png                   
+Gemini_Generated_Image_f2hnm7f2hnm7f2hn.png.meta              
+Generated Image December 01, 2026 - 11_32PM-Photoroom.png     
+Generated Image December 01, 2026 - 11_32PM-Photoroom.png.meta
+Generated Image December 01, 2026 - 11_32PM.jpg               
+Generated Image December 01, 2026 - 11_32PM.jpg.meta          
+Generated Image November 17, 2026 - 6_13PM-Photoroom.png      
+Generated Image November 17, 2026 - 6_13PM-Photoroom.png.meta 
+Generated Image November 17, 2026 - 6_13PM.jpg                
+Generated Image November 17, 2026 - 6_13PM.jpg.meta           
+Generated Image November 19, 2026 - 10_18PM.jpg               
+Generated Image November 19, 2026 - 10_18PM.jpg.meta          
+Generated Image November 19, 2026 - 2_52PM.jpg                
+Generated Image November 19, 2026 - 2_52PM.jpg.meta           
+Generated Image November 19, 2026 - 2_56PM.jpg                
+Generated Image November 19, 2026 - 2_56PM.jpg.meta           
+Generated Image November 19, 2026 - 3_25PM.jpg                
+Generated Image November 19, 2026 - 3_25PM.jpg.meta           
+Generated Image November 19, 2026 - 3_33PM.jpg                
+Generated Image November 19, 2026 - 3_33PM.jpg.meta           
+Generated Image November 19, 2026 - 3_38PM.jpg                
+Generated Image November 19, 2026 - 3_38PM.jpg.meta           
+Generated Image November 19, 2026 - 3_46PM.jpg                
+Generated Image November 19, 2026 - 3_46PM.jpg.meta           
+Generated Image November 19, 2026 - 5_16PM.jpg                
+Generated Image November 19, 2026 - 5_16PM.jpg.meta           
+Generated Image November 19, 2026 - 5_32PM.jpg                
+Generated Image November 19, 2026 - 5_32PM.jpg.meta           
+Generated Image November 24, 2026 - 11_55PM-Photoroom.png     
+Generated Image November 24, 2026 - 11_55PM-Photoroom.png.meta
+Generated Image November 24, 2026 - 11_55PM.jpg               
+Generated Image November 24, 2026 - 11_55PM.jpg.meta          
+giayset1.png                                                  
+giayset1.png.meta                                             
+giayset2.png                                                  
+giayset2.png.meta                                             
+giayset3.png                                                  
+giayset3.png.meta                                             
+heroicon.png                                                  
+heroicon.png.meta                                             
+heroicon.svg                                                  
+heroicon.svg.meta                                             
+hjmission_map_11.jpg                                          
+hjmission_map_11.jpg.meta                                     
+hjmission_map_12.jpg                                          
+hjmission_map_12.jpg.meta                                     
+hjmission_map_13.jpg                                          
+hjmission_map_13.jpg.meta                                     
+hjmission_map_14.jpg                                          
+hjmission_map_14.jpg.meta                                     
+hp.png                                                        
+hp.png.meta                                                   
+hpbar.png                                                     
+hpbar.png.meta                                                
+iclcsum-Photoroom.png                                         
+iclcsum-Photoroom.png.meta                                    
+iclcsum.jpg                                                   
+iclcsum.jpg.meta                                              
+icon k nen-Photoroom.png                                      
+icon k nen-Photoroom.png.meta                                 
+icon k nen.png                                                
+icon k nen.png.meta                                           
+icon.jpg                                                      
+icon.jpg.meta                                                 
+iconherotest.png                                              
+iconherotest.png.meta                                         
+iconpower.png                                                 
+iconpower.png.meta                                            
+Image.controller                                              
+Image.controller.meta                                         
+kgungqua.png                                                  
+kgungqua.png.meta                                             
+khung dai dien.jpg                                            
+khung dai dien.jpg.meta                                       
+khung hero 2-Photoroom.png                                    
+khung hero 2-Photoroom.png.meta                               
+khung hero 2.jpg                                              
+khung hero 2.jpg.meta                                         
+khung hero 3-Photoroom.png                                    
+khung hero 3-Photoroom.png.meta                               
+khung hero 3.jpg                                              
+khung hero 3.jpg.meta                                         
+khung hero-Photoroom.png                                      
+khung hero-Photoroom.png.meta                                 
+khung hero.jpg                                                
+khung hero.jpg.meta                                           
+khung hp.png                                                  
+khung hp.png.meta                                             
+khungdaidien no bg.png                                        
+khungdaidien no bg.png.meta                                   
+khungdaidien.png                                              
+khungdaidien.png.meta                                         
+khungpackknb.png                                              
+khungpackknb.png.meta                                         
+khungqua.png                                                  
+khungqua.png.meta                                             
+khungvaogame-Photoroom.png                                    
+khungvaogame-Photoroom.png.meta                               
+khungvaogame.jpg                                              
+khungvaogame.jpg.meta                                         
+khungvatpham.png                                              
+khungvatpham.png.meta                                         
+lc.controller                                                 
+lc.controller.meta                                            
+loading screen.jpg                                            
+loading screen.jpg.meta                                       
+loading_bg_clean.png                                          
+loading_bg_clean.png.meta                                     
+longchauset1.png                                              
+longchauset1.png.meta                                         
+lucchien.png                                                  
+lucchien.png.meta                                             
+lucchien@2x.png                                               
+lucchien@2x.png.meta                                          
+lucchien@4x.png                                               
+lucchien@4x.png.meta                                          
+lucchiensum.anim                                              
+lucchiensum.anim.meta                                         
+lucchiensum.png                                               
+lucchiensum.png.meta                                          
+ma1.png                                                       
+ma1.png.meta                                                  
+ma2.png                                                       
+ma2.png.meta                                                  
+mainscreenicon.png                                            
+mainscreenicon.png.meta                                       
+mainscreen_bg_clean.png                                       
+mainscreen_bg_clean.png.meta                                  
+map icon.png                                                  
+map icon.png.meta                                             
+map.png                                                       
+map.png.meta                                                  
+mapicon.png                                                   
+mapicon.png.meta                                              
+mission_bg.jpg                                                
+mission_bg.jpg.meta                                           
+name.png                                                      
+name.png.meta                                                 
+nen pause.png                                                 
+nen pause.png.meta                                            
+New Animation.anim                                            
+New Animation.anim.meta                                       
+next_previous.png                                             
+next_previous.png.meta                                        
+ngancach2@2x.png                                              
+ngancach2@2x.png.meta                                         
+ngancach@2x.png                                               
+ngancach@2x.png.meta                                          
+nv sum-Photoroom.png                                          
+nv sum-Photoroom.png.meta                                     
+nv sum.jpg                                                    
+nv sum.jpg.meta                                               
+open_chest_reward.png                                         
+open_chest_reward.png.meta                                    
+packknb.png                                                   
+packknb.png.meta                                              
+packknb2.png                                                  
+packknb2.png.meta                                             
+pausde.png                                                    
+pausde.png.meta                                               
+pbao2.png                                                     
+pbao2.png.meta                                                
+phapbao.png                                                   
+phapbao.png.meta                                              
+phapbao.svg                                                   
+phapbao.svg.meta                                              
+phapbao1.png                                                  
+phapbao1.png.meta                                             
+phuban.png                                                    
+phuban.png.meta                                               
+quai1.png                                                     
+quai1.png.meta                                                
+quai2.png                                                     
+quai2.png.meta                                                
+quai3.png                                                     
+quai3.png.meta                                                
+quai4.png                                                     
+quai4.png.meta                                                
+quy1.png                                                      
+quy1.png.meta                                                 
+quy2.png                                                      
+quy2.png.meta                                                 
+quy3.png                                                      
+quy3.png.meta                                                 
+quy4.png                                                      
+quy4.png.meta                                                 
+ragebar.png                                                   
+ragebar.png.meta                                              
+renluyen.png                                                  
+renluyen.png.meta                                             
+Runes.meta                                                    
+saoheroandmap.png                                             
+saoheroandmap.png.meta                                        
+setting 2.png                                                 
+setting 2.png.meta                                            
+setting.png                                                   
+setting.png.meta                                              
+settings.png                                                  
+settings.png.meta                                             
+shadowimage.png                                               
+shadowimage.png.meta                                          
+shop_bg.jpg                                                   
+shop_bg.jpg.meta                                              
+skip.png                                                      
+skip.png.meta                                                 
+speed-Photoroom.png                                           
+speed-Photoroom.png.meta                                      
+speed.png                                                     
+speed.png.meta                                                
+starhero-Photoroom.png                                        
+starhero-Photoroom.png.meta                                   
+starhero.jpg                                                  
+starhero.jpg.meta                                             
+startg2.png                                                   
+startg2.png.meta                                              
+submission_bg.jpg                                             
+submission_bg.jpg.meta                                        
+sumhero.png                                                   
+sumhero.png.meta                                              
+super_citymission_bg_back upscale.jpg                         
+super_citymission_bg_back upscale.jpg.meta                    
+super_citymission_bg_back.jpg                                 
+super_citymission_bg_back.jpg.meta                            
+ten cai dat.png                                               
+ten cai dat.png.meta                                          
+ten map.png                                                   
+ten map.png.meta                                              
+test khungdaidien.png                                         
+test khungdaidien.png.meta                                    
+test2.png                                                     
+test2.png.meta                                                
+testframecarrd.png                                            
+testframecarrd.png.meta                                       
+testiconpower.anim                                            
+testiconpower.anim.meta                                       
+TextureImporter.preset                                        
+TextureImporter.preset.meta                                   
+thanh exp.png                                                 
+thanh exp.png.meta                                            
+theluc.png                                                    
+theluc.png.meta                                               
+Thetuong.meta                                                 
+thong tin nvc.png                                             
+thong tin nvc.png.meta                                        
+tickcheck.png                                                 
+tickcheck.png.meta                                            
+tieptuc.png                                                   
+tieptuc.png.meta                                              
+tile lucchien.png                                             
+tile lucchien.png.meta                                        
+title power2.png                                              
+title power2.png.meta                                         
+tranhinh__formation_res__equip0.png                           
+tranhinh__formation_res__equip0.png.meta                      
+tranhinh__formation_res__equip1.png                           
+tranhinh__formation_res__equip1.png.meta                      
+tranhinh__formation_res__equip2.png                           
+tranhinh__formation_res__equip2.png.meta                      
+tranhinh__formation_res__equip3.png                           
+tranhinh__formation_res__equip3.png.meta                      
+tranhinh__formation_res__huanxian_border.png                  
+tranhinh__formation_res__huanxian_border.png.meta             
+ts_ft.png                                                     
+ts_ft.png.meta                                                
+UI动效 (80)_爱给网_aigei_com.gif                                   
+UI动效 (80)_爱给网_aigei_com.gif.meta                              
+vangbac__base_res__money.png                                  
+vangbac__base_res__money.png.meta                             
+vangbac__base_res__yuanbao.png                                
+vangbac__base_res__yuanbao.png.meta                           
+vaogame@2x.png                                                
+vaogame@2x.png.meta                                           
+vien trang.png                                                
+vien trang.png.meta                                           
+vien2@2x.png                                                  
+vien2@2x.png.meta                                             
+vien3@2x.png                                                  
+vien3@2x.png.meta                                             
+vien@2x.png                                                   
+vien@2x.png.meta                                              
+vkset1.svg                                                    
+vkset1.svg.meta                                               
+vkset12.png                                                   
+vkset12.png.meta                                              
+vkset1@4x.png                                                 
+vkset1@4x.png.meta                                            
+vkset2.png                                                    
+vkset2.png.meta                                               
+vkset3.png                                                    
+vkset3.png.meta                                               
+vuotai__unionmission_res__main_progress1.png                  
+vuotai__unionmission_res__main_progress1.png.meta             
+x1 speed.png                                                  
+x1 speed.png.meta                                             
+xxb.png                                                       
+xxb.png.meta                                                  
+yeu1-Photoroom.png                                            
+yeu1-Photoroom.png.meta                                       
+yeu1.jpg                                                      
+yeu1.jpg.meta                                                 
+yeu2.png                                                      
+yeu2.png.meta                                                 
+yeu3-Photoroom.png                                            
+yeu3-Photoroom.png.meta                                       
+yeu3.jpg                                                      
+yeu3.jpg.meta                                                 
+yeu4.png                                                      
+yeu4.png.meta                                                 
+yeu5-Photoroom.png                                            
+yeu5-Photoroom.png.meta                                       
+yeu5.jpg                                                      
+yeu5.jpg.meta                                                 
+yeu6.png                                                      
+yeu6.png.meta                                                 
+yeu66.png                                                     
+yeu66.png.meta                                                
+yeu7.jpg                                                      
+yeu7.jpg.meta                                                 
+yeu7.png                                                      
+yeu7.png.meta                                                 
+yuanbao.png                                                   
+yuanbao.png.meta                                              
+yuanbao_mohu.png                                              
+yuanbao_mohu.png.meta                                         
+千岛-3(qiandao-3)_爱给网_aigei_com.png                             
+千岛-3(qiandao-3)_爱给网_aigei_com.png.meta                        
+国风 水墨 游戏界面UI素材图集 (35)_爱给网_aigei_com.png                       
+国风 水墨 游戏界面UI素材图集 (35)_爱给网_aigei_com.png.meta                  
+宝箱 游戏道具 游戏UI图标8_爱给网_aigei_com.png                             
+宝箱 游戏道具 游戏UI图标8_爱给网_aigei_com.png.meta                        
+游戏界面水墨UI素材图集 (339)_爱给网_aigei_com.png                          
+游戏界面水墨UI素材图集 (339)_爱给网_aigei_com.png.meta                     
+金色星星五角星游戏素材_爱给网_aigei_com.png                                 
+金色星星五角星游戏素材_爱给网_aigei_com.png.meta                            
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11bdabe00bd94e1438f81005955a7c15, type: 3}
+  m_Name: item_stamina_peach
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDataSO
+  itemId: item_stamina_peach
+  itemName: "Ti\xEAn \u0110\xE0o"
+  category: 0
+  rarity: 2
+  icon: {fileID: 21300000, guid: aa7805063fd353a408caa0d9a27d482a, type: 3}
+  maxStack: 9999
+  description: "D\xF9ng \u0111\u1EC3 h\u1ED3i ngay 30 Th\u1EC3 l\u1EF1c."
+  equipSlot: 0
+  bonusHp: 0
+  bonusAtk: 0
+  bonusDef: 0
+  bonusSpd: 0
+  staminaRestore: 30
+  activityRestore: 0
+  silverGrant: 0
+  goldGrant: 0
+  expGrant: 0
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11bdabe00bd94e1438f81005955a7c15, type: 3}
+  m_Name: item_activity_elixir
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDataSO
+  itemId: item_activity_elixir
+  itemName: "Linh L\u1ED9"
+  category: 0
+  rarity: 2
+  icon: {fileID: 21300000, guid: b12c365bdb91e87459500c44c95dc47e, type: 3}
+  maxStack: 9999
+  description: "D\xF9ng \u0111\u1EC3 h\u1ED3i ngay 20 Ho\u1EA1t l\u1EF1c."
+  equipSlot: 0
+  bonusHp: 0
+  bonusAtk: 0
+  bonusDef: 0
+  bonusSpd: 0
+  staminaRestore: 0
+  activityRestore: 20
+  silverGrant: 0
+  goldGrant: 0
+  expGrant: 0
+
+

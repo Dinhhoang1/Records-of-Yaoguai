@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de5e4ea4a77abc34cbddf8cf084f3aa7, type: 3}
+  m_Name: hero_quanma
+  m_EditorClassIdentifier: Assembly-CSharp::HeroDataSO
+  heroId: hero_quanma
+  heroName: Quan Ma
+  faction: 1
+  rarity: 1
+  role: 1
+  description: "Ma t\xF4n t\xE1i th\u1EBF, uy \xE1p to\xE0n chi\u1EBFn tr\u01B0\u1EDDng
+    b\u1EB1ng ma h\u1ECFa."
+  cardSprite: {fileID: 8096776062289415052, guid: abd2ff6ad20645748bf1b1fa68614079, type: 3}
+  portraitSprite: {fileID: 3454102825531810946, guid: e283d04755ed7a94c9cdfe2803d6053c, type: 3}
+  avatarSprite: {fileID: 8096776062289415052, guid: abd2ff6ad20645748bf1b1fa68614079, type: 3}
+  baseHp: 1363
+  baseAtk: 249
+  baseDef: 74
+  baseSpd: 66
+  hpPerLevel: 70
+  atkPerLevel: 15
+  defPerLevel: 5
+  spdPerLevel: 0.45
+  normalSkillName: "Ma H\u1ECFa Ti\u1EC5n"
+  normalSkillDesc: "\u0110\xE1nh 1 m\u1EE5c ti\xEAu h\xE0ng tr\u01B0\u1EDBc g\xE2y
+    100% ATK."
+  rageSkillName: "\u0110\u1ECBa Ng\u1EE5c Ma Vi\xEAm"
+  rageSkillDesc: "Phun ma h\u1ECFa to\xE0n \u0111\u1ED9i \u0111\u1ECBch 165% ATK,
+    g\xE2y Thi\xEAu \u0110\u1ED1t 2 l\u01B0\u1EE3t."
+  rageMultiplier: 1.65
+  maxRage: 100
+  rageGainOnAttack: 50
+  normalSkill:
+    skillName: "Ma H\u1ECFa Ti\u1EC5n"
+    description: "\u0110\xE1nh 1 m\u1EE5c ti\xEAu h\xE0ng tr\u01B0\u1EDBc g\xE2y
+      100% ATK."
+    icon: {fileID: 21300000, guid: 91cf831c4d66e714abf077c28ea7d438, type: 3}
+    targetType: 0
+    damageMultiplier: 1
+    effectType: 0
+    effectChance: 0
+    effectDuration: 0
+    effectValue: 0
+  rageSkill:
+    skillName: "\u0110\u1ECBa Ng\u1EE5c Ma Vi\xEAm"
+    description: "Phun ma h\u1ECFa to\xE0n \u0111\u1ED9i \u0111\u1ECBch 165% ATK,
+      g\xE2y Thi\xEAu \u0110\u1ED1t 2 l\u01B0\u1EE3t."
+    icon: {fileID: 21300000, guid: 8174c94be3ffe3249824a1481719d296, type: 3}
+    targetType: 5
+    damageMultiplier: 1.65
+    effectType: 3
+    effectChance: 0.8
+    effectDuration: 2
+    effectValue: 0.35

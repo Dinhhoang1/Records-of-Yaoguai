@@ -1,0 +1,5 @@
+TabAll: count=7, ticket='Chiêu Yêu Phiên' qty=10 btn='Triệu hồi' frame='khungqua'
+ZeroTicketVisible: rowExists=True, qty='0'
+TabMaterial: count=3, hasTicket=True
+TabItems: count=4
+TOTAL_ISSUES=0

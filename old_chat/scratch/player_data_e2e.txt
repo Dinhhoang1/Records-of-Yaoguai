@@ -1,0 +1,21 @@
+﻿[PASS] Default name: 'Yêu Sư'
+[PASS] Default level: '1'
+[PASS] Default exp fill: 0.25
+[PASS] Default power: '0'
+[PASS] Default stamina: '100/100'
+[PASS] Default activity: '60/60'
+[PASS] Default silver: '50.000'
+[PASS] Default gold: '500'
+[PASS] TrySpendStamina(15) succeeded
+[PASS] Updated name: 'Linh Sư'
+[PASS] Leveled up to Lv.2: '2'
+[PASS] Updated exp fill: 0.1
+[PASS] Updated stamina: '85/100'
+[PASS] Updated silver compact: '25 vạn'
+[PASS] Updated gold: '2.000'
+[PASS] JSON save file exists: C:/Users/dinhhoang/AppData/LocalLow/DefaultCompany/GameCki\player_data.json
+[PASS] JSON reload preserved level & silver
+[PASS] Shared bar VIP: 'VIP 0'
+[PASS] Shared bar LC: '0'
+[PASS] Shared bar gold: '2.000'
+[PASS] Shared bar silver: '25 vạn'

@@ -1,0 +1,7 @@
+Created At: 2026-12-02T12:36:04+07:00
+Completed At: 2026-12-02T12:36:09+07:00
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+console	true	{"entries":[],"cursor":145,"session":"142d62d2f2534e10a75f653b35790213","returned":0,"dropped":false,"reset":false,"counts":{"error":10,"warn":1,"log":134},"groundTruth":{"sampledUtc":"2026-12-02T05:36:08.4837748Z","ageMs":96,"compilationFailed":false,"compiling":false,"consoleErrors":0,"consoleWarnings":0,"consoleLogs":5,"seeded":true}}	

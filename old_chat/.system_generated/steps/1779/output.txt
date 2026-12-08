@@ -1,0 +1,222 @@
+Created At: 2026-12-02T13:13:06+07:00
+Completed At: 2026-12-02T13:13:08+07:00
+Command exited with code 0.
+
+Command output:
+
+FullName                                                                                            
+--------                                                                                            
+D:\CompleteBuild\GameCki\Assets\AssetChuan\12zhuangbei.png                                          
+D:\CompleteBuild\GameCki\Assets\AssetChuan\12_zb_yh2.png                                            
+D:\CompleteBuild\GameCki\Assets\AssetChuan\12_zb_yh3.png                                            
+D:\CompleteBuild\GameCki\Assets\AssetChuan\12_zb_yh4.png                                            
+D:\CompleteBuild\GameCki\Assets\AssetChuan\12_zb_yh5.png                                            
+D:\CompleteBuild\GameCki\Assets\AssetChuan\aoset1.png                                               
+D:\CompleteBuild\GameCki\Assets\AssetChuan\aoset2.png                                               
+D:\CompleteBuild\GameCki\Assets\AssetChuan\aoset3.png                                               
+D:\CompleteBuild\GameCki\Assets\AssetChuan\attack.png                                               
+D:\CompleteBuild\GameCki\Assets\AssetChuan\ava.png                                                  
+D:\CompleteBuild\GameCki\Assets\AssetChuan\backbutton.png                                           
+D:\CompleteBuild\GameCki\Assets\AssetChuan\bag.png                                                  
+D:\CompleteBuild\GameCki\Assets\AssetChuan\battleworld_mission__formation.png                       
+D:\CompleteBuild\GameCki\Assets\AssetChuan\bg ava.png                                               
+D:\CompleteBuild\GameCki\Assets\AssetChuan\bg bag.png                                               
+D:\CompleteBuild\GameCki\Assets\AssetChuan\bg element.png                                           
+D:\CompleteBuild\GameCki\Assets\AssetChuan\bg2.png                                                  
+D:\CompleteBuild\GameCki\Assets\AssetChuan\bot2.png                                                 
+D:\CompleteBuild\GameCki\Assets\AssetChuan\bottom1hdpi.png                                          
+D:\CompleteBuild\GameCki\Assets\AssetChuan\bottom1ldpi.png                                          
+D:\CompleteBuild\GameCki\Assets\AssetChuan\bottom1mdpi.png                                          
+D:\CompleteBuild\GameCki\Assets\AssetChuan\bottom1xhdpi.png                                         
+D:\CompleteBuild\GameCki\Assets\AssetChuan\bottom1xxhdpi.png                                        
+D:\CompleteBuild\GameCki\Assets\AssetChuan\bottom1xxxhdpi.png                                       
+D:\CompleteBuild\GameCki\Assets\AssetChuan\breakstone.png                                           
+D:\CompleteBuild\GameCki\Assets\AssetChuan\button shop.png                                          
+D:\CompleteBuild\GameCki\Assets\AssetChuan\button sum.png                                           
+D:\CompleteBuild\GameCki\Assets\AssetChuan\buttonpack.png                                           
+D:\CompleteBuild\GameCki\Assets\AssetChuan\change_identity_res__change_identity_add.png             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\charge_new_res__icon_1280.png                            
+D:\CompleteBuild\GameCki\Assets\AssetChuan\charge_new_res__icon_2880.png                            
+D:\CompleteBuild\GameCki\Assets\AssetChuan\charge_new_res__icon_300.png                             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\charge_new_res__icon_5480.png                            
+D:\CompleteBuild\GameCki\Assets\AssetChuan\charge_new_res__icon_60.png                              
+D:\CompleteBuild\GameCki\Assets\AssetChuan\charge_new_res__icon_6480.png                            
+D:\CompleteBuild\GameCki\Assets\AssetChuan\charge_new_res__icon_680.png                             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\charge_new_res__icon_chaozhi.png                         
+D:\CompleteBuild\GameCki\Assets\AssetChuan\charge_new_res__icon_first_charge.png                    
+D:\CompleteBuild\GameCki\Assets\AssetChuan\charge_new_res__icon_hot.png                             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\charge_new_res__icon_zengsong.png                        
+D:\CompleteBuild\GameCki\Assets\AssetChuan\check-mark-icon-right-side-with-white-background.png     
+D:\CompleteBuild\GameCki\Assets\AssetChuan\checkbox.png                                             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\chieuhonphien.png                                        
+D:\CompleteBuild\GameCki\Assets\AssetChuan\close icon.png                                           
+D:\CompleteBuild\GameCki\Assets\AssetChuan\danhlai.png                                              
+D:\CompleteBuild\GameCki\Assets\AssetChuan\dao va lua-Photoroom.png                                 
+D:\CompleteBuild\GameCki\Assets\AssetChuan\daychuyen3.png                                           
+D:\CompleteBuild\GameCki\Assets\AssetChuan\daychuyenset1.png                                        
+D:\CompleteBuild\GameCki\Assets\AssetChuan\daychuyenset2.png                                        
+D:\CompleteBuild\GameCki\Assets\AssetChuan\def.png                                                  
+D:\CompleteBuild\GameCki\Assets\AssetChuan\evt.png                                                  
+D:\CompleteBuild\GameCki\Assets\AssetChuan\exp char.png                                             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\formation_inspire_progress_dark.png                      
+D:\CompleteBuild\GameCki\Assets\AssetChuan\formation_inspire_progress_light.png                     
+D:\CompleteBuild\GameCki\Assets\AssetChuan\frame khung.png                                          
+D:\CompleteBuild\GameCki\Assets\AssetChuan\gamename.png                                             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Gemini_Generated_Image_6c72yr6c72yr6c72.png              
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Gemini_Generated_Image_9q9dn39q9dn39q9d-Photoroom.png    
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Gemini_Generated_Image_9q9dn39q9dn39q9d.png              
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Gemini_Generated_Image_f2hnm7f2hnm7f2hn.png              
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Generated Image December 01, 2026 - 11_32PM-Photoroom.png
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Generated Image November 17, 2026 - 6_13PM-Photoroom.png 
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Generated Image November 24, 2026 - 11_55PM-Photoroom.png
+D:\CompleteBuild\GameCki\Assets\AssetChuan\giayset1.png                                             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\giayset2.png                                             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\giayset3.png                                             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\heroicon.png                                             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\hp.png                                                   
+D:\CompleteBuild\GameCki\Assets\AssetChuan\hpbar.png                                                
+D:\CompleteBuild\GameCki\Assets\AssetChuan\iclcsum-Photoroom.png                                    
+D:\CompleteBuild\GameCki\Assets\AssetChuan\icon k nen-Photoroom.png                                 
+D:\CompleteBuild\GameCki\Assets\AssetChuan\icon k nen.png                                           
+D:\CompleteBuild\GameCki\Assets\AssetChuan\iconherotest.png                                         
+D:\CompleteBuild\GameCki\Assets\AssetChuan\iconpower.png                                            
+D:\CompleteBuild\GameCki\Assets\AssetChuan\kgungqua.png                                             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khung hero 2-Photoroom.png                               
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khung hero 3-Photoroom.png                               
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khung hero-Photoroom.png                                 
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khung hp.png                                             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khungdaidien no bg.png                                   
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khungdaidien.png                                         
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khungpackknb.png                                         
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khungvaogame-Photoroom.png                               
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khungvatpham.png                                         
+D:\CompleteBuild\GameCki\Assets\AssetChuan\loading_bg_clean.png                                     
+D:\CompleteBuild\GameCki\Assets\AssetChuan\longchauset1.png                                         
+D:\CompleteBuild\GameCki\Assets\AssetChuan\lucchien.png                                             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\lucchien@2x.png                                          
+D:\CompleteBuild\GameCki\Assets\AssetChuan\lucchien@4x.png                                          
+D:\CompleteBuild\GameCki\Assets\AssetChuan\lucchiensum.png                                          
+D:\CompleteBuild\GameCki\Assets\AssetChuan\ma1.png                                                  
+D:\CompleteBuild\GameCki\Assets\AssetChuan\ma2.png                                                  
+D:\CompleteBuild\GameCki\Assets\AssetChuan\mainscreenicon.png                                       
+D:\CompleteBuild\GameCki\Assets\AssetChuan\mainscreen_bg_clean.png                                  
+D:\CompleteBuild\GameCki\Assets\AssetChuan\map icon.png                                             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\map.png                                                  
+D:\CompleteBuild\GameCki\Assets\AssetChuan\mapicon.png                                              
+D:\CompleteBuild\GameCki\Assets\AssetChuan\name.png                                                 
+D:\CompleteBuild\GameCki\Assets\AssetChuan\nen pause.png                                            
+D:\CompleteBuild\GameCki\Assets\AssetChuan\next_previous.png                                        
+D:\CompleteBuild\GameCki\Assets\AssetChuan\ngancach2@2x.png                                         
+D:\CompleteBuild\GameCki\Assets\AssetChuan\ngancach@2x.png                                          
+D:\CompleteBuild\GameCki\Assets\AssetChuan\nv sum-Photoroom.png                                     
+D:\CompleteBuild\GameCki\Assets\AssetChuan\open_chest_reward.png                                    
+D:\CompleteBuild\GameCki\Assets\AssetChuan\packknb.png                                              
+D:\CompleteBuild\GameCki\Assets\AssetChuan\packknb2.png                                             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\pausde.png                                               
+D:\CompleteBuild\GameCki\Assets\AssetChuan\pbao2.png                                                
+D:\CompleteBuild\GameCki\Assets\AssetChuan\phapbao.png                                              
+D:\CompleteBuild\GameCki\Assets\AssetChuan\phapbao1.png                                             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\phuban.png                                               
+D:\CompleteBuild\GameCki\Assets\AssetChuan\quai1.png                                                
+D:\CompleteBuild\GameCki\Assets\AssetChuan\quai2.png                                                
+D:\CompleteBuild\GameCki\Assets\AssetChuan\quai3.png                                                
+D:\CompleteBuild\GameCki\Assets\AssetChuan\quai4.png                                                
+D:\CompleteBuild\GameCki\Assets\AssetChuan\quy1.png                                                 
+D:\CompleteBuild\GameCki\Assets\AssetChuan\quy2.png                                                 
+D:\CompleteBuild\GameCki\Assets\AssetChuan\quy3.png                                                 
+D:\CompleteBuild\GameCki\Assets\AssetChuan\quy4.png                                                 
+D:\CompleteBuild\GameCki\Assets\AssetChuan\ragebar.png                                              
+D:\CompleteBuild\GameCki\Assets\AssetChuan\renluyen.png                                             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\saoheroandmap.png                                        
+D:\CompleteBuild\GameCki\Assets\AssetChuan\setting 2.png                                            
+D:\CompleteBuild\GameCki\Assets\AssetChuan\setting.png                                              
+D:\CompleteBuild\GameCki\Assets\AssetChuan\settings.png                                             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\shadowimage.png                                          
+D:\CompleteBuild\GameCki\Assets\AssetChuan\skip.png                                                 
+D:\CompleteBuild\GameCki\Assets\AssetChuan\speed-Photoroom.png                                      
+D:\CompleteBuild\GameCki\Assets\AssetChuan\speed.png                                                
+D:\CompleteBuild\GameCki\Assets\AssetChuan\starhero-Photoroom.png                                   
+D:\CompleteBuild\GameCki\Assets\AssetChuan\startg2.png                                              
+D:\CompleteBuild\GameCki\Assets\AssetChuan\sumhero.png                                              
+D:\CompleteBuild\GameCki\Assets\AssetChuan\ten cai dat.png                                          
+D:\CompleteBuild\GameCki\Assets\AssetChuan\ten map.png                                              
+D:\CompleteBuild\GameCki\Assets\AssetChuan\test khungdaidien.png                                    
+D:\CompleteBuild\GameCki\Assets\AssetChuan\test2.png                                                
+D:\CompleteBuild\GameCki\Assets\AssetChuan\testframecarrd.png                                       
+D:\CompleteBuild\GameCki\Assets\AssetChuan\thanh exp.png                                            
+D:\CompleteBuild\GameCki\Assets\AssetChuan\theluc.png                                               
+D:\CompleteBuild\GameCki\Assets\AssetChuan\thong tin nvc.png                                        
+D:\CompleteBuild\GameCki\Assets\AssetChuan\tickcheck.png                                            
+D:\CompleteBuild\GameCki\Assets\AssetChuan\tieptuc.png                                              
+D:\CompleteBuild\GameCki\Assets\AssetChuan\tile lucchien.png                                        
+D:\CompleteBuild\GameCki\Assets\AssetChuan\title power2.png                                         
+D:\CompleteBuild\GameCki\Assets\AssetChuan\tranhinh__formation_res__equip0.png                      
+D:\CompleteBuild\GameCki\Assets\AssetChuan\tranhinh__formation_res__equip1.png                      
+D:\CompleteBuild\GameCki\Assets\AssetChuan\tranhinh__formation_res__equip2.png                      
+D:\CompleteBuild\GameCki\Assets\AssetChuan\tranhinh__formation_res__equip3.png                      
+D:\CompleteBuild\GameCki\Assets\AssetChuan\tranhinh__formation_res__huanxian_border.png             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\ts_ft.png                                                
+D:\CompleteBuild\GameCki\Assets\AssetChuan\vangbac__base_res__money.png                             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\vangbac__base_res__yuanbao.png                           
+D:\CompleteBuild\GameCki\Assets\AssetChuan\vaogame@2x.png                                           
+D:\CompleteBuild\GameCki\Assets\AssetChuan\vien trang.png                                           
+D:\CompleteBuild\GameCki\Assets\AssetChuan\vien2@2x.png                                             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\vien3@2x.png                                             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\vien@2x.png                                              
+D:\CompleteBuild\GameCki\Assets\AssetChuan\vkset12.png                                              
+D:\CompleteBuild\GameCki\Assets\AssetChuan\vkset1@4x.png                                            
+D:\CompleteBuild\GameCki\Assets\AssetChuan\vkset2.png                                               
+D:\CompleteBuild\GameCki\Assets\AssetChuan\vkset3.png                                               
+D:\CompleteBuild\GameCki\Assets\AssetChuan\vuotai__unionmission_res__main_progress1.png             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\x1 speed.png                                             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\xxb.png                                                  
+D:\CompleteBuild\GameCki\Assets\AssetChuan\yeu1-Photoroom.png                                       
+D:\CompleteBuild\GameCki\Assets\AssetChuan\yeu2.png                                                 
+D:\CompleteBuild\GameCki\Assets\AssetChuan\yeu3-Photoroom.png                                       
+D:\CompleteBuild\GameCki\Assets\AssetChuan\yeu4.png                                                 
+D:\CompleteBuild\GameCki\Assets\AssetChuan\yeu5-Photoroom.png                                       
+D:\CompleteBuild\GameCki\Assets\AssetChuan\yeu6.png                                                 
+D:\CompleteBuild\GameCki\Assets\AssetChuan\yeu66.png                                                
+D:\CompleteBuild\GameCki\Assets\AssetChuan\yeu7.png                                                 
+D:\CompleteBuild\GameCki\Assets\AssetChuan\yuanbao.png                                              
+D:\CompleteBuild\GameCki\Assets\AssetChuan\yuanbao_mohu.png                                         
+D:\CompleteBuild\GameCki\Assets\AssetChuan\千岛-3(qiandao-3)_爱给网_aigei_com.png                        
+D:\CompleteBuild\GameCki\Assets\AssetChuan\国风 水墨 游戏界面UI素材图集 (35)_爱给网_aigei_com.png                  
+D:\CompleteBuild\GameCki\Assets\AssetChuan\宝箱 游戏道具 游戏UI图标8_爱给网_aigei_com.png                        
+D:\CompleteBuild\GameCki\Assets\AssetChuan\游戏界面水墨UI素材图集 (339)_爱给网_aigei_com.png                     
+D:\CompleteBuild\GameCki\Assets\AssetChuan\金色星星五角星游戏素材_爱给网_aigei_com.png                            
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Flames\flame_cyan_left.png                               
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Flames\flame_cyan_right.png                              
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Flames\flame_orange_small.png                            
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Flames\flame_purple_big.png                              
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Flames\flame_red_big.png                                 
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Flames\flame_red_small.png                               
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Flames\flame_violet_center.png                           
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Flames\mist_tile.png                                     
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Flames\path_dot.png                                      
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Flames\soft_glow.png                                     
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Frames\Frames\Frame_0.png                                
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Frames\Frames\Frame_1.png                                
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Frames\Frames\Frame_2.png                                
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Frames\Frames\Frame_3.png                                
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Runes\rune_lower_farleft.png                             
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Runes\rune_lower_left.png                                
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Runes\rune_lower_mid.png                                 
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Runes\rune_lower_right.png                               
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Runes\rune_upper_mid.png                                 
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Runes\rune_upper_right.png                               
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Thetuong\Ma\macaycard.png                                
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Thetuong\Ma\mamecon.png                                  
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Thetuong\Ma\quanmacard.png                               
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Thetuong\Quỷ\bachmucquycard.png                          
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Thetuong\Quỷ\quydaxoa.png                                
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Thetuong\Quỷ\quytannuongcard.png                         
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Thetuong\Yêu\conhau.png                                  
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Thetuong\Yêu\hoyeu.png                                   
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Thetuong\Yêu\quancu.png                                  
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Thetuong\Yêu\ruayeu.png                                  
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Thetuong\Yêu\thantrung.png                               
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Thetuong\Yêu\yeuho.png                                   
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Thetuong\Yêu\yeuke.png                                   
+
+

@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+script	true	{"result":"STAR_UP: yeuHo star 1 -> 2, frag_yeuho 60 -> 40, titleAfter=Yêu Hổ  <color=#FFAD29>[SSR]</color>  <color=#FFD966>• 2 Sao</color>\r\nSKILLS_BEFORE: <color=#FFD966>Đánh thường (Skill Lv.1) - Hổ Trảo:</color> Cào xé 1 kẻ địch hàng trước gây 100% ATK. <color=#99FFAA>[100%]</color> | <color=#FF8844>Nộ kỹ (Skill Lv.1) - Bạch Hổ Phá Quân:</color> Lao kích gây 230% ATK và hút 30% sát thương thành HP. <color=#99FFAA>[230%]</color> | <color=#FFE082>Tăng 2 Sao → Skill Lv.2 (+10% uy lực kỹ năng)</color>\r\nSKILLS_AFTER: <color=#FFD966>Đánh thường (Skill Lv.2) - Hổ Trảo:</color> Cào xé 1 kẻ địch hàng trước gây 100% ATK. <color=#99FFAA>[110%]</color> | <color=#FF8844>Nộ kỹ (Skill Lv.2) - Bạch Hổ Phá Quân:</color> Lao kích gây 230% ATK và hút 30% sát thương thành HP. <color=#99FFAA>[253%]</color> | <color=#FFE082>Tăng 3 Sao → Skill Lv.3 (+10% uy lực kỹ năng)</color>\r\nCOMBAT_SKILL: normal 1.000 -> 1.100 (unit 1.000 -> 1.100), rage 2.300 -> 2.530 (unit 2.300 -> 2.530)\r\nSUMMON_DUP: totalFrags 40 -> 170 (+130), anyHeroStarAbove1=False, badgeCount=10, sampleBadges=+10 Mảnh, +10 Mảnh, +20 Mảnh, +10 Mảnh\r\n","diagnostics":[],"compileMs":1589,"executeMs":3756,"assemblyName":"PipelineRunScript_VerifyStarAndSummonFragments_c441c6c9b9e9427384da2452299ec146"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\VerifyStarAndSummonFragments.cs","entry":"VerifyStarAndSummonFragments.Go"}
+Command	Success	Result	Parameters
+editor.playmode	true	null	
+Command	Success	Result	Parameters
+editor	true	{"enabled":false,"intervalMs":16,"persisted":true}	{"enabled":"false"}
+Command	Success	Result	Parameters
+console	true	{"entries":[],"cursor":172,"session":"2910491a648e41bdad50a81219f69c25","returned":0,"dropped":false,"reset":false,"counts":{"error":3,"warn":0,"log":169},"groundTruth":{"sampledUtc":"2026-12-02T20:22:42.7839245Z","ageMs":93,"compilationFailed":false,"compiling":false,"consoleErrors":0,"consoleWarnings":0,"consoleLogs":5,"seeded":true}}	

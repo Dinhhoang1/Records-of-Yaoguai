@@ -1,0 +1,17 @@
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+editor	true	{"enabled":true,"intervalMs":16,"persisted":true}	{"enabled":"true"}
+Command	Success	Result	Parameters
+editor.playmode	true	null	{"run-in-background":"true"}
+Error: ❌ Command 'script' failed:
+Error:    Pipeline server returned 400 Bad Request: Command Execution Failed. Code compilation failed:
+  line 698, col 30: error CS1061: 'PlayerDataManager' does not contain a definition for 'Database' and no accessible extension method 'Database' accepting a first argument of type 'PlayerDataManager' could be found (are you missing a using directive or an assembly reference?)
+  line 699, col 29: error CS1061: 'PlayerDataManager' does not contain a definition for 'Database' and no accessible extension method 'Database' accepting a first argument of type 'PlayerDataManager' could be found (are you missing a using directive or an assembly reference?)
+Command	Success	Result	Parameters
+editor.playmode	true	null	
+Command	Success	Result	Parameters
+editor	true	{"enabled":false,"intervalMs":16,"persisted":true}	{"enabled":"false"}
+Command	Success	Result	Parameters
+console	true	{"entries":[],"cursor":217,"session":"142d62d2f2534e10a75f653b35790213","returned":0,"dropped":false,"reset":false,"counts":{"error":12,"warn":1,"log":204},"groundTruth":{"sampledUtc":"2026-12-02T06:41:10.7709025Z","ageMs":43,"compilationFailed":false,"compiling":false,"consoleErrors":0,"consoleWarnings":0,"consoleLogs":5,"seeded":true}}	

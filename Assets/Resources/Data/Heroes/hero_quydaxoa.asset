@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de5e4ea4a77abc34cbddf8cf084f3aa7, type: 3}
+  m_Name: hero_quydaxoa
+  m_EditorClassIdentifier: Assembly-CSharp::HeroDataSO
+  heroId: hero_quydaxoa
+  heroName: "Qu\u1EF7 D\u1EA1 Xoa"
+  faction: 2
+  rarity: 3
+  role: 1
+  description: "D\u1EA1 Xoa u minh, ch\xE9m xuy\xEAn gi\xE1p g\xE2y s\xE1t th\u01B0\u01A1ng
+    b\u1EA1o k\xEDch."
+  cardSprite: {fileID: -6287992935626368825, guid: 0f8c3639112323948b79583f532f8445, type: 3}
+  portraitSprite: {fileID: 3413203491180418899, guid: b10157736967cde4bbf6bf452c74d1ec, type: 3}
+  avatarSprite: {fileID: -6287992935626368825, guid: 0f8c3639112323948b79583f532f8445, type: 3}
+  baseHp: 2585
+  baseAtk: 476
+  baseDef: 135
+  baseSpd: 82
+  hpPerLevel: 141
+  atkPerLevel: 31
+  defPerLevel: 10
+  spdPerLevel: 0.65
+  normalSkillName: "D\u1EA1 Xoa \u0110ao"
+  normalSkillDesc: "Ch\xE9m 1 m\u1EE5c ti\xEAu h\xE0ng sau g\xE2y 105% ATK."
+  rageSkillName: "U Minh Xuy\xEAn Gi\xE1p"
+  rageSkillDesc: "Ch\xE9m ch\xED m\u1EA1ng m\u1EE5c ti\xEAu h\xE0ng sau 210% ATK,
+    ph\xE1 gi\xE1p 2 l\u01B0\u1EE3t."
+  rageMultiplier: 2.1
+  maxRage: 100
+  rageGainOnAttack: 50
+  normalSkill:
+    skillName: "D\u1EA1 Xoa \u0110ao"
+    description: "Ch\xE9m 1 m\u1EE5c ti\xEAu h\xE0ng sau g\xE2y 105% ATK."
+    icon: {fileID: 21300000, guid: c3d60bfed5833b747b6dc70e8a68fe23, type: 3}
+    targetType: 1
+    damageMultiplier: 1.05
+    effectType: 0
+    effectChance: 0
+    effectDuration: 0
+    effectValue: 0
+  rageSkill:
+    skillName: "U Minh Xuy\xEAn Gi\xE1p"
+    description: "Ch\xE9m ch\xED m\u1EA1ng m\u1EE5c ti\xEAu h\xE0ng sau 210% ATK,
+      ph\xE1 gi\xE1p 2 l\u01B0\u1EE3t."
+    icon: {fileID: 21300000, guid: dc4d12bfe01b53342a3c537604422e4e, type: 3}
+    targetType: 1
+    damageMultiplier: 2.1
+    effectType: 5
+    effectChance: 0.9
+    effectDuration: 2
+    effectValue: 0.3

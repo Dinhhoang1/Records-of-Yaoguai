@@ -1,0 +1,11 @@
+Created At: 2026-12-02T00:30:22+07:00
+Completed At: 2026-12-02T00:30:24+07:00
+Command exited with code 0.
+
+Command output:
+rune_upper_mid: size=85x205, lit_pixels=40, max_alpha=255
+rune_upper_right: size=65x120, lit_pixels=88, max_alpha=255
+rune_lower_farleft: size=100x140, lit_pixels=42, max_alpha=255
+rune_lower_left: size=70x110, lit_pixels=3, max_alpha=107
+rune_lower_mid: size=60x170, lit_pixels=13, max_alpha=141
+rune_lower_right: size=60x195, lit_pixels=28, max_alpha=168

@@ -1,0 +1,29 @@
+Created At: 2026-12-03T03:27:52+07:00
+Completed At: 2026-12-03T03:27:55+07:00
+Command exited with code 0.
+
+Command output:
+
+Path                                                                  
+----                                                                  
+D:\CompleteBuild\GameCki\Assets\AssetChuan\Thetuong\Yêu\yeuho.png.meta
+D:\CompleteBuild\GameCki\Assets\Scenes\heroscreen.unity               
+D:\CompleteBuild\GameCki\Assets\Scenes\heroscreen.unity               
+D:\CompleteBuild\GameCki\Assets\Scenes\heroscreen.unity               
+D:\CompleteBuild\GameCki\Assets\Scenes\heroscreen.unity               
+D:\CompleteBuild\GameCki\Assets\Scenes\heroscreen.unity               
+D:\CompleteBuild\GameCki\Assets\Scenes\heroscreen.unity               
+D:\CompleteBuild\GameCki\Assets\Scenes\heroscreen.unity               
+D:\CompleteBuild\GameCki\Assets\Scenes\heroscreen.unity               
+D:\CompleteBuild\GameCki\Assets\Scenes\heroscreen.unity               
+D:\CompleteBuild\GameCki\Assets\Scenes\heroscreen.unity               
+D:\CompleteBuild\GameCki\Assets\Scenes\dogiamscreen.unity             
+D:\CompleteBuild\GameCki\Assets\Scenes\dogiamscreen.unity             
+D:\CompleteBuild\GameCki\Assets\Scenes\dogiamscreen.unity             
+D:\CompleteBuild\GameCki\Assets\Scenes\dogiamscreen.unity             
+D:\CompleteBuild\GameCki\Assets\Scenes\dogiamscreen.unity             
+D:\CompleteBuild\GameCki\Assets\Scenes\dogiamscreen.unity             
+D:\CompleteBuild\GameCki\Assets\Scenes\dogiamscreen.unity             
+D:\CompleteBuild\GameCki\Assets\Scenes\dogiamscreen.unity             
+
+

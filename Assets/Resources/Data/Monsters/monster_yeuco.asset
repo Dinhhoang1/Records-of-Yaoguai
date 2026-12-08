@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa28a47360f280140a75558041333fa5, type: 3}
+  m_Name: monster_yeuco
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterDataSO
+  monsterId: monster_yeuco
+  monsterName: "Y\xEAu C\xF2"
+  faction: 0
+  tier: 0
+  role: 1
+  description: "Qu\xE1i th\u01B0\u1EDDng \u2014 Y\xEAu n\u1EEF \u0111i\u1EC1u khi\u1EC3n
+    th\u1EE7y linh v\xE0 \xE9n nh\u1ECF, ra \u0111\xF2n nhanh nh\u1EB9n."
+  sprite: {fileID: 5432883363105672513, guid: a8de67b83ebdf91469576219f6bdfecf, type: 3}
+  battleScale: 0.85
+  baseHp: 750
+  baseAtk: 125
+  baseDef: 42
+  baseSpd: 60
+  hpPerLevel: 130
+  atkPerLevel: 17
+  defPerLevel: 6
+  spdPerLevel: 0.35
+  normalSkillName: "Th\u1EE7y T\xE1n K\xEDch"
+  normalSkillDesc: "\u0110\xE1nh 1 m\u1EE5c ti\xEAu h\xE0ng tr\u01B0\u1EDBc g\xE2y
+    100% ATK."
+  rageSkillName: "Linh Y\u1EBFn Lo\u1EA1n V\u0169"
+  rageSkillDesc: "\u0110\xE1nh m\u1EE5c ti\xEAu th\u1EA5p m\xE1u nh\u1EA5t g\xE2y
+    165% ATK."
+  rageMultiplier: 1.65
+  maxRage: 100
+  rageGainOnAttack: 50
+  normalSkill:
+    skillName: "Th\u1EE7y T\xE1n K\xEDch"
+    description: "\u0110\xE1nh 1 m\u1EE5c ti\xEAu h\xE0ng tr\u01B0\u1EDBc g\xE2y
+      100% ATK."
+    targetType: 0
+    damageMultiplier: 1
+    effectType: 0
+    effectChance: 0
+    effectDuration: 0
+    effectValue: 0
+  rageSkill:
+    skillName: "Linh Y\u1EBFn Lo\u1EA1n V\u0169"
+    description: "\u0110\xE1nh m\u1EE5c ti\xEAu th\u1EA5p m\xE1u nh\u1EA5t g\xE2y
+      165% ATK."
+    targetType: 2
+    damageMultiplier: 1.65
+    effectType: 0
+    effectChance: 0
+    effectDuration: 0
+    effectValue: 0

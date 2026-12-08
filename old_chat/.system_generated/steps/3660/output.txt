@@ -1,0 +1,15 @@
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+editor	true	{"enabled":true,"intervalMs":16,"persisted":true}	{"enabled":"true"}
+Command	Success	Result	Parameters
+editor.playmode	true	null	{"run-in-background":"true"}
+Command	Success	Result	Parameters
+script	true	{"result":"OK: Formation issues=0","diagnostics":[],"compileMs":1270,"executeMs":1734,"assemblyName":"PipelineRunScript_VerifyFormationPlayMode_92db0ab688da41cf8dff6bec1d50e83e"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\VerifyFormationPlayMode.cs","entry":"VerifyFormationPlayMode.Go"}
+Command	Success	Result	Parameters
+editor.playmode	true	null	
+Command	Success	Result	Parameters
+editor	true	{"enabled":false,"intervalMs":16,"persisted":true}	{"enabled":"false"}
+Command	Success	Result	Parameters
+console	true	{"entries":[],"cursor":144,"session":"2910491a648e41bdad50a81219f69c25","returned":0,"dropped":false,"reset":false,"counts":{"error":0,"warn":0,"log":144},"groundTruth":{"sampledUtc":"2026-12-02T20:07:35.7406436Z","ageMs":90,"compilationFailed":false,"compiling":false,"consoleErrors":0,"consoleWarnings":0,"consoleLogs":5,"seeded":true}}	

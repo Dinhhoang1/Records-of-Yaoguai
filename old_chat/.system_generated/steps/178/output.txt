@@ -1,0 +1,17 @@
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+editor.playmode	true	null	
+Port	State	Project	Version	PID
+7801	ready	D:\CompleteBuild\GameCki	6000.3.13f1	2368
+Command	Success	Result	Parameters
+script	true	{"result":"OK: flames=7, PurpleBig.y samples=(30.2, -29.4, -8.0)","diagnostics":[],"compileMs":1518,"executeMs":1402,"assemblyName":"PipelineRunScript_VerifyFlames_2ba46d2bae474e09b38c784073d1aacc"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\VerifyFlames.cs","entry":"VerifyFlames.CheckMotion"}
+Command	Success	Result	Parameters
+editor.playmode	true	null	
+Port	State	Project	Version	PID
+7801	ready	D:\CompleteBuild\GameCki	6000.3.13f1	2368
+Command	Success	Result	Parameters
+editor	true	{"enabled":false,"intervalMs":16,"persisted":true}	{"enabled":"false"}
+Command	Success	Result	Parameters
+console	true	{"entries":[],"cursor":37,"session":"2a63a28ac3e44d2b8e75d46c4a578537","returned":0,"dropped":false,"reset":false,"counts":{"error":0,"warn":0,"log":37},"groundTruth":{"sampledUtc":"2026-12-01T16:05:18.5983851Z","ageMs":282,"compilationFailed":false,"compiling":false,"consoleErrors":0,"consoleWarnings":0,"consoleLogs":5,"seeded":true}}	

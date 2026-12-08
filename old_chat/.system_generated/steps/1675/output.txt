@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+editor	true	{"enabled":true,"intervalMs":16,"persisted":true}	{"enabled":"true"}
+Command	Success	Result	Parameters
+script	true	{"result":"Refreshed","diagnostics":[],"compileMs":1900,"executeMs":1005,"assemblyName":"PipelineRunScript_RefreshHelper_193b395a9bb4404183e58bde9eb12cc5"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\RefreshHelper.cs","entry":"RefreshHelper.Go"}
+Command	Success	Result	Parameters
+editor	true	{"enabled":false,"intervalMs":16,"persisted":true}	{"enabled":"false"}
+Command	Success	Result	Parameters
+console	true	{"entries":[],"cursor":7,"session":"1e0db76fcbfe45179cb01c23c78435cf","returned":0,"dropped":false,"reset":false,"counts":{"error":0,"warn":0,"log":7},"groundTruth":{"sampledUtc":"2026-12-02T05:57:20.167511Z","ageMs":296,"compilationFailed":false,"compiling":false,"consoleErrors":0,"consoleWarnings":0,"consoleLogs":7,"seeded":true}}	

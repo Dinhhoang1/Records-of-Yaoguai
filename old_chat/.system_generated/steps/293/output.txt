@@ -1,0 +1,17 @@
+Created At: 2026-12-01T23:51:38+07:00
+Completed At: 2026-12-01T23:51:40+07:00
+Command exited with code 0.
+
+Command output:
+Assets/Scenes\MHoi1.unity: has_lcvangbvac=True, texts=['"L\\xE2n Y\\xEAu"', '30', '"Chu\\u1ED9t Qu\\u1EF7 "', "'20", '"\\u1EA4n b\\u1EA5t k\\xEC \\u0111\\u1EC3 tho\\xE1t "', '"Y\\xEAu C\\xF2"', '"Y\\xEAu C\\xF2"', '"Y\\xEAu C\\xF2"', "'VIP 1 '", "'123456789", '"Y\\xEAu C\\xF2"', '10', '"Y\\xEAu C\\xF2"', "'123456789", '"Y\\xEAu C\\xF2"']
+Assets/Scenes\UICombat.unity: has_lcvangbvac=False, texts=['"\\u1EA4n b\\u1EA5t k\\xEC \\u0111\\u1EC3 tho\\xE1t"', '"H\\u1ED3i 1 - \\u1EA2i 1"', '"Chi\\u1EBFn Th\\u1EAFng"', '"Hi\\u1EC7p 1/20"']
+Assets/Scenes\bagscreen.unity: has_lcvangbvac=True, texts=['"T\\u1EA5t C\\u1EA3 "', "'VIP 1 '", "'123456789", '"Nguy\\xEAn Li\\u1EC7u"', '"V\\u1EADt Ph\\u1EA9m"', "'123456789", "'123456789"]
+Assets/Scenes\daocuscreen.unity: has_lcvangbvac=True, texts=['"Qu\\xE0"', '"\\u0110\\u1EA1o c\\u1EE5\\n"', "'VIP 1 '", "'123456789", "'123456789", '"B\\u1EAFt Y\\xEAu"', "'123456789"]
+Assets/Scenes\dogiamscreen.unity: has_lcvangbvac=True, texts=['"\\u0110\\u1ED3 gi\\xE1m "', '"Y\\xEAu Ma "', "'VIP 1 '", "'123456789", "'123456789", "'123456789"]
+Assets/Scenes\heroscreen.unity: has_lcvangbvac=True, texts=['"\\u0110\\u1ED3 gi\\xE1m "', '"Y\\xEAu Ma "', "'VIP 1 '", "'123456789", "'123456789", '"Ch\\u01B0a s\\u1EDF h\\u1EEFu "', "'123456789"]
+Assets/Scenes\loadingscene.unity: has_lcvangbvac=False, texts=['"V\\xE0o game"', 'Loading... 0%']
+Assets/Scenes\mainscreen.unity: has_lcvangbvac=False, texts=['"C\\xE0i \\u0111\\u1EB7t"', '"\\xC2m thanh game "', 'Name', '999999', '"100 v\\u1EA1n "', "'9999999999", '"C\\xE0i \\u0111\\u1EB7t"', '88', '"Nh\\u1EA1c n\\u1EC1n"', "'60/60", 'Lv.', '100/100']
+Assets/Scenes\phubanscreen.unity: has_lcvangbvac=True, texts=['"H\\u1ED3i 13"', '"H\\u1ED3i 8"', '"H\\u1ED3i 9"', '"H\\u1ED3i 10"', "'VIP 1 '", '"H\\u1ED3i 3"', "'123456789", '"H\\u1ED3i 1"', '"H\\u1ED3i 7"', '"H\\u1ED3i 2\\n"', '"H\\u1ED3i 4"', '"H\\u1ED3i 6"', '"H\\u1ED3i 5"', '"H\\u1ED3i 12"', '"H\\u1ED3i 11"']
+Assets/Scenes\quascreen.unity: has_lcvangbvac=True, texts=['"Qu\\xE0 KNB "', '"\\u0110\\u1EA1o c\\u1EE5\\n"', "'VIP 1 '", "'123456789", "'123456789", '"B\\u1EAFt Y\\xEAu"', "'123456789"]
+Assets/Scenes\sumscreen.unity: has_lcvangbvac=True, texts=['"Qu\\xE0"', "'1/1", '"\\u0110\\u1EA1o c\\u1EE5\\n"', "'10/10", '"B\\u1EAFt Y\\xEAu 1 l\\u1EA7n "', '"Ch\\xFAc M\\u1EEBng Nh\\u1EADn \\u0110\\u01B0\\u1EE3c "', '"B\\u1EAFt Y\\xEAu 10 l\\u1EA7n "', "'VIP 1 '", "'123456789", "'123456789", '"B\\u1EAFt Y\\xEAu"', "'123456789"]
+Assets/Scenes\updatehero.unity: has_lcvangbvac=True, texts=['"\\u0110\\u1ED9t ph\\xE1"', '1000/1M', "'2000", "'10000", '1M', '"Y\\xEAu H\\u1ED5 "', '100/100', '5000', "'VIP 1 '", '50/5000', "'123456789", '67', "'123456789", '"N\\xE2ng c\\u1EA5p "', "'500"]

@@ -1,0 +1,20 @@
+Created At: 2026-12-02T01:58:52+07:00
+Completed At: 2026-12-02T01:58:54+07:00
+Command exited with code 0.
+
+Command output:
+
+FullName                                                    
+--------                                                    
+D:\CompleteBuild\GameCki\Assets\Prefabs\EquipmentSlot.prefab
+D:\CompleteBuild\GameCki\Assets\Prefabs\HeroCard.prefab     
+D:\CompleteBuild\GameCki\Assets\Prefabs\HeroDoGiam.prefab   
+D:\CompleteBuild\GameCki\Assets\Prefabs\HeroStor1.prefab    
+D:\CompleteBuild\GameCki\Assets\Prefabs\HeroSumResult.prefab
+D:\CompleteBuild\GameCki\Assets\Prefabs\ItemRow.prefab      
+D:\CompleteBuild\GameCki\Assets\Prefabs\PackKNB.prefab      
+D:\CompleteBuild\GameCki\Assets\Prefabs\RewardSlot.prefab   
+D:\CompleteBuild\GameCki\Assets\Prefabs\ShopItem.prefab     
+D:\CompleteBuild\GameCki\Assets\Prefabs\UniSlot.prefab      
+
+

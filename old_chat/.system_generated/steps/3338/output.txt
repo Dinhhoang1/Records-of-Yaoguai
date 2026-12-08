@@ -1,0 +1,11 @@
+Created At: 2026-12-03T01:44:59+07:00
+Completed At: 2026-12-03T01:45:09+07:00
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+editor	true	{"enabled":true,"intervalMs":16,"persisted":true}	{"enabled":"true"}
+Command	Success	Result	Parameters
+script	true	{"result":"=== sumscreen shop ===\r\n  batyeu: pos=(-279.00, 860.00), size=(322.38, 253.35), sprite=button shop\r\n  daocu: pos=(-6.40, 860.00), size=(322.38, 253.35), sprite=button shop\r\n  qua: pos=(274.15, 860.00), size=(322.38, 253.35), sprite=button shop\r\n=== quascreen shop ===\r\n  batyeu: pos=(-279.00, 860.00), size=(322.38, 253.35), sprite=button shop\r\n  daocu: pos=(-6.40, 860.00), size=(322.38, 253.35), sprite=button shop\r\n  qua: pos=(274.15, 860.00), size=(322.38, 253.35), sprite=button shop\r\n  ScrollView(PackScrollView): min=(0.00, 0.00), max=(1.00, 1.00), offsetMin=(0.00, 262.40), offsetMax=(0.00, -270.00)\r\n","diagnostics":[],"compileMs":36,"executeMs":1343,"assemblyName":"PipelineRunScript_InspectQuaSubTabs_f2a149a155464dad850fcb0253d5a664"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\InspectQuaSubTabs.cs","entry":"InspectQuaSubTabs.Go"}
+Command	Success	Result	Parameters
+editor	true	{"enabled":false,"intervalMs":16,"persisted":true}	{"enabled":"false"}

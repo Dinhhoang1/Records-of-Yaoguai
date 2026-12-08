@@ -1,0 +1,17 @@
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+editor.set_auto_tick	true	{"enabled":true,"intervalMs":16,"persisted":true}	{"enabled":"true"}
+Command	Success	Result	Parameters
+editor.playmode	true	null	
+Command	Success	Result	Parameters
+script	true	{"result":"scene=mainscreen, Screen=1080x1920, CanvasScale=(1.00, 1.00, 1.00), SafeAreaScale=null","diagnostics":[],"compileMs":2057,"executeMs":931,"assemblyName":"PipelineRunScript_CaptureAuditTour_7f4b035b1f88431c86f8a6b3c2926e76"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\CaptureAuditTour.cs","entry":"CaptureAuditTour.GoMain"}
+Command	Success	Result	Parameters
+capture	true	{"width":540,"height":960,"encoding":"png","bytes":683922,"source":"camera:Main Camera","savedPath":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\shot_main_portrait.png"}	{"source":"camera","width":"540","height":"960","overlay":"true","output-path":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\shot_main_portrait.png"}
+Command	Success	Result	Parameters
+editor.playmode	true	null	
+Command	Success	Result	Parameters
+editor.set_auto_tick	true	{"enabled":false,"intervalMs":16,"persisted":true}	{"enabled":"false"}
+Command	Success	Result	Parameters
+console	true	{"entries":[],"cursor":322,"session":"2a63a28ac3e44d2b8e75d46c4a578537","returned":0,"dropped":false,"reset":false,"counts":{"error":13,"warn":0,"log":309},"groundTruth":{"sampledUtc":"2026-12-01T18:47:32.6417986Z","ageMs":275,"compilationFailed":false,"compiling":false,"consoleErrors":0,"consoleWarnings":0,"consoleLogs":5,"seeded":true}}	

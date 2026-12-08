@@ -1,0 +1,36 @@
+Created At: 2026-12-03T01:44:18+07:00
+Completed At: 2026-12-03T01:44:20+07:00
+Command exited with code 0.
+
+Command output:
+
+FullName                                                                      
+--------                                                                      
+D:\CompleteBuild\GameCki\Assets\AssetChuan\button shop.png                    
+D:\CompleteBuild\GameCki\Assets\AssetChuan\button shop.png.meta               
+D:\CompleteBuild\GameCki\Assets\AssetChuan\buttonpack.png                     
+D:\CompleteBuild\GameCki\Assets\AssetChuan\buttonpack.png.meta                
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khungpackknb.png                   
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khungpackknb.png.meta              
+D:\CompleteBuild\GameCki\Assets\AssetChuan\packknb.png                        
+D:\CompleteBuild\GameCki\Assets\AssetChuan\packknb.png.meta                   
+D:\CompleteBuild\GameCki\Assets\AssetChuan\packknb2.png                       
+D:\CompleteBuild\GameCki\Assets\AssetChuan\packknb2.png.meta                  
+D:\CompleteBuild\GameCki\Assets\AssetChuan\shop_bg.jpg                        
+D:\CompleteBuild\GameCki\Assets\AssetChuan\shop_bg.jpg.meta                   
+D:\CompleteBuild\GameCki\Assets\AssetChuan\vangbac__base_res__yuanbao.png     
+D:\CompleteBuild\GameCki\Assets\AssetChuan\vangbac__base_res__yuanbao.png.meta
+D:\CompleteBuild\GameCki\Assets\AssetChuan\yuanbao.png                        
+D:\CompleteBuild\GameCki\Assets\AssetChuan\yuanbao.png.meta                   
+D:\CompleteBuild\GameCki\Assets\AssetChuan\yuanbao_mohu.png                   
+D:\CompleteBuild\GameCki\Assets\AssetChuan\yuanbao_mohu.png.meta              
+D:\CompleteBuild\GameCki\Assets\Prefabs\PackKNB.prefab                        
+D:\CompleteBuild\GameCki\Assets\Prefabs\PackKNB.prefab.meta                   
+D:\CompleteBuild\GameCki\Assets\Prefabs\ShopItem.prefab                       
+D:\CompleteBuild\GameCki\Assets\Prefabs\ShopItem.prefab.meta                  
+D:\CompleteBuild\GameCki\Assets\Resources\Data\ShopCatalog.asset              
+D:\CompleteBuild\GameCki\Assets\Resources\Data\ShopCatalog.asset.meta         
+D:\CompleteBuild\GameCki\Assets\Scripts\Data\ShopCatalogSO.cs                 
+D:\CompleteBuild\GameCki\Assets\Scripts\Data\ShopCatalogSO.cs.meta            
+
+

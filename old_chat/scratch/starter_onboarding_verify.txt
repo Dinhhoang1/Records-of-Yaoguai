@@ -1,0 +1,5 @@
+InitialOpen=True, ticketsBefore=0
+EmptySubmit: open=True, error='Vui lòng nhập tên trước khi vào game!'
+Confirmed: open=False, savedName='Thiên Ma', hudName='Thiên Ma', ticketsAfter=10, flag=True
+ReloadMain: popupOpen=False, hudName='Thiên Ma'
+TOTAL_ISSUES=0

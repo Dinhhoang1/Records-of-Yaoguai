@@ -1,0 +1,17 @@
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+editor	true	{"enabled":true,"intervalMs":16,"persisted":true}	{"enabled":"true"}
+Command	Success	Result	Parameters
+script	true	{"result":"OK: Wired HeroScreenUI onto HeroSubTabManager in heroscreen (prefab=HeroCard)","diagnostics":[],"compileMs":1772,"executeMs":668,"assemblyName":"PipelineRunScript_WireHeroScreen_c9ed3a2113d04b7aacd610b71febbcab"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\WireHeroScreen.cs","entry":"WireHeroScreen.Execute"}
+Command	Success	Result	Parameters
+editor.playmode	true	null	{"run-in-background":"true"}
+Command	Success	Result	Parameters
+script	true	{"result":"OK: HeroToUpdateVerify issues=0","diagnostics":[],"compileMs":1322,"executeMs":1484,"assemblyName":"PipelineRunScript_VerifyBattlePlayMode_52bec0a565074aec88ecee2a4207b049"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\VerifyBattlePlayMode.cs","entry":"VerifyBattlePlayMode.VerifyHeroToUpdateFlow"}
+Command	Success	Result	Parameters
+editor.playmode	true	null	
+Command	Success	Result	Parameters
+editor	true	{"enabled":false,"intervalMs":16,"persisted":true}	{"enabled":"false"}
+Command	Success	Result	Parameters
+console	true	{"entries":[],"cursor":105,"session":"142d62d2f2534e10a75f653b35790213","returned":0,"dropped":false,"reset":false,"counts":{"error":10,"warn":1,"log":94},"groundTruth":{"sampledUtc":"2026-12-02T04:17:05.1883623Z","ageMs":41,"compilationFailed":false,"compiling":false,"consoleErrors":0,"consoleWarnings":0,"consoleLogs":5,"seeded":true}}	

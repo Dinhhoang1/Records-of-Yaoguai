@@ -1,0 +1,44 @@
+Created At: 2026-12-03T02:51:54+07:00
+Completed At: 2026-12-03T02:51:57+07:00
+Command exited with code 0.
+
+Command output:
+fileFormatVersion: 2
+guid: 0a33705c6f35c7c45b080d0b4f8ca11a
+AudioImporter:
+  externalObjects: {}
+  serializedVersion: 8
+  defaultSettings:
+    serializedVersion: 2
+    loadType: 0
+    sampleRateSetting: 0
+    sampleRateOverride: 44100
+    compressionFormat: 1
+    quality: 1
+    conversionMode: 0
+    preloadAudioData: 1
+  platformSettingOverrides: {}
+  forceToMono: 0
+  normalize: 1
+  loadInBackground: 0
+  ambisonic: 0
+  3D: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+
+> Assets\Scenes\MHoi1.unity:1320:  openChestSound: {fileID: 8300000, guid: 0a33705c6f35c7c45b080d0b4f8ca11a, type: 3}
+  Assets\Scenes\MHoi1.unity:1321:  closeSound: {fileID: 8300000, guid: f90c08c923611684c8296708e07fb6ad, type: 3}
+  Assets\Scenes\MHoi1.unity:1322:--- !u!4 &255177236
+  Assets\Scenes\MHoi1.unity:1323:Transform:
+> Assets\Scenes\phubanscreen.unity:4896:  unlockSound: {fileID: 8300000, guid: 0a33705c6f35c7c45b080d0b4f8ca11a, type: 
+3}
+  Assets\Scenes\phubanscreen.unity:4897:--- !u!4 &934919883
+  Assets\Scenes\phubanscreen.unity:4898:Transform:
+  Assets\Scenes\phubanscreen.unity:4899:  m_ObjectHideFlags: 0
+> Assets\Scenes\updatehero.unity:1085:  m_Name: UpLVAndBreak
+  Assets\Scenes\updatehero.unity:1086:  m_TagString: Untagged
+  Assets\Scenes\updatehero.unity:1087:  m_Icon: {fileID: 0}
+  Assets\Scenes\updatehero.unity:1088:  m_NavMeshLayer: 0
+
+

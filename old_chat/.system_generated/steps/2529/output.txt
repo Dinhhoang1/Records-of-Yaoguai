@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+editor	true	{"enabled":true,"intervalMs":16,"persisted":true}	{"enabled":"true"}
+Command	Success	Result	Parameters
+script	true	{"result":"Refreshed","diagnostics":[],"compileMs":137,"executeMs":511,"assemblyName":"PipelineRunScript_RefreshHelper_88dd1ce8a9ed476ea17d9f57c7cb8b9b"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\RefreshHelper.cs","entry":"RefreshHelper.Go"}
+Command	Success	Result	Parameters
+editor	true	{"enabled":false,"intervalMs":16,"persisted":true}	{"enabled":"false"}
+Command	Success	Result	Parameters
+editor	true	{"status":"ready","compiling":false,"domainReloadInProgress":false,"codeLoadCount":87,"autoRefresh":"enabled","playMode":"stopped","runInBackground":false,"lastHeartbeat":"2026-12-02T14:48:13.752766Z","projectPath":"D:\\CompleteBuild\\GameCki","unityVersion":"6000.3.13f1","role":"main","instanceName":"Main Editor"}	

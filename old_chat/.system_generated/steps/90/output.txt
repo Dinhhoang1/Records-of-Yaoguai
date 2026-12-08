@@ -1,0 +1,11 @@
+Created At: 2026-12-01T22:56:13+07:00
+Completed At: 2026-12-01T22:56:16+07:00
+Command exited with code 0.
+
+Command output:
+Port	State	Project	Version	PID
+7800	ready	D:\CompleteBuild\GameCki	6000.3.13f1	2368
+Assets/AssetChuan/loading screen.jpg (768, 1376)
+Assets/AssetChuan/formation_inspire_progress_dark.png (433, 21)
+Assets/AssetChuan/formation_inspire_progress_light.png (433, 21)
+Assets/AssetChuan/startg2.png (507, 492)

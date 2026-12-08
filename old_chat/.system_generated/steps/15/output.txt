@@ -1,0 +1,9 @@
+Created At: 2026-12-01T22:34:54+07:00
+Completed At: 2026-12-01T22:34:57+07:00
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 22
+    clean_t = [t.strip() for t in texts if t.strip() and t.strip() != '" \']
+                                                                      ^
+SyntaxError: unterminated string literal (detected at line 22); perhaps you escaped the end quote?

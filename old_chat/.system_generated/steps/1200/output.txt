@@ -1,0 +1,104 @@
+Created At: 2026-12-02T09:58:50+07:00
+Completed At: 2026-12-02T09:58:51+07:00
+Command exited with code 0.
+
+Command output:
+=== Battlefield ===
+GO 1166351938
+  Component: 224 &1166351939
+    m_AnchorMin: {x: 0, y: 0}
+    m_AnchorMax: {x: 1, y: 1}
+    m_AnchoredPosition: {x: 0, y: 20}
+    m_SizeDelta: {x: 0, y: -320}
+=== EnemyTeam ===
+GO 1757226117
+  Component: 224 &1757226118
+    m_AnchorMin: {x: 0, y: 1}
+    m_AnchorMax: {x: 1, y: 1}
+    m_AnchoredPosition: {x: 0, y: -50}
+    m_SizeDelta: {x: 0, y: 650}
+  Component: 114 &1757226119
+    m_Script: {fileID: 11500000, guid: 8a8695521f0d02e499659fee002a26c2, type: 3}
+    m_CellSize: {x: 280, y: 280}
+    m_Spacing: {x: 30, y: 30}
+    m_Constraint: 1
+    m_ConstraintCount: 3
+=== PlayerTeam ===
+GO 792167422
+  Component: 224 &792167423
+    m_AnchorMin: {x: 0, y: 0}
+    m_AnchorMax: {x: 1, y: 0}
+    m_AnchoredPosition: {x: 0, y: 50}
+    m_SizeDelta: {x: 0, y: 650}
+  Component: 114 &792167424
+    m_Script: {fileID: 11500000, guid: 8a8695521f0d02e499659fee002a26c2, type: 3}
+    m_CellSize: {x: 280, y: 280}
+    m_Spacing: {x: 30, y: 30}
+    m_Constraint: 1
+    m_ConstraintCount: 3
+=== RoundText ===
+GO 1412412629
+  Component: 224 &1412412630
+    m_AnchorMin: {x: 0.5, y: 1}
+    m_AnchorMax: {x: 0.5, y: 1}
+    m_AnchoredPosition: {x: 0, y: -25}
+    m_SizeDelta: {x: 200, y: 50}
+  Component: 114 &1412412631
+    m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+    m_TextStyleHashCode: -1183493901
+    m_TextWrappingMode: 1
+  Component: 222 &1412412632
+=== DamageTextSpawn ===
+GO 1443868044
+  Component: 224 &1443868045
+    m_AnchorMin: {x: 0, y: 0}
+    m_AnchorMax: {x: 0, y: 0}
+    m_AnchoredPosition: {x: 0, y: 0}
+    m_SizeDelta: {x: 0, y: 0}
+GO 1955808459
+  Component: 224 &1955808460
+    m_AnchorMin: {x: 0, y: 0}
+    m_AnchorMax: {x: 0, y: 0}
+    m_AnchoredPosition: {x: 0, y: 0}
+    m_SizeDelta: {x: 0, y: 0}
+=== CombatController ===
+GO 1892913420
+  Component: 114 &1892913421
+    m_Script: {fileID: 11500000, guid: 1db3acd92401950468e6375aaa63342b, type: 3}
+    stageNameText: {fileID: 968218398}
+    speedButton: {fileID: 1245971955}
+    skipButton: {fileID: 1522861055}
+    resultPopup: {fileID: 1316436276}
+  Component: 4 &1892913422
+=== ResultPopup ===
+GO 1316436276
+  Component: 224 &1316436277
+    m_AnchorMin: {x: 0, y: 0}
+    m_AnchorMax: {x: 1, y: 1}
+    m_AnchoredPosition: {x: 0, y: 0}
+    m_SizeDelta: {x: 0, y: 0}
+  Component: 114 &1316436278
+    m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  Component: 222 &1316436279
+  Component: 114 &1316436280
+    m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+=== RewardGrid ===
+GO 1055242898
+  Component: 224 &1055242899
+    m_AnchorMin: {x: 0.5, y: 0.5}
+    m_AnchorMax: {x: 0.5, y: 0.5}
+    m_AnchoredPosition: {x: 0, y: 20}
+    m_SizeDelta: {x: 700, y: 320}
+  Component: 114 &1055242900
+    m_Script: {fileID: 11500000, guid: 30649d3a9faa99c48a7b1166b86bf2a0, type: 3}
+    m_Spacing: -260
+=== StarPB ===
+GO 1523417931
+  Component: 224 &1523417932
+    m_AnchorMin: {x: 0, y: 1}
+    m_AnchorMax: {x: 1, y: 1}
+    m_AnchoredPosition: {x: 0, y: -135}
+    m_SizeDelta: {x: -135.8499, y: 72.2204}
+  Component: 114 &1523417933
+    m_Script: {fileID: 11500000, guid: 30649d3a9faa99c48a7b1166b86bf2a0, type: 3}
+    m_Spacing: -315.25

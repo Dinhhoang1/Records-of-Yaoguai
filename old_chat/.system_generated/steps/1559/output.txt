@@ -1,0 +1,12 @@
+Created At: 2026-12-02T12:29:45+07:00
+Completed At: 2026-12-02T12:29:47+07:00
+Command exited with code 1.
+
+Command output:
+At line:6 char:3
++ " && python -c "
++   ~~
+The token '&&' is not a valid statement separator in this version.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : InvalidEndOfLine
+ 

@@ -1,0 +1,41 @@
+Created At: 2026-12-03T01:27:01+07:00
+Completed At: 2026-12-03T01:27:02+07:00
+Command exited with code 0.
+
+Command output:
+
+   Id MainWindowTitle
+   -- ---------------
+37100                
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-02T18:26:15Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 8436, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              4ca4d8b58cb6412cb5563be5952da9f9
+  Correlation Id:          081f281a8a45e4c8951660c64e164eb0
+  External correlation Id: 7829623726798506519
+  Machine Id:              QigxdPwjNDFc648gUd4Dhk3YZs4=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-dinhhoang" (connect: 0.00s, validation: 0.01s, handshake: 0.15s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-dinhhoang-notifications" at "2026-12-02T18:26:16.1547152Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968263798237-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.13f1\Editor\Unity.exe
+-projectpath
+D:\CompleteBuild\GameCki
+Successfully changed project path to: D:\CompleteBuild\GameCki
+D:/CompleteBuild/GameCki
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.02
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.19s
+
+

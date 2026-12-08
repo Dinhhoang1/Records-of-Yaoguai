@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+console	true	{"entries":[],"cursor":17,"session":"b58b8de4a4db4abb9ef3dd567cf8942b","returned":0,"dropped":false,"reset":false,"counts":{"error":0,"warn":0,"log":17},"groundTruth":{"sampledUtc":"2026-12-03T03:15:29.8464032Z","ageMs":130,"compilationFailed":false,"compiling":false,"consoleErrors":0,"consoleWarnings":0,"consoleLogs":5,"seeded":true}}	
+Command	Success	Result	Parameters
+editor	true	{"enabled":true,"intervalMs":16,"persisted":true}	{"enabled":"true"}
+Command	Success	Result	Parameters
+editor.playmode	true	null	
+Command	Success	Result	Parameters
+editor	true	{"status":"playing","compiling":false,"domainReloadInProgress":false,"codeLoadCount":4,"autoRefresh":"enabled","playMode":"playing","frameCount":1,"playerLoopTicking":false,"runInBackground":true,"lastHeartbeat":"2026-12-03T03:15:42.0910962Z","projectPath":"D:\\CompleteBuild\\GameCki","unityVersion":"6000.3.13f1","role":"main","instanceName":"Main Editor"}	

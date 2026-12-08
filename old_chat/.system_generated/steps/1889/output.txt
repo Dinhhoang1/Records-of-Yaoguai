@@ -1,0 +1,62 @@
+Created At: 2026-12-02T14:04:23+07:00
+Completed At: 2026-12-02T14:04:27+07:00
+Command exited with code 0.
+
+Command output:
+
+Filename               LineNumber Line                                             
+--------               ---------- ----                                             
+monster_chuotquy.asset         15   monsterId: monster_chuotquy                    
+monster_chuotquy.asset         16   monsterName: "Chu\u1ED9t Qu\u1EF7"             
+monster_chuotquy.asset         18   tier: 2                                        
+monster_chuotquy.asset         19   role: 3                                        
+monster_chuotquy.asset         23   battleScale: 1.25                              
+monster_chuotquy.asset         24   baseHp: 2800                                   
+monster_chuotquy.asset         25   baseAtk: 310                                   
+monster_chuotquy.asset         26   baseDef: 110                                   
+monster_chuotquy.asset         27   baseSpd: 72                                    
+monster_chuotquy.asset         28   hpPerLevel: 140                                
+monster_chuotquy.asset         29   atkPerLevel: 22                                
+monster_chuotquy.asset         30   defPerLevel: 9                                 
+monster_chuotquy.asset         31   spdPerLevel: 0.4                               
+monster_lanyeu.asset           15   monsterId: monster_lanyeu                      
+monster_lanyeu.asset           16   monsterName: "L\xE2n Y\xEAu"                   
+monster_lanyeu.asset           18   tier: 1                                        
+monster_lanyeu.asset           19   role: 1                                        
+monster_lanyeu.asset           23   battleScale: 1.15                              
+monster_lanyeu.asset           24   baseHp: 2100                                   
+monster_lanyeu.asset           25   baseAtk: 240                                   
+monster_lanyeu.asset           26   baseDef: 95                                    
+monster_lanyeu.asset           27   baseSpd: 62                                    
+monster_lanyeu.asset           28   hpPerLevel: 140                                
+monster_lanyeu.asset           29   atkPerLevel: 22                                
+monster_lanyeu.asset           30   defPerLevel: 9                                 
+monster_lanyeu.asset           31   spdPerLevel: 0.4                               
+monster_quytuong.asset         15   monsterId: monster_quytuong                    
+monster_quytuong.asset         16   monsterName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng"
+monster_quytuong.asset         18   tier: 2                                        
+monster_quytuong.asset         19   role: 0                                        
+monster_quytuong.asset         23   battleScale: 1.25                              
+monster_quytuong.asset         24   baseHp: 3400                                   
+monster_quytuong.asset         25   baseAtk: 330                                   
+monster_quytuong.asset         26   baseDef: 145                                   
+monster_quytuong.asset         27   baseSpd: 56                                    
+monster_quytuong.asset         28   hpPerLevel: 140                                
+monster_quytuong.asset         29   atkPerLevel: 22                                
+monster_quytuong.asset         30   defPerLevel: 9                                 
+monster_quytuong.asset         31   spdPerLevel: 0.4                               
+monster_yeuco.asset            15   monsterId: monster_yeuco                       
+monster_yeuco.asset            16   monsterName: "Y\xEAu C\xF2"                    
+monster_yeuco.asset            18   tier: 0                                        
+monster_yeuco.asset            19   role: 1                                        
+monster_yeuco.asset            23   battleScale: 1                                 
+monster_yeuco.asset            24   baseHp: 1150                                   
+monster_yeuco.asset            25   baseAtk: 180                                   
+monster_yeuco.asset            26   baseDef: 65                                    
+monster_yeuco.asset            27   baseSpd: 68                                    
+monster_yeuco.asset            28   hpPerLevel: 140                                
+monster_yeuco.asset            29   atkPerLevel: 22                                
+monster_yeuco.asset            30   defPerLevel: 9                                 
+monster_yeuco.asset            31   spdPerLevel: 0.4                               
+
+

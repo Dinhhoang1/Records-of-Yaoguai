@@ -1,0 +1,27 @@
+Created At: 2026-12-02T01:39:05+07:00
+Completed At: 2026-12-02T01:39:07+07:00
+Command exited with code 0.
+
+Command output:
+D:\CompleteBuild\GameCki\Assets\Scripts\GlobalTapSound.cs
+D:\CompleteBuild\GameCki\Assets\Scripts\Core\AudioManager.cs
+D:\CompleteBuild\GameCki\Assets\Scripts\Core\CampaignProgress.cs
+D:\CompleteBuild\GameCki\Assets\Scripts\Core\SceneTransitionManager.cs
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\AmbientBackgroundDrift.cs
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\AmbientPulseGlow.cs
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\BagFilterTabUI.cs
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\BottomTabManager.cs
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\CombatSceneUI.cs
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\FloatingFlame.cs
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\LoadingManager.cs
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\MainScreenUI.cs
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\PhuBanManager.cs
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\ResponsiveCanvasScaler.cs
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\RuneGlowPulse.cs
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\SafeAreaFitter.cs
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\SceneBackButton.cs
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\ScrollingMistLayer.cs
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\SpiritEmberSpawner.cs
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\StageChestUI.cs
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\StageSelectManager.cs
+D:\CompleteBuild\GameCki\Assets\Scripts\UI\SubTabGroupManager.cs

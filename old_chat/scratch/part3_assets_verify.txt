@@ -1,0 +1,19 @@
+OK: Generated Part 3 items (fragments=13, chests=3, totalDbItems=34).
+Frag frag_yeuho: target=hero_yeuho, rarity=SSR, req=60, icon=yeuho_0
+Frag frag_conhau: target=hero_conhau, rarity=R, req=20, icon=conhau_0
+Frag frag_hoyeu: target=hero_hoyeu, rarity=SSR, req=60, icon=hoyeu_0
+Frag frag_quancu: target=hero_quancu, rarity=R, req=20, icon=quancu_0
+Frag frag_ruayeu: target=hero_ruayeu, rarity=R, req=20, icon=ruayeu_0
+Frag frag_thantrung: target=hero_thantrung, rarity=SSR, req=60, icon=thantrung_0
+Frag frag_yeuke: target=hero_yeuke, rarity=SR, req=40, icon=yeuke_0
+Frag frag_quanma: target=hero_quanma, rarity=R, req=20, icon=quanmacard_0
+Frag frag_macay: target=hero_macay, rarity=R, req=20, icon=macaycard
+Frag frag_mamecon: target=hero_mamecon, rarity=SSR, req=60, icon=mamecon_0
+Frag frag_bachmuc: target=hero_bachmuc, rarity=SR, req=40, icon=bachmucquycard_0
+Frag frag_quydaxoa: target=hero_quydaxoa, rarity=SSR, req=60, icon=quydaxoa_0
+Frag frag_quytannuong: target=hero_quytannuong, rarity=SSR, req=60, icon=quytannuongcard_0
+Chest chest_starter: name=Rương Tân Thủ, rewards=3, silver=10000, gold=50
+Chest chest_equip_r: name=Rương Trang Bị Lam, rewards=4, silver=0, gold=0
+Chest chest_equip_sr: name=Rương Trang Bị Tím, rewards=4, silver=0, gold=0
+Counts: frags=13, chests=3, totalItems=34, SSR=6, SR=2, R=5
+TOTAL_ISSUES=0

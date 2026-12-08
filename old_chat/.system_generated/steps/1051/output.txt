@@ -1,0 +1,121 @@
+Created At: 2026-12-02T09:05:37+07:00
+Completed At: 2026-12-02T09:05:39+07:00
+Command exited with code 0.
+
+Command output:
+
+Assets\Resources\Data\Heroes\hero_bachmuc.asset:22:  cardSprite: {fileID: -4027952551418988164, guid: 
+397d8a7fef8d3cc4da9415bc4af29426, type: 3}
+Assets\Resources\Data\Heroes\hero_bachmuc.asset:23:  portraitSprite: {fileID: -4648944372711294047, guid: 
+0a69a3838b646eb4b895826b0246c148, type: 3}
+Assets\Resources\Data\Heroes\hero_bachmuc.asset:24:  avatarSprite: {fileID: -4027952551418988164, guid: 
+397d8a7fef8d3cc4da9415bc4af29426, type: 3}
+Assets\Resources\Data\Heroes\hero_conhau.asset:22:  cardSprite: {fileID: -5567380070599926956, guid: 
+2a53ce044d7fd154c90203eddf966bd7, type: 3}
+Assets\Resources\Data\Heroes\hero_conhau.asset:23:  portraitSprite: {fileID: 2788827134195708154, guid: 
+745cd529840f49544853ec1e6fd5eb05, type: 3}
+Assets\Resources\Data\Heroes\hero_conhau.asset:24:  avatarSprite: {fileID: -5567380070599926956, guid: 
+2a53ce044d7fd154c90203eddf966bd7, type: 3}
+Assets\Resources\Data\Heroes\hero_hoyeu.asset:22:  cardSprite: {fileID: -6154755272591752513, guid: 
+e54563b7534d15742a7bd8ba619cc650, type: 3}
+Assets\Resources\Data\Heroes\hero_hoyeu.asset:23:  portraitSprite: {fileID: 514049699641303312, guid: 
+ec9a7fb4f4ef7a244b9a8f21980730e8, type: 3}
+Assets\Resources\Data\Heroes\hero_hoyeu.asset:24:  avatarSprite: {fileID: -6154755272591752513, guid: 
+e54563b7534d15742a7bd8ba619cc650, type: 3}
+Assets\Resources\Data\Heroes\hero_macay.asset:22:  cardSprite: {fileID: 21300000, guid: 
+a182dc1d92e7d054ea33364ff074e303, type: 3}
+Assets\Resources\Data\Heroes\hero_macay.asset:23:  portraitSprite: {fileID: 3454102825531810946, guid: 
+e283d04755ed7a94c9cdfe2803d6053c, type: 3}
+Assets\Resources\Data\Heroes\hero_macay.asset:24:  avatarSprite: {fileID: 21300000, guid: 
+a182dc1d92e7d054ea33364ff074e303, type: 3}
+Assets\Resources\Data\Heroes\hero_mamecon.asset:22:  cardSprite: {fileID: -6123879475584770115, guid: 
+8f4ec09ab48436e4a8c5365349f83c8d, type: 3}
+Assets\Resources\Data\Heroes\hero_mamecon.asset:23:  portraitSprite: {fileID: 3454102825531810946, guid: 
+e283d04755ed7a94c9cdfe2803d6053c, type: 3}
+Assets\Resources\Data\Heroes\hero_mamecon.asset:24:  avatarSprite: {fileID: -6123879475584770115, guid: 
+8f4ec09ab48436e4a8c5365349f83c8d, type: 3}
+Assets\Resources\Data\Heroes\hero_quancu.asset:22:  cardSprite: {fileID: -7102089727281626689, guid: 
+602b4a2dd8527364ebcaf0f2629a4a49, type: 3}
+Assets\Resources\Data\Heroes\hero_quancu.asset:23:  portraitSprite: {fileID: -6353618208398039472, guid: 
+28685bb56b67b6343bf6b69c19ce19b2, type: 3}
+Assets\Resources\Data\Heroes\hero_quancu.asset:24:  avatarSprite: {fileID: -7102089727281626689, guid: 
+602b4a2dd8527364ebcaf0f2629a4a49, type: 3}
+Assets\Resources\Data\Heroes\hero_quanma.asset:22:  cardSprite: {fileID: 8096776062289415052, guid: 
+abd2ff6ad20645748bf1b1fa68614079, type: 3}
+Assets\Resources\Data\Heroes\hero_quanma.asset:23:  portraitSprite: {fileID: 2317742828723740364, guid: 
+3b35d2164bd3f19419a11745b43689f3, type: 3}
+Assets\Resources\Data\Heroes\hero_quanma.asset:24:  avatarSprite: {fileID: 8096776062289415052, guid: 
+abd2ff6ad20645748bf1b1fa68614079, type: 3}
+Assets\Resources\Data\Heroes\hero_quydaxoa.asset:22:  cardSprite: {fileID: -6287992935626368825, guid: 
+0f8c3639112323948b79583f532f8445, type: 3}
+Assets\Resources\Data\Heroes\hero_quydaxoa.asset:23:  portraitSprite: {fileID: -8135893401818913169, guid: 
+04658d5b36bd2224ab77e047b9a2cb23, type: 3}
+Assets\Resources\Data\Heroes\hero_quydaxoa.asset:24:  avatarSprite: {fileID: -6287992935626368825, guid: 
+0f8c3639112323948b79583f532f8445, type: 3}
+Assets\Resources\Data\Heroes\hero_quytannuong.asset:22:  cardSprite: {fileID: -3597233291498776400, guid: 
+621006ecf172aca4c973fad6529d263b, type: 3}
+Assets\Resources\Data\Heroes\hero_quytannuong.asset:23:  portraitSprite: {fileID: -9145698568676133332, guid: 
+d6badfc59a869964b89a01889569f771, type: 3}
+Assets\Resources\Data\Heroes\hero_quytannuong.asset:24:  avatarSprite: {fileID: -3597233291498776400, guid: 
+621006ecf172aca4c973fad6529d263b, type: 3}
+Assets\Resources\Data\Heroes\hero_ruayeu.asset:22:  cardSprite: {fileID: -5331024421057980406, guid: 
+cbdffdd113865614ea6a8621ea4d1a32, type: 3}
+Assets\Resources\Data\Heroes\hero_ruayeu.asset:23:  portraitSprite: {fileID: -70288750517370824, guid: 
+bcbcae506bb23ed48a9506591c6828de, type: 3}
+Assets\Resources\Data\Heroes\hero_ruayeu.asset:24:  avatarSprite: {fileID: -5331024421057980406, guid: 
+cbdffdd113865614ea6a8621ea4d1a32, type: 3}
+Assets\Resources\Data\Heroes\hero_thantrung.asset:22:  cardSprite: {fileID: 884152540402675175, guid: 
+ebcf3ddaa1d5f01469ca50c32c67b8ca, type: 3}
+Assets\Resources\Data\Heroes\hero_thantrung.asset:23:  portraitSprite: {fileID: 8245795068726203601, guid: 
+fe09457eb7171ea49b247183d92d9ff4, type: 3}
+Assets\Resources\Data\Heroes\hero_thantrung.asset:24:  avatarSprite: {fileID: 884152540402675175, guid: 
+ebcf3ddaa1d5f01469ca50c32c67b8ca, type: 3}
+Assets\Resources\Data\Heroes\hero_yeuho.asset:22:  cardSprite: {fileID: 4133921875632689232, guid: 
+70f820fd61a3eda4397efc461c06cbfd, type: 3}
+Assets\Resources\Data\Heroes\hero_yeuho.asset:23:  portraitSprite: {fileID: 7068480008967870543, guid: 
+a8bb55c859242e94a82bbd1621c89ff6, type: 3}
+Assets\Resources\Data\Heroes\hero_yeuho.asset:24:  avatarSprite: {fileID: 4133921875632689232, guid: 
+70f820fd61a3eda4397efc461c06cbfd, type: 3}
+Assets\Resources\Data\Heroes\hero_yeuke.asset:22:  cardSprite: {fileID: -3431135232657378396, guid: 
+78139404f92ad0f45bf77232c5900c30, type: 3}
+Assets\Resources\Data\Heroes\hero_yeuke.asset:23:  portraitSprite: {fileID: 9082474929362629466, guid: 
+377028d87dad90544ac83ce9794ab005, type: 3}
+Assets\Resources\Data\Heroes\hero_yeuke.asset:24:  avatarSprite: {fileID: -3431135232657378396, guid: 
+78139404f92ad0f45bf77232c5900c30, type: 3}
+Assets\Resources\Data\Items\equip_acc_1.asset:19:  icon: {fileID: 8776198427044042621, guid: 
+3f1161b5d4910954384ff55a417f330d, type: 3}
+Assets\Resources\Data\Items\equip_acc_2.asset:19:  icon: {fileID: -6465370948958157370, guid: 
+de0ca036483849347a0a5343d3763f74, type: 3}
+Assets\Resources\Data\Items\equip_acc_3.asset:19:  icon: {fileID: 8906506471987097127, guid: 
+4fd46f6f872594140b7731bbf7c3fb62, type: 3}
+Assets\Resources\Data\Items\equip_armor_1.asset:19:  icon: {fileID: 21300000, guid: 8e4d0908ee8bf9f42b5d60debccb337b, 
+type: 3}
+Assets\Resources\Data\Items\equip_armor_2.asset:19:  icon: {fileID: 21300000, guid: 8dbc5cd6dbca606478fe8180b3f9fb74, 
+type: 3}
+Assets\Resources\Data\Items\equip_armor_3.asset:19:  icon: {fileID: 21300000, guid: 52b7753b29a4b5d47b1de4c0a85b10c2, 
+type: 3}
+Assets\Resources\Data\Items\equip_boots_1.asset:19:  icon: {fileID: 2848775850612077731, guid: 
+1778f512afdd62340a081032465c7720, type: 3}
+Assets\Resources\Data\Items\equip_boots_2.asset:19:  icon: {fileID: 5026536240261511237, guid: 
+1f44923f7ec821044b9023b83e8f547d, type: 3}
+Assets\Resources\Data\Items\equip_boots_3.asset:19:  icon: {fileID: 21300000, guid: 96d17462291472743a9c1be80ce6ee16, 
+type: 3}
+Assets\Resources\Data\Items\equip_weapon_1.asset:19:  icon: {fileID: 0}
+Assets\Resources\Data\Items\equip_weapon_2.asset:19:  icon: {fileID: 2642952019929683098, guid: 
+106062c4b3a41d1448b04c62c55f49fb, type: 3}
+Assets\Resources\Data\Items\equip_weapon_3.asset:19:  icon: {fileID: -7443452428813656924, guid: 
+fd0bc04c1a395d147965b23e4e459101, type: 3}
+Assets\Resources\Data\Items\item_activity_elixir.asset:19:  icon: {fileID: 21300000, guid: 
+b12c365bdb91e87459500c44c95dc47e, type: 3}
+Assets\Resources\Data\Items\item_break_stone.asset:19:  icon: {fileID: 21300000, guid: 
+acb32ce50ee779e4c8b8f55e967b351c, type: 3}
+Assets\Resources\Data\Items\item_exp_pill.asset:19:  icon: {fileID: 21300000, guid: 34c6c062030f988469eee4b2bc366f5c, 
+type: 3}
+Assets\Resources\Data\Items\item_silver_pouch.asset:19:  icon: {fileID: 21300000, guid: 
+9dc3bc7656f4be949b9050b6a49b8b5d, type: 3}
+Assets\Resources\Data\Items\item_stamina_peach.asset:19:  icon: {fileID: 21300000, guid: 
+aa7805063fd353a408caa0d9a27d482a, type: 3}
+Assets\Resources\Data\Items\item_summon_ticket.asset:19:  icon: {fileID: 21300000, guid: 
+1768efb4e95baab4bbd586d94ca046de, type: 3}
+
+

@@ -1,0 +1,9 @@
+Created At: 2026-12-03T10:30:07+07:00
+Completed At: 2026-12-03T10:30:12+07:00
+Command exited with code 0.
+
+Command output:
+Previewed hero_bachmuc (Bách Mục Quỷ) -> font=114 box=(106, 1503, 2025, 2080)
+Previewed hero_conhau (Côn Hầu) -> font=114 box=(90, 1508, 2025, 2253)
+Previewed hero_quytannuong (Quỷ Tân Nương) -> font=114 box=(162, 1456, 2006, 2226)
+Previewed hero_yeuho (Yêu Hổ) -> font=114 box=(162, 1456, 2006, 2226)

@@ -1,0 +1,10 @@
+Created At: 2026-12-02T21:23:53+07:00
+Completed At: 2026-12-02T21:23:56+07:00
+Command exited with code 0.
+
+Command output:
+TextMesh Pro\Fonts\Fz-Thu-Phap-Giao-Long-Full SDF.asset
+TextMesh Pro\Fonts\Fz-Thu-Phap-Giao-Long-Full.ttf
+TextMesh Pro\Fonts\LiberationSans.ttf
+TextMesh Pro\Resources\Fonts & Materials\LiberationSans SDF - Fallback.asset
+TextMesh Pro\Resources\Fonts & Materials\LiberationSans SDF.asset

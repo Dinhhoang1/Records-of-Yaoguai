@@ -1,0 +1,7 @@
+Created At: 2026-12-02T02:20:57+07:00
+Completed At: 2026-12-02T02:21:03+07:00
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+script	true	{"result":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\main_hud_detail.txt","diagnostics":[],"compileMs":140,"executeMs":2242,"assemblyName":"PipelineRunScript_InspectMainScreenHUD_72b30e87512947adbc0d902994089098"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\InspectMainScreenHUD.cs","entry":"InspectMainScreenHUD.Run"}

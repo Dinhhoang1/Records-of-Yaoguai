@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+editor	true	{"enabled":true,"intervalMs":16,"persisted":true}	{"enabled":"true"}
+Command	Success	Result	Parameters
+script	true	{"result":"OK: Polished sub-tabs, dogiam XepTran, updatehero back/responsive, bagscreen tabs/audio, MHoi1 open chest popup, UICombat pause/speed, and SafeArea across all scenes.","diagnostics":[],"compileMs":2375,"executeMs":5910,"assemblyName":"PipelineRunScript_PolishAllRemainingBasics_37b8a8dee07349b586050c8bd8a2b905"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\PolishAllRemainingBasics.cs","entry":"PolishAllRemainingBasics.ApplyAll"}
+Command	Success	Result	Parameters
+editor.playmode	true	null	
+Port	State	Project	Version	PID
+7801	ready	D:\CompleteBuild\GameCki	6000.3.13f1	2368
+Command	Success	Result	Parameters
+script	true	{"result":"FAIL: test2 -> updatehero","diagnostics":[],"compileMs":1981,"executeMs":6557,"assemblyName":"PipelineRunScript_VerifyAllBasics_99bad1bf801749efb887049efb2fbcdf"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\VerifyAllBasics.cs","entry":"VerifyAllBasics.RunFullTour"}
+Command	Success	Result	Parameters
+editor.playmode	true	null	
+Port	State	Project	Version	PID
+7801	ready	D:\CompleteBuild\GameCki	6000.3.13f1	2368
+Command	Success	Result	Parameters
+editor	true	{"enabled":false,"intervalMs":16,"persisted":true}	{"enabled":"false"}
+Command	Success	Result	Parameters
+console	true	{"entries":[],"cursor":259,"session":"2a63a28ac3e44d2b8e75d46c4a578537","returned":0,"dropped":false,"reset":false,"counts":{"error":0,"warn":0,"log":259},"groundTruth":{"sampledUtc":"2026-12-01T18:18:28.7005971Z","ageMs":127,"compilationFailed":false,"compiling":false,"consoleErrors":0,"consoleWarnings":0,"consoleLogs":5,"seeded":true}}	

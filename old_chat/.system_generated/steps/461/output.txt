@@ -1,0 +1,12 @@
+Created At: 2026-12-02T00:30:41+07:00
+Completed At: 2026-12-02T00:30:43+07:00
+Command exited with code 0.
+
+Command output:
+upper_mid_left: count=103, exact bbox=(469, 475, 495, 582)
+upper_mid_right: count=160, exact bbox=(495, 520, 538, 560)
+upper_right: count=555, exact bbox=(581, 392, 614, 524)
+lower_farleft: count=516, exact bbox=(112, 963, 234, 1130)
+lower_left: count=837, exact bbox=(260, 1013, 337, 1153)
+lower_mid: count=285, exact bbox=(446, 980, 466, 1185)
+lower_right: count=1087, exact bbox=(586, 943, 610, 1165)

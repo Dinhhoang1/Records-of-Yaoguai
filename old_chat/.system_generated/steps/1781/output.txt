@@ -1,0 +1,21 @@
+Created At: 2026-12-02T13:13:59+07:00
+Completed At: 2026-12-02T13:14:01+07:00
+Command exited with code 0.
+
+Command output:
+
+Name                   
+----                   
+ma1.png                
+ma2.png                
+mainscreenicon.png     
+mainscreen_bg_clean.png
+map icon.png           
+map.png                
+mapicon.png            
+quy1.png               
+quy2.png               
+quy3.png               
+quy4.png               
+
+

@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+editor	true	{"status":"ready","compiling":false,"domainReloadInProgress":false,"codeLoadCount":35,"autoRefresh":"enabled","playMode":"stopped","runInBackground":false,"lastHeartbeat":"2026-12-02T20:33:01.8424566Z","projectPath":"D:\\CompleteBuild\\GameCki","unityVersion":"6000.3.13f1","role":"main","instanceName":"Main Editor"}	
+Command	Success	Result	Parameters
+console	true	{"entries":[],"cursor":177,"session":"2910491a648e41bdad50a81219f69c25","returned":0,"dropped":false,"reset":false,"counts":{"error":3,"warn":0,"log":174},"groundTruth":{"sampledUtc":"2026-12-02T20:33:02.9312981Z","ageMs":138,"compilationFailed":false,"compiling":false,"consoleErrors":0,"consoleWarnings":0,"consoleLogs":5,"seeded":true}}	
+Command	Success	Result	Parameters
+editor	true	{"enabled":true,"intervalMs":16,"persisted":true}	{"enabled":"true"}
+Command	Success	Result	Parameters
+editor.playmode	true	null	
+Command	Success	Result	Parameters
+editor	true	{"status":"playing","compiling":false,"domainReloadInProgress":false,"codeLoadCount":36,"autoRefresh":"enabled","playMode":"playing","frameCount":1,"playerLoopTicking":false,"runInBackground":true,"lastHeartbeat":"2026-12-02T20:33:13.8765725Z","projectPath":"D:\\CompleteBuild\\GameCki","unityVersion":"6000.3.13f1","role":"main","instanceName":"Main Editor"}	

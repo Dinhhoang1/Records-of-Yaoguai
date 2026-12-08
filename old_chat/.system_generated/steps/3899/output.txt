@@ -1,0 +1,8 @@
+Created At: 2026-12-03T03:38:02+07:00
+Completed At: 2026-12-03T03:38:08+07:00
+Command exited with code 0.
+
+Command output:
+/Yêu/yeuho.png x: (0.226, 0.774) y_from_bot: (0.14, 0.26)
+/Quỷ/bachmucquycard.png x: (0.226, 0.817) y_from_bot: (0.14, 0.26)
+/Ma/macaycard.png x: (0.204, 0.752) y_from_bot: (0.14, 0.24)

@@ -1,0 +1,138 @@
+Created At: 2026-12-02T10:27:45+07:00
+Completed At: 2026-12-02T10:27:47+07:00
+Command exited with code 0.
+
+Command output:
+=== Equip ===
+224 &1408160593
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1408160592}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2039644799}
+  m_Father: {fileID: 1330992333}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0.5}
+  m_AnchorMax: {x: 1, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: -199.41}
+  m_SizeDelta: {x: 0, y: 160.84}
+  m_Pivot: {x: 0.5, y: 0.5}
+
+114 &1408160594
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1408160592}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a8695521f0d02e499659fee002a26c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.GridLayoutGroup
+  m_Padding:
+    m_Left: 0
+    m_Right: 0
+    m_Top: 0
+    m_Bottom: 0
+  m_ChildAlignment: 0
+  m_StartCorner: 0
+  m_StartAxis: 0
+  m_CellSize: {x: 100, y: 100}
+  m_Spacing: {x: 20, y: 0}
+  m_Constraint: 1
+  m_ConstraintCount: 4
+
+=== HeroStage ===
+224 &1363345201
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1363345200}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1258672195}
+  - {fileID: 372681894}
+  m_Father: {fileID: 1330992333}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 268}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+
+=== UpgradePanelAndStats ===
+224 &491829998
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 491829997}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 172972596}
+  - {fileID: 1459217208}
+  m_Father: {fileID: 1330992333}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: -10.119995, y: -584.2704}
+  m_SizeDelta: {x: -121.46, y: -1355.76}
+  m_Pivot: {x: 0.5, y: 0.5}
+
+---EQUIP PREFAB LAYOUT---
+m_AnchorMin: {x: 0, y: 0}
+m_AnchorMax: {x: 0, y: 0}
+m_AnchoredPosition: {x: 0, y: 0}
+m_SizeDelta: {x: 0, y: 0}
+m_AnchorMin: {x: 0.5, y: 0.5}
+m_AnchorMax: {x: 0.5, y: 0.5}
+m_AnchoredPosition: {x: 0, y: 0}
+m_SizeDelta: {x: 100, y: 100}
+m_AnchorMin: {x: 0, y: 0}
+m_AnchorMax: {x: 0, y: 0}
+m_AnchoredPosition: {x: 0, y: 0}
+m_SizeDelta: {x: 0, y: 0}
+m_AnchorMin: {x: 0.5, y: 0.5}
+m_AnchorMax: {x: 0.5, y: 0.5}
+m_AnchoredPosition: {x: 0, y: 0}
+m_SizeDelta: {x: 100, y: 100}
+m_AnchorMin: {x: 0, y: 0}
+m_AnchorMax: {x: 0, y: 0}
+m_AnchoredPosition: {x: 0, y: 0}
+m_SizeDelta: {x: 0, y: 0}
+m_AnchorMin: {x: 0.5, y: 0.5}
+m_AnchorMax: {x: 0.5, y: 0.5}
+m_AnchoredPosition: {x: 0, y: 0}
+m_SizeDelta: {x: 100, y: 100}
+m_AnchorMin: {x: 0, y: 0}
+m_AnchorMax: {x: 0, y: 0}
+m_AnchoredPosition: {x: 0, y: 0}
+m_SizeDelta: {x: 0, y: 0}
+m_ChildAlignment: 0
+m_CellSize: {x: 160, y: 160}
+m_Spacing: {x: 20, y: 0}
+m_AnchorMin: {x: 0, y: 0}
+m_AnchorMax: {x: 0, y: 0}
+m_AnchoredPosition: {x: 0, y: 0}
+m_SizeDelta: {x: 0, y: 0}
+m_AnchorMin: {x: 0.5, y: 0.5}
+m_AnchorMax: {x: 0.5, y: 0.5}
+m_AnchoredPosition: {x: 0, y: 0}
+m_SizeDelta: {x: 100, y: 100}

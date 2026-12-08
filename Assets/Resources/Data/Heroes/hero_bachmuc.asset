@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de5e4ea4a77abc34cbddf8cf084f3aa7, type: 3}
+  m_Name: hero_bachmuc
+  m_EditorClassIdentifier: Assembly-CSharp::HeroDataSO
+  heroId: hero_bachmuc
+  heroName: "B\xE1ch M\u1EE5c Qu\u1EF7"
+  faction: 2
+  rarity: 2
+  role: 3
+  description: "Tr\u0103m m\u1EAFt nh\xECn th\u1EA5u t\u1EED huy\u1EC7t, g\xE2y cho\xE1ng
+    v\xE0 gi\u1EA3m n\u1ED9 \u0111\u1ECBch."
+  cardSprite: {fileID: -4027952551418988164, guid: 397d8a7fef8d3cc4da9415bc4af29426, type: 3}
+  portraitSprite: {fileID: -9145698568676133332, guid: d6badfc59a869964b89a01889569f771, type: 3}
+  avatarSprite: {fileID: -4027952551418988164, guid: 397d8a7fef8d3cc4da9415bc4af29426, type: 3}
+  baseHp: 1840
+  baseAtk: 312
+  baseDef: 101
+  baseSpd: 81
+  hpPerLevel: 101
+  atkPerLevel: 20
+  defPerLevel: 7
+  spdPerLevel: 0.61
+  normalSkillName: "T\xE0 Nh\xE3n Quang"
+  normalSkillDesc: "B\u1EAFn tia m\u1EAFt v\xE0o 1 m\u1EE5c ti\xEAu h\xE0ng sau g\xE2y
+    100% ATK."
+  rageSkillName: "B\xE1ch M\u1EE5c Tr\u1EA5n H\u1ED3n"
+  rageSkillDesc: "G\xE2y 150% ATK to\xE0n \u0111\u1ED9i \u0111\u1ECBch, 55% t\u1EC9
+    l\u1EC7 gi\u1EA3m 35 n\u1ED9."
+  rageMultiplier: 1.5
+  maxRage: 100
+  rageGainOnAttack: 50
+  normalSkill:
+    skillName: "T\xE0 Nh\xE3n Quang"
+    description: "B\u1EAFn tia m\u1EAFt v\xE0o 1 m\u1EE5c ti\xEAu h\xE0ng sau g\xE2y
+      100% ATK."
+    icon: {fileID: 21300000, guid: 68be1ed890babe044843f9298c41cdeb, type: 3}
+    targetType: 1
+    damageMultiplier: 1
+    effectType: 0
+    effectChance: 0
+    effectDuration: 0
+    effectValue: 0
+  rageSkill:
+    skillName: "B\xE1ch M\u1EE5c Tr\u1EA5n H\u1ED3n"
+    description: "G\xE2y 150% ATK to\xE0n \u0111\u1ED9i \u0111\u1ECBch, 55% t\u1EC9
+      l\u1EC7 gi\u1EA3m 35 n\u1ED9."
+    icon: {fileID: 21300000, guid: cf4fa245c05d65f4d95bfe51fac29db5, type: 3}
+    targetType: 5
+    damageMultiplier: 1.5
+    effectType: 9
+    effectChance: 0.55
+    effectDuration: 0
+    effectValue: 35

@@ -1,0 +1,8 @@
+STAR_COSTS: 0->1:30, 1->2:90, 2->3:150, 3->4:210, 4->5:270, 5:CAP
+STAR_CAP_CHECK: hero_hoyeu star=5, extraAfter5=False
+DOGIAM_UPGRADE: yeuHo star 0->1->2, frag 150->330->240
+DOGIAM_CARD_STARS: yeuHo=2, hero_hoyeu=5
+HEROSCREEN_CARD_STARS: yeuHo=2, hero_hoyeu=5
+COMBAT_SCALE: star0(SkillLv1)=2.300, star2(SkillLv3)=2.760, star5(SkillLv6)=3.450
+DUP_AMOUNTS: R=30, SR=30, SSR=30, UR=30
+SUMMON_10X_DUP: fragDelta=+300, badgeCount=10, badgesSample=+30 Mảnh, +30 Mảnh, +30 Mảnh, +30 Mảnh, +30 Mảnh

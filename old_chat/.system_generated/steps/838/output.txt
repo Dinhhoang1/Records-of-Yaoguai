@@ -1,0 +1,15 @@
+Command exited with code 1.
+
+Command output:
+Error: ❌ Command 'assets.refresh' failed:
+Error:    Pipeline server returned 400 Bad Request: Command Not Found. No command named 'assets.refresh' is available. Run 'unity command' to list the commands this instance exposes.
+Error: ❌ Command 'script' failed:
+Error:    Pipeline server returned 400 Bad Request: Command Execution Failed. Code compilation failed:
+  line 170, col 35: error CS0246: The type or namespace name 'SummonSceneUI' could not be found (are you missing a using directive or an assembly reference?)
+  line 171, col 47: error CS0246: The type or namespace name 'SummonSceneUI' could not be found (are you missing a using directive or an assembly reference?)
+  line 183, col 11: error CS1061: 'SerializedObject' does not contain a definition for 'ApplyModifiedPropertiesWithoutOverwrite' and no accessible extension method 'ApplyModifiedPropertiesWithoutOverwrite' accepting a first argument of type 'SerializedObject' could be found (are you missing a using directive or an assembly reference?)
+  line 298, col 15: error CS1061: 'SerializedObject' does not contain a definition for 'ApplyModifiedPropertiesWithoutOverwrite' and no accessible extension method 'ApplyModifiedPropertiesWithoutOverwrite' accepting a first argument of type 'SerializedObject' could be found (are you missing a using directive or an assembly reference?)
+  line 428, col 19: error CS1061: 'SerializedObject' does not contain a definition for 'ApplyModifiedPropertiesWithoutOverwrite' and no accessible extension method 'ApplyModifiedPropertiesWithoutOverwrite' accepting a first argument of type 'SerializedObject' could be found (are you missing a using directive or an assembly reference?)
+  line 562, col 35: error CS0246: The type or namespace name 'UpdateHeroUI' could not be found (are you missing a using directive or an assembly reference?)
+  line 563, col 47: error CS0246: The type or namespace name 'UpdateHeroUI' could not be found (are you missing a using directive or an assembly reference?)
+  line 603, col 11: error CS1061: 'SerializedObject' does not contain a definition for 'ApplyModifiedPropertiesWithoutOverwrite' and no accessible extension method 'ApplyModifiedPropertiesWithoutOverwrite' accepting a first argument of type 'SerializedObject' could be found (are you missing a using directive or an assembly reference?)

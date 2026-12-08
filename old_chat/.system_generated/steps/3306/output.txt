@@ -1,0 +1,43 @@
+Created At: 2026-12-03T01:41:57+07:00
+Completed At: 2026-12-03T01:41:58+07:00
+Command exited with code 0.
+
+Command output:
+
+Name                                      
+----                                      
+charge_new_res__icon_1280.png             
+charge_new_res__icon_1280.png.meta        
+charge_new_res__icon_2880.png             
+charge_new_res__icon_2880.png.meta        
+charge_new_res__icon_300.png              
+charge_new_res__icon_300.png.meta         
+charge_new_res__icon_5480.png             
+charge_new_res__icon_5480.png.meta        
+charge_new_res__icon_60.png               
+charge_new_res__icon_60.png.meta          
+charge_new_res__icon_6480.png             
+charge_new_res__icon_6480.png.meta        
+charge_new_res__icon_680.png              
+charge_new_res__icon_680.png.meta         
+charge_new_res__icon_chaozhi.png          
+charge_new_res__icon_chaozhi.png.meta     
+charge_new_res__icon_first_charge.png     
+charge_new_res__icon_first_charge.png.meta
+charge_new_res__icon_hot.png              
+charge_new_res__icon_hot.png.meta         
+charge_new_res__icon_zengsong.png         
+charge_new_res__icon_zengsong.png.meta    
+                                          
+                                          
+                                          
+                                          
+                                          
+                                          
+                                          
+                                          
+                                          
+                                          
+                                          
+
+

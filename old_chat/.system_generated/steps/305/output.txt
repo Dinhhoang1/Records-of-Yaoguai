@@ -1,0 +1,10 @@
+Created At: 2026-12-01T23:55:09+07:00
+Completed At: 2026-12-01T23:55:11+07:00
+Command exited with code 0.
+
+Command output:
+Text GO 33723932 text= "T\u01B0\u1EDBng" align= 7
+Text GO 334729213 text= "Tri\u1EC7u h\u1ED3i" align= 7
+Text GO 607162765 text= "Ph\u1EE5 b\u1EA3n" align= 7
+Text GO 623020552 text= "Ch\xEDnh\n" align= 7
+Text GO 644672005 text= "T\xFAi" align= 7

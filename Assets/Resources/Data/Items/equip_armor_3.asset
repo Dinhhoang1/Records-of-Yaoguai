@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11bdabe00bd94e1438f81005955a7c15, type: 3}
+  m_Name: equip_armor_3
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDataSO
+  itemId: equip_armor_3
+  itemName: "Long L\xE2n Chi\u1EBFn B\xE0o"
+  category: 2
+  rarity: 3
+  icon: {fileID: 21300000, guid: 52b7753b29a4b5d47b1de4c0a85b10c2, type: 3}
+  maxStack: 9999
+  description: "Chi\u1EBFn b\xE0o d\u1EC7t t\u1EEB v\u1EA3y r\u1ED3ng."
+  equipSlot: 2
+  bonusHp: 2600
+  bonusAtk: 0
+  bonusDef: 190
+  bonusSpd: 0
+  staminaRestore: 0
+  activityRestore: 0
+  silverGrant: 0
+  goldGrant: 0
+  expGrant: 0

@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de5e4ea4a77abc34cbddf8cf084f3aa7, type: 3}
+  m_Name: hero_conhau
+  m_EditorClassIdentifier: Assembly-CSharp::HeroDataSO
+  heroId: hero_conhau
+  heroName: "Con H\u1EA9u"
+  faction: 0
+  rarity: 1
+  role: 1
+  description: "Linh h\u1EA7u nhanh nh\u1EB9n, ra \u0111\xF2n li\xEAn k\xEDch x\xE9
+    gi\xE1p \u0111\u1ED1i th\u1EE7."
+  cardSprite: {fileID: -5567380070599926956, guid: 2a53ce044d7fd154c90203eddf966bd7, type: 3}
+  portraitSprite: {fileID: 2788827134195708154, guid: 745cd529840f49544853ec1e6fd5eb05, type: 3}
+  avatarSprite: {fileID: -5567380070599926956, guid: 2a53ce044d7fd154c90203eddf966bd7, type: 3}
+  baseHp: 1363
+  baseAtk: 249
+  baseDef: 74
+  baseSpd: 66
+  hpPerLevel: 70
+  atkPerLevel: 15
+  defPerLevel: 5
+  spdPerLevel: 0.45
+  normalSkillName: "Linh H\u1EA7u K\xEDch"
+  normalSkillDesc: "T\u1EA5n c\xF4ng nhanh 1 k\u1EBB \u0111\u1ECBch h\xE0ng tr\u01B0\u1EDBc
+    g\xE2y 100% ATK."
+  rageSkillName: "Lo\u1EA1n C\xF4n X\xE9 Gi\xE1p"
+  rageSkillDesc: "Li\xEAn k\xEDch g\xE2y 195% ATK v\xE0 gi\u1EA3m 25% gi\xE1p trong
+    2 l\u01B0\u1EE3t."
+  rageMultiplier: 1.95
+  maxRage: 100
+  rageGainOnAttack: 50
+  normalSkill:
+    skillName: "Linh H\u1EA7u K\xEDch"
+    description: "T\u1EA5n c\xF4ng nhanh 1 k\u1EBB \u0111\u1ECBch h\xE0ng tr\u01B0\u1EDBc
+      g\xE2y 100% ATK."
+    icon: {fileID: 21300000, guid: 3b7a23e0c0b06aa4ba1356f7fe7bf5a9, type: 3}
+    targetType: 0
+    damageMultiplier: 1
+    effectType: 0
+    effectChance: 0
+    effectDuration: 0
+    effectValue: 0
+  rageSkill:
+    skillName: "Lo\u1EA1n C\xF4n X\xE9 Gi\xE1p"
+    description: "Li\xEAn k\xEDch g\xE2y 195% ATK v\xE0 gi\u1EA3m 25% gi\xE1p trong
+      2 l\u01B0\u1EE3t."
+    icon: {fileID: 21300000, guid: 07725ff7569e41b4e92d8c1848de1d89, type: 3}
+    targetType: 0
+    damageMultiplier: 1.95
+    effectType: 5
+    effectChance: 0.85
+    effectDuration: 2
+    effectValue: 0.25

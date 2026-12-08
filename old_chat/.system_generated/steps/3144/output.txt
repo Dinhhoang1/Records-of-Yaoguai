@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+editor	true	{"status":"ready","compiling":false,"domainReloadInProgress":false,"codeLoadCount":135,"autoRefresh":"enabled","playMode":"stopped","runInBackground":false,"lastHeartbeat":"2026-12-02T17:59:47.6965916Z","projectPath":"D:\\CompleteBuild\\GameCki","unityVersion":"6000.3.13f1","role":"main","instanceName":"Main Editor"}	
+Command	Success	Result	Parameters
+editor	true	{"enabled":true,"intervalMs":16,"persisted":true}	{"enabled":"true"}
+Command	Success	Result	Parameters
+script	true	{"result":"Synced: Assets/Scenes/mainscreen.unity\r\nSynced: Assets/Scenes/heroscreen.unity\r\nSynced: Assets/Scenes/dogiamscreen.unity\r\nSynced: Assets/Scenes/phubanscreen.unity\r\nSynced: Assets/Scenes/bagscreen.unity\r\nSynced: Assets/Scenes/sumscreen.unity\r\nSynced: Assets/Scenes/daocuscreen.unity\r\nSynced: Assets/Scenes/quascreen.unity\r\nOK: Synced bottom bar & icons across 8 scenes.\r\n","diagnostics":[],"compileMs":9846,"executeMs":11800,"assemblyName":"PipelineRunScript_SyncBottomBarsAllScenes_5e699e7fee7542c1b6cf00305b2b0d79"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\SyncBottomBarsAllScenes.cs","entry":"SyncBottomBarsAllScenes.Go"}
+Command	Success	Result	Parameters
+editor	true	{"enabled":false,"intervalMs":16,"persisted":true}	{"enabled":"false"}

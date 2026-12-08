@@ -1,0 +1,22 @@
+Hero hero_yeuho (Yêu Hổ) [SSR/Damage]: Lv1=(2585,476,135,82) Lv10+1=(4625,906,270,91)
+Hero hero_conhau (Côn Hầu) [R/Damage]: Lv1=(1363,249,74,66) Lv10+1=(2312,445,138,73)
+Hero hero_hoyeu (Hồ Yêu) [SSR/Control]: Lv1=(2530,426,135,90) Lv10+1=(4526,814,270,99)
+Hero hero_quancu (Quân Cù) [R/Tank]: Lv1=(1769,172,105,56) Lv10+1=(3013,304,205,63)
+Hero hero_ruayeu (Rùa Yêu) [R/Tank]: Lv1=(1769,172,105,56) Lv10+1=(3013,304,205,63)
+Hero hero_thantrung (Thần Trùng) [SSR/Support]: Lv1=(2915,394,156,83) Lv10+1=(5215,754,306,92)
+Hero hero_yeuke (Yêu Kê) [SR/Damage]: Lv1=(1880,348,101,74) Lv10+1=(3312,644,194,82)
+Hero hero_quanma (Quân Ma) [R/Damage]: Lv1=(1363,249,74,66) Lv10+1=(2312,445,138,73)
+Hero hero_macay (Ma Cây) [R/Tank]: Lv1=(1769,172,105,56) Lv10+1=(3013,304,205,63)
+Hero hero_mamecon (Ma Mẹ Con) [SSR/Support]: Lv1=(2915,394,156,83) Lv10+1=(5215,754,306,92)
+Hero hero_bachmuc (Bách Mục Quỷ) [SR/Control]: Lv1=(1840,312,101,81) Lv10+1=(3244,581,194,89)
+Hero hero_quydaxoa (Quỷ Dạ Xoa) [SSR/Damage]: Lv1=(2585,476,135,82) Lv10+1=(4625,906,270,91)
+Hero hero_quytannuong (Quỷ Tân Nương) [SSR/Control]: Lv1=(2530,426,135,90) Lv10+1=(4526,814,270,99)
+RarityCounts: SSR=6, SR=2, R=5
+Monster monster_lanyeu (Lân Yêu) [Elite, scale=1.42]: Lv5=(4901,415,150,70) Lv10=(7221,581,212,72)
+Monster monster_yeuco (Yêu Cò) [Normal, scale=0.85]: Lv5=(1270,193,66,61) Lv10=(1920,278,96,63)
+Monster monster_chuotquy (Chuột Quỷ) [Boss, scale=1.58]: Lv5=(8288,558,200,80) Lv10=(12173,785,281,82)
+Monster monster_quytuong (Quỷ Giáp Tướng) [Boss, scale=1.6]: Lv5=(9250,525,244,68) Lv10=(13412,738,339,70)
+CampaignBossStagesChecked=15
+Stage5ActiveEnemies=3 (E_2_monster_yeuco_2 cardSize=(152.86, 204.00))
+Stage10ActiveEnemies=5 (E_2_monster_yeuco_2 cardSize=(152.86, 204.00))
+TOTAL_ISSUES=0

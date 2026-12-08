@@ -1,0 +1,80 @@
+Created At: 2026-12-03T01:29:32+07:00
+Completed At: 2026-12-03T01:29:34+07:00
+Command exited with code 0.
+
+Command output:
+
+
+TimeCreated  : 12/3/2026 1:25:29 AM
+ProviderName : Microsoft-Windows-Security-SPP
+Id           : 16384
+Message      : Successfully scheduled Software Protection service for re-start at 2026-12-02T20:22:29Z. Reason: 
+               RulesEngine.
+
+TimeCreated  : 12/3/2026 1:24:59 AM
+ProviderName : Microsoft-Windows-Security-SPP
+Id           : 1040
+Message      : Hardware has changed from previous boot.
+                AppId=55c92734-d682-4d71-983e-d6ec3f16059f, SkuId=aa708397-8618-42de-b120-a44190ef456d.
+
+TimeCreated  : 12/3/2026 1:24:58 AM
+ProviderName : Microsoft-Windows-Security-SPP
+Id           : 16394
+Message      : Offline downlevel migration succeeded.
+
+TimeCreated  : 12/3/2026 1:23:08 AM
+ProviderName : Microsoft-Windows-Security-SPP
+Id           : 16384
+Message      : Successfully scheduled Software Protection service for re-start at 2026-12-02T20:22:08Z. Reason: 
+               RulesEngine.
+
+TimeCreated  : 12/3/2026 1:22:38 AM
+ProviderName : Microsoft-Windows-Security-SPP
+Id           : 8233
+Message      : The rules engine reported a failed VL activation attempt.
+               Reason:0x8007007B
+               AppId = 0ff1ce15-a989-479d-af46-f275c6370663, SkuId = 8d368fc1-9470-4be2-8d66-90e836cbb051
+               Trigger=TimerEvent
+
+TimeCreated  : 12/3/2026 1:22:37 AM
+ProviderName : Microsoft-Windows-Security-SPP
+Id           : 8230
+Message      : The rules engine successfully re-evaluated the schedule.
+               Kernel policies:
+               Security-SPP-Action-StateData (REG_SZ) =AppId=55c92734-d682-4d71-983e-d6ec3f16059f;GraceEndDate=2027/01/
+               04:15:23:37;LastConsumptionReason=0x4004fc04;LastNotificationId=Cleanup;LicenseState=SL_LICENSING_STATUS
+               _LICENSED;PartialProductKey=M4K7D;ProductKeyType=Retail:TB:Eval;SkuId=aa708397-8618-42de-b120-a44190ef45
+               6d;ruleId=379cccfb-d4e0-48fe-b0f2-0136097be147;uxDifferentiator=TIMEBASED_EVAL
+
+TimeCreated  : 12/3/2026 1:22:37 AM
+ProviderName : Microsoft-Windows-Security-SPP
+Id           : 16388
+Message      : The current time is 2026-12-02T18:22:37Z : 2026-12-02T18:22:37Z.
+
+TimeCreated  : 12/3/2026 1:22:37 AM
+ProviderName : Microsoft-Windows-Security-SPP
+Id           : 8230
+Message      : The rules engine successfully re-evaluated the schedule.
+               Kernel policies:
+               Security-SPP-Action-StateData (REG_SZ) =AppId=55c92734-d682-4d71-983e-d6ec3f16059f;GraceEndDate=2027/01/
+               04:15:23:37;LastConsumptionReason=0x4004fc04;LastNotificationId=Cleanup;LicenseState=SL_LICENSING_STATUS
+               _LICENSED;PartialProductKey=M4K7D;ProductKeyType=Retail:TB:Eval;SkuId=aa708397-8618-42de-b120-a44190ef45
+               6d;ruleId=379cccfb-d4e0-48fe-b0f2-0136097be147;uxDifferentiator=TIMEBASED_EVAL
+
+TimeCreated  : 12/3/2026 1:22:37 AM
+ProviderName : Microsoft-Windows-Security-SPP
+Id           : 16388
+Message      : The current time is 2026-12-02T18:22:37Z : 2026-12-02T18:22:37Z.
+
+TimeCreated  : 12/3/2026 1:22:37 AM
+ProviderName : Microsoft-Windows-Security-SPP
+Id           : 8230
+Message      : The rules engine successfully re-evaluated the schedule.
+               Kernel policies:
+               Security-SPP-Action-StateData (REG_SZ) =AppId=55c92734-d682-4d71-983e-d6ec3f16059f;GraceEndDate=2027/01/
+               04:15:23:37;LastConsumptionReason=0x4004fc04;LastNotificationId=Cleanup;LicenseState=SL_LICENSING_STATUS
+               _LICENSED;PartialProductKey=M4K7D;ProductKeyType=Retail:TB:Eval;SkuId=aa708397-8618-42de-b120-a44190ef45
+               6d;ruleId=379cccfb-d4e0-48fe-b0f2-0136097be147;uxDifferentiator=TIMEBASED_EVAL
+
+
+

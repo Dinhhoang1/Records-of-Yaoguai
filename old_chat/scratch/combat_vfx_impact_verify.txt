@@ -1,0 +1,3 @@
+NormalVFX: proj=True, silentWhileFlying=True, audioStartedOnImpact=True
+RageVFX: rageProj=True, rageBurst=True
+TOTAL_ISSUES=0

@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e7f404d31eb84281a9971e7fe75ed, type: 3}
+  m_Name: RarityConfig
+  m_EditorClassIdentifier: Assembly-CSharp::RarityConfigSO
+  entries:
+  - rarity: 0
+    label: N
+    primaryColor: {r: 0.65, g: 0.68, b: 0.72, a: 1}
+    textColor: {r: 1, g: 1, b: 1, a: 1}
+    cardFrameSprite: {fileID: -2919727871351929222, guid: 74b4fec3d32ba7244bab492926ac44ff, type: 3}
+    itemFrameSprite: {fileID: 21300000, guid: dcba3e7d0e7141c4da261267864e4f30, type: 3}
+    maxLevelCap: 100
+    baseHp: 1050
+    baseAtk: 155
+    baseDef: 60
+    baseSpd: 56
+    hpPerLevel: 55
+    atkPerLevel: 9
+    defPerLevel: 4
+    spdPerLevel: 0.35
+    breakthroughBonusPerTier: 0.15
+    starBonusPerStar: 0.1
+  - rarity: 1
+    label: R
+    primaryColor: {r: 0.24, g: 0.78, b: 0.74, a: 1}
+    textColor: {r: 0.82, g: 0.98, b: 0.96, a: 1}
+    cardFrameSprite: {fileID: -2919727871351929222, guid: 74b4fec3d32ba7244bab492926ac44ff, type: 3}
+    itemFrameSprite: {fileID: 21300000, guid: dcba3e7d0e7141c4da261267864e4f30, type: 3}
+    maxLevelCap: 100
+    baseHp: 1450
+    baseAtk: 215
+    baseDef: 82
+    baseSpd: 64
+    hpPerLevel: 75
+    atkPerLevel: 13
+    defPerLevel: 6
+    spdPerLevel: 0.45
+    breakthroughBonusPerTier: 0.16
+    starBonusPerStar: 0.11
+  - rarity: 2
+    label: SR
+    primaryColor: {r: 0.7, g: 0.38, b: 0.95, a: 1}
+    textColor: {r: 0.95, g: 0.85, b: 1, a: 1}
+    cardFrameSprite: {fileID: -8213331954945822832, guid: ba54fb19902a698439c4ce2d62941512, type: 3}
+    itemFrameSprite: {fileID: 21300000, guid: dcba3e7d0e7141c4da261267864e4f30, type: 3}
+    maxLevelCap: 100
+    baseHp: 2000
+    baseAtk: 300
+    baseDef: 112
+    baseSpd: 72
+    hpPerLevel: 110
+    atkPerLevel: 19
+    defPerLevel: 8
+    spdPerLevel: 0.55
+    breakthroughBonusPerTier: 0.18
+    starBonusPerStar: 0.12
+  - rarity: 3
+    label: SSR
+    primaryColor: {r: 1, g: 0.68, b: 0.16, a: 1}
+    textColor: {r: 1, g: 0.94, b: 0.72, a: 1}
+    cardFrameSprite: {fileID: -8550064238593897392, guid: 22ee27dd7fbfcc342baeb9ec753e0ede, type: 3}
+    itemFrameSprite: {fileID: 21300000, guid: dcba3e7d0e7141c4da261267864e4f30, type: 3}
+    maxLevelCap: 100
+    baseHp: 2750
+    baseAtk: 410
+    baseDef: 150
+    baseSpd: 80
+    hpPerLevel: 150
+    atkPerLevel: 27
+    defPerLevel: 11
+    spdPerLevel: 0.65
+    breakthroughBonusPerTier: 0.2
+    starBonusPerStar: 0.14
+  - rarity: 4
+    label: UR
+    primaryColor: {r: 1, g: 0.28, b: 0.22, a: 1}
+    textColor: {r: 1, g: 0.9, b: 0.75, a: 1}
+    cardFrameSprite: {fileID: -8550064238593897392, guid: 22ee27dd7fbfcc342baeb9ec753e0ede, type: 3}
+    itemFrameSprite: {fileID: 21300000, guid: dcba3e7d0e7141c4da261267864e4f30, type: 3}
+    maxLevelCap: 100
+    baseHp: 3450
+    baseAtk: 510
+    baseDef: 185
+    baseSpd: 88
+    hpPerLevel: 190
+    atkPerLevel: 34
+    defPerLevel: 14
+    spdPerLevel: 0.75
+    breakthroughBonusPerTier: 0.22
+    starBonusPerStar: 0.16

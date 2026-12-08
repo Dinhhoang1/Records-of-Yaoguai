@@ -1,0 +1,227 @@
+﻿=== BUILD SETTINGS ===
+[0] enabled=True path=Assets/Scenes/loadingscene.unity
+[1] enabled=True path=Assets/Scenes/mainscreen.unity
+[2] enabled=True path=Assets/Scenes/heroscreen.unity
+[3] enabled=True path=Assets/Scenes/updatehero.unity
+[4] enabled=True path=Assets/Scenes/dogiamscreen.unity
+[5] enabled=True path=Assets/Scenes/sumscreen.unity
+[6] enabled=True path=Assets/Scenes/daocuscreen.unity
+[7] enabled=True path=Assets/Scenes/quascreen.unity
+[8] enabled=True path=Assets/Scenes/bagscreen.unity
+[9] enabled=True path=Assets/Scenes/phubanscreen.unity
+[10] enabled=True path=Assets/Scenes/MHoi1.unity
+[11] enabled=True path=Assets/Scenes/UICombat.unity
+
+=== SCENE AUDIT ===
+
+--- Scene: bagscreen (Assets/Scenes/bagscreen.unity) ---
+  Canvas 'Canvas': mode=ScreenSpaceCamera, scaler=ScaleWithScreenSize 1080x1920 match=1, ResponsiveScaler=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/BagPanel/TopTabs/Btn all activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/BagPanel/TopTabs/btn chess activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/BagPanel/TopTabs/Btn meter activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt1 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt2 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt3 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt4 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt5 activeSelf=True activeInHierarchy=True
+  [SCRIPT] BagFilterTabUI on Canvas/SafeArea/BagPanel | nullRefs=NONE
+  [SCRIPT] BottomTabManager on Canvas/SafeArea/Button | nullRefs=NONE
+  Summary: EventSystem=True, Canvas=True, ResponsiveScaler=True, SafeArea=True, Buttons=8 (0-persistent=8), MissingScripts=0, BrokenEvents=0, NullScrolls=0
+
+--- Scene: daocuscreen (Assets/Scenes/daocuscreen.unity) ---
+  Canvas 'Canvas': mode=ScreenSpaceCamera, scaler=ScaleWithScreenSize 1080x1920 match=1, ResponsiveScaler=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/shop/batyeu activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/shop/daocu activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/shop/qua activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt1 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt2 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt3 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt4 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt5 activeSelf=True activeInHierarchy=True
+  [SCRIPT] SubTabGroupManager on Canvas/SafeArea/shop | nullRefs=NONE
+  [SCRIPT] BottomTabManager on Canvas/SafeArea/Button | nullRefs=NONE
+  Summary: EventSystem=True, Canvas=True, ResponsiveScaler=True, SafeArea=True, Buttons=8 (0-persistent=8), MissingScripts=0, BrokenEvents=0, NullScrolls=0
+
+--- Scene: dogiamscreen (Assets/Scenes/dogiamscreen.unity) ---
+  Canvas 'Canvas': mode=ScreenSpaceCamera, scaler=ScaleWithScreenSize 1080x1920 match=1, ResponsiveScaler=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/yeuma activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/dogiam activeSelf=True activeInHierarchy=True
+  [BTN PERSISTENT] Canvas/SafeArea/XepTran -> GameObject.SetActive; GameObject.SetActive; GameObject.SetActive; 
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt1 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt2 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt3 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt4 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt5 activeSelf=True activeInHierarchy=True
+  [BTN PERSISTENT] Canvas/SafeArea/TranHinhBox/TranHinhSlot/Slot1/p1 -> GameObject.SetActive; 
+  [BTN PERSISTENT] Canvas/SafeArea/TranHinhBox/TranHinhSlot/Slot2/p2 -> GameObject.SetActive; 
+  [BTN PERSISTENT] Canvas/SafeArea/TranHinhBox/TranHinhSlot/Slot3/p3 -> GameObject.SetActive; 
+  [BTN PERSISTENT] Canvas/SafeArea/TranHinhBox/TranHinhSlot/Slot4/p4 -> GameObject.SetActive; 
+  [BTN PERSISTENT] Canvas/SafeArea/TranHinhBox/TranHinhSlot/Slot5/p5 -> GameObject.SetActive; 
+  [BTN PERSISTENT] Canvas/SafeArea/TranHinhBox/TranHinhSlot/Slot6/p6 -> GameObject.SetActive; 
+  [BTN PERSISTENT] Canvas/SafeArea/Close -> GameObject.SetActive; GameObject.SetActive; GameObject.SetActive; 
+  [SCRIPT] BottomTabManager on Canvas/SafeArea/Button | nullRefs=NONE
+  [SCRIPT] SubTabGroupManager on HeroSubTabManager | nullRefs=NONE
+  Summary: EventSystem=True, Canvas=True, ResponsiveScaler=True, SafeArea=True, Buttons=15 (0-persistent=7), MissingScripts=0, BrokenEvents=0, NullScrolls=0
+
+--- Scene: heroscreen (Assets/Scenes/heroscreen.unity) ---
+  Canvas 'Canvas': mode=ScreenSpaceCamera, scaler=ScaleWithScreenSize 1080x1920 match=1, ResponsiveScaler=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/yeuma activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/dogiam activeSelf=True activeInHierarchy=True
+  [BTN PERSISTENT] Canvas/SafeArea/XepTran -> GameObject.SetActive; GameObject.SetActive; GameObject.SetActive; 
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt1 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt2 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt3 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt4 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt5 activeSelf=True activeInHierarchy=True
+  [BTN PERSISTENT] Canvas/SafeArea/TranHinhBox/TranHinhSlot/Slot1/p1 -> GameObject.SetActive; 
+  [BTN PERSISTENT] Canvas/SafeArea/TranHinhBox/TranHinhSlot/Slot2/p2 -> GameObject.SetActive; 
+  [BTN PERSISTENT] Canvas/SafeArea/TranHinhBox/TranHinhSlot/Slot3/p3 -> GameObject.SetActive; 
+  [BTN PERSISTENT] Canvas/SafeArea/TranHinhBox/TranHinhSlot/Slot4/p4 -> GameObject.SetActive; 
+  [BTN PERSISTENT] Canvas/SafeArea/TranHinhBox/TranHinhSlot/Slot5/p5 -> GameObject.SetActive; 
+  [BTN PERSISTENT] Canvas/SafeArea/TranHinhBox/TranHinhSlot/Slot6/p6 -> GameObject.SetActive; 
+  [BTN PERSISTENT] Canvas/SafeArea/Close -> GameObject.SetActive; GameObject.SetActive; GameObject.SetActive; 
+  [SCRIPT] BottomTabManager on Canvas/SafeArea/Button | nullRefs=NONE
+  [SCRIPT] SubTabGroupManager on HeroSubTabManager | nullRefs=NONE
+  Summary: EventSystem=True, Canvas=True, ResponsiveScaler=True, SafeArea=True, Buttons=15 (0-persistent=7), MissingScripts=0, BrokenEvents=0, NullScrolls=0
+
+--- Scene: loadingscene (Assets/Scenes/loadingscene.unity) ---
+  Canvas 'Canvas': mode=ScreenSpaceCamera, scaler=ScaleWithScreenSize 1080x1920 match=1, ResponsiveScaler=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Vaogaem activeSelf=False activeInHierarchy=False
+  [SCRIPT] FloatingFlame on Canvas/bg/Flames/Flame_CyanLeft | nullRefs=NONE
+  [SCRIPT] FloatingFlame on Canvas/bg/Flames/Flame_VioletCenter | nullRefs=NONE
+  [SCRIPT] FloatingFlame on Canvas/bg/Flames/Flame_CyanRight | nullRefs=NONE
+  [SCRIPT] FloatingFlame on Canvas/bg/Flames/Flame_PurpleBig | nullRefs=NONE
+  [SCRIPT] FloatingFlame on Canvas/bg/Flames/Flame_RedBig | nullRefs=NONE
+  [SCRIPT] FloatingFlame on Canvas/bg/Flames/Flame_RedSmall | nullRefs=NONE
+  [SCRIPT] FloatingFlame on Canvas/bg/Flames/Flame_OrangeSmall | nullRefs=NONE
+  [SCRIPT] SpiritEmberSpawner on Canvas/bg/SpiritEmbers | nullRefs=NONE
+  [SCRIPT] LoadingManager on LoadingManager | nullRefs=NONE
+  Summary: EventSystem=True, Canvas=True, ResponsiveScaler=True, SafeArea=True, Buttons=1 (0-persistent=1), MissingScripts=0, BrokenEvents=0, NullScrolls=0
+
+--- Scene: mainscreen (Assets/Scenes/mainscreen.unity) ---
+  Canvas 'Canvas': mode=ScreenSpaceCamera, scaler=ScaleWithScreenSize 1080x1920 match=1, ResponsiveScaler=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/SettingBtnGroup/Setting activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt1 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt2 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt3 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt4 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt5 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/Panel activeSelf=False activeInHierarchy=False
+  [BTN 0 PERSISTENT] Canvas/setting/Button activeSelf=True activeInHierarchy=False
+  [SCRIPT] RuneGlowPulse on Canvas/bg/PillarRunes/Rune_LowerFarLeft | nullRefs=NONE
+  [SCRIPT] RuneGlowPulse on Canvas/bg/PillarRunes/Rune_LowerLeft | nullRefs=NONE
+  [SCRIPT] RuneGlowPulse on Canvas/bg/PillarRunes/Rune_LowerMid | nullRefs=NONE
+  [SCRIPT] RuneGlowPulse on Canvas/bg/PillarRunes/Rune_LowerRight | nullRefs=NONE
+  [SCRIPT] RuneGlowPulse on Canvas/bg/PillarRunes/Rune_UpperMid | nullRefs=NONE
+  [SCRIPT] RuneGlowPulse on Canvas/bg/PillarRunes/Rune_UpperRight | nullRefs=NONE
+  [SCRIPT] ScrollingMistLayer on Canvas/bg/DriftingMist/Mist_LowerValley | nullRefs=NONE
+  [SCRIPT] ScrollingMistLayer on Canvas/bg/DriftingMist/Mist_MidValley | nullRefs=NONE
+  [SCRIPT] ScrollingMistLayer on Canvas/bg/DriftingMist/Mist_UpperGorge | nullRefs=NONE
+  [SCRIPT] SpiritEmberSpawner on Canvas/bg/MainScreenEmbers | nullRefs=NONE
+  [SCRIPT] BottomTabManager on Canvas/SafeArea/Button | nullRefs=NONE
+  [SCRIPT] MainScreenUI on MainScreenController | nullRefs=NONE
+  Summary: EventSystem=True, Canvas=True, ResponsiveScaler=True, SafeArea=True, Buttons=8 (0-persistent=8), MissingScripts=0, BrokenEvents=0, NullScrolls=0
+
+--- Scene: MHoi1 (Assets/Scenes/MHoi1.unity) ---
+  Canvas 'Canvas': mode=ScreenSpaceCamera, scaler=ScaleWithScreenSize 1080x1920 match=1, ResponsiveScaler=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Map/Scroll View/Viewport/Content/Stage1 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Map/Scroll View/Viewport/Content/stage2 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Map/Scroll View/Viewport/Content/3 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Map/Scroll View/Viewport/Content/4 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Map/Scroll View/Viewport/Content/5 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Map/Scroll View/Viewport/Content/6 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Map/Scroll View/Viewport/Content/7 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Map/Scroll View/Viewport/Content/8 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Map/Scroll View/Viewport/Content/9 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Map/Scroll View/Viewport/Content/10 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/StarRewardBox/StarRewardBar/ChestGrp/Chest 10 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/StarRewardBox/StarRewardBar/ChestGrp/Chest 10 (1) activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/StarRewardBox/StarRewardBar/ChestGrp/Chest 10 (2) activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/BackButton activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/ChestRewardPopup/Button activeSelf=True activeInHierarchy=False
+  [SCRIPT] SceneBackButton on Canvas/SafeArea/BackButton | nullRefs=NONE
+  [SCRIPT] StageSelectManager on StageSelectManager | nullRefs=NONE
+  [SCRIPT] StageChestUI on StageChestController | nullRefs=NONE
+  Summary: EventSystem=True, Canvas=True, ResponsiveScaler=True, SafeArea=True, Buttons=15 (0-persistent=15), MissingScripts=0, BrokenEvents=0, NullScrolls=0
+
+--- Scene: phubanscreen (Assets/Scenes/phubanscreen.unity) ---
+  Canvas 'Canvas': mode=ScreenSpaceCamera, scaler=ScaleWithScreenSize 1080x1920 match=1, ResponsiveScaler=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Map/Scroll View/Viewport/Content/total map/map1 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Map/Scroll View/Viewport/Content/total map/map1 (1) activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Map/Scroll View/Viewport/Content/total map/map1 (2) activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Map/Scroll View/Viewport/Content/total map/map1 (3) activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Map/Scroll View/Viewport/Content/total map/map1 (4) activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Map/Scroll View/Viewport/Content/total map/map1 (5) activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Map/Scroll View/Viewport/Content/total map/map1 (6) activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Map/Scroll View/Viewport/Content/total map/map1 (7) activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Map/Scroll View/Viewport/Content/total map/map1 (8) activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Map/Scroll View/Viewport/Content/total map/map1 (9) activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Map/Scroll View/Viewport/Content/total map/map1 (10) activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Map/Scroll View/Viewport/Content/total map/map1 (11) activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Map/Scroll View/Viewport/Content/total map/map1 (12) activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Map/Scroll View/Viewport/Content/total map/map1 (13) activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Map/Scroll View/Viewport/Content/total map/map1 (14) activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt1 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt2 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt3 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt4 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt5 activeSelf=True activeInHierarchy=True
+  [SCRIPT] BottomTabManager on Canvas/SafeArea/Button | nullRefs=NONE
+  [SCRIPT] PhuBanManager on PhuBanManager | nullRefs=NONE
+  Summary: EventSystem=True, Canvas=True, ResponsiveScaler=True, SafeArea=True, Buttons=20 (0-persistent=20), MissingScripts=0, BrokenEvents=0, NullScrolls=0
+
+--- Scene: quascreen (Assets/Scenes/quascreen.unity) ---
+  Canvas 'Canvas': mode=ScreenSpaceCamera, scaler=ScaleWithScreenSize 1080x1920 match=1, ResponsiveScaler=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/PackScrollView/Viewport/Content/PackKNB/Button activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/shop/batyeu activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/shop/daocu activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/shop/qua activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt1 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt2 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt3 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt4 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt5 activeSelf=True activeInHierarchy=True
+  [SCRIPT] SubTabGroupManager on Canvas/SafeArea/shop | nullRefs=NONE
+  [SCRIPT] BottomTabManager on Canvas/SafeArea/Button | nullRefs=NONE
+  Summary: EventSystem=True, Canvas=True, ResponsiveScaler=True, SafeArea=True, Buttons=9 (0-persistent=9), MissingScripts=0, BrokenEvents=0, NullScrolls=0
+
+--- Scene: sumscreen (Assets/Scenes/sumscreen.unity) ---
+  Canvas 'Canvas': mode=ScreenSpaceCamera, scaler=ScaleWithScreenSize 1080x1920 match=1, ResponsiveScaler=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/SumButton/sum1 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/SumButton/sumx10 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/shop/batyeu activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/shop/daocu activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/shop/qua activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt1 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt2 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt3 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt4 activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/Button/bt5 activeSelf=True activeInHierarchy=True
+  [SCRIPT] SubTabGroupManager on Canvas/SafeArea/shop | nullRefs=NONE
+  [SCRIPT] BottomTabManager on Canvas/SafeArea/Button | nullRefs=NONE
+  Summary: EventSystem=True, Canvas=True, ResponsiveScaler=True, SafeArea=True, Buttons=10 (0-persistent=10), MissingScripts=0, BrokenEvents=0, NullScrolls=0
+
+--- Scene: UICombat (Assets/Scenes/UICombat.unity) ---
+  Canvas 'Canvas': mode=ScreenSpaceOverlay, scaler=ScaleWithScreenSize 1080x1920 match=1, ResponsiveScaler=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/TopHUD/PauseButton activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/BottomHUD/SpeedButton activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/BottomHUD/SkipButton activeSelf=True activeInHierarchy=True
+  [BTN 0 PERSISTENT] Canvas/SafeArea/PauseUI/CloseBtn activeSelf=True activeInHierarchy=False
+  [BTN 0 PERSISTENT] Canvas/SafeArea/PauseUI/BackToMap activeSelf=True activeInHierarchy=False
+  [BTN 0 PERSISTENT] Canvas/SafeArea/PauseUI/ContinueBtn activeSelf=True activeInHierarchy=False
+  [SCRIPT] CombatSceneUI on CombatController | nullRefs=NONE
+  Summary: EventSystem=True, Canvas=True, ResponsiveScaler=True, SafeArea=True, Buttons=6 (0-persistent=6), MissingScripts=0, BrokenEvents=0, NullScrolls=0
+
+--- Scene: updatehero (Assets/Scenes/updatehero.unity) ---
+  Canvas 'Canvas': mode=ScreenSpaceCamera, scaler=ScaleWithScreenSize 1080x1920 match=1, ResponsiveScaler=True
+  [BTN PERSISTENT] Canvas/SafeArea/Equip/EquipmentSlot/Button -> AudioSource.Play; 
+  [BTN PERSISTENT] Canvas/SafeArea/Equip/EquipmentSlot/Button (1) -> AudioSource.Play; 
+  [BTN PERSISTENT] Canvas/SafeArea/Equip/EquipmentSlot/Button (2) -> AudioSource.Play; 
+  [BTN PERSISTENT] Canvas/SafeArea/Equip/EquipmentSlot/Button (3) -> AudioSource.Play; 
+  [BTN PERSISTENT] Canvas/SafeArea/UpgradePanelAndStats/UpgradePanel/LvUp -> AudioSource.Play; 
+  [BTN PERSISTENT] Canvas/SafeArea/UpgradePanelAndStats/UpgradePanel/Break -> AudioSource.Play; 
+  [BTN PERSISTENT] Canvas/SafeArea/HeroHUD/Previous -> AudioSource.Play; 
+  [BTN PERSISTENT] Canvas/SafeArea/HeroHUD/Next -> AudioSource.Play; 
+  [BTN 0 PERSISTENT] Canvas/SafeArea/TopHUD/Btn_Back activeSelf=True activeInHierarchy=True
+  [SCRIPT] SceneBackButton on Canvas/SafeArea/TopHUD/Btn_Back | nullRefs=NONE
+  Summary: EventSystem=True, Canvas=True, ResponsiveScaler=True, SafeArea=True, Buttons=9 (0-persistent=1), MissingScripts=0, BrokenEvents=0, NullScrolls=0

@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+editor	true	{"enabled":true,"intervalMs":16,"persisted":true}	{"enabled":"true"}
+Command	Success	Result	Parameters
+script	true	{"result":"Fixed & saved Assets/Scenes/mainscreen.unity\r\nUpdated NoWrap+AutoSize in Assets/Scenes/heroscreen.unity\r\nUpdated NoWrap+AutoSize in Assets/Scenes/dogiamscreen.unity\r\nUpdated NoWrap+AutoSize in Assets/Scenes/phubanscreen.unity\r\nUpdated NoWrap+AutoSize in Assets/Scenes/bagscreen.unity\r\nUpdated NoWrap+AutoSize in Assets/Scenes/sumscreen.unity\r\nUpdated NoWrap+AutoSize in Assets/Scenes/daocuscreen.unity\r\nUpdated NoWrap+AutoSize in Assets/Scenes/quascreen.unity\r\nUpdated NoWrap+AutoSize in Assets/Scenes/updatehero.unity\r\nUpdated NoWrap+AutoSize in Assets/Scenes/MHoi1.unity\r\n","diagnostics":[],"compileMs":350,"executeMs":10405,"assemblyName":"PipelineRunScript_FixTopResourcePills_b6063d93f4af4bdcb00bb13f5ae540a3"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\FixTopResourcePills.cs","entry":"FixTopResourcePills.Go"}
+Command	Success	Result	Parameters
+editor	true	{"enabled":false,"intervalMs":16,"persisted":true}	{"enabled":"false"}

@@ -1,0 +1,119 @@
+Created At: 2026-12-01T22:35:02+07:00
+Completed At: 2026-12-01T22:35:04+07:00
+Command exited with code 0.
+
+Command output:
+=== MHoi1.unity ===
+  GOs (107): Image, ChestRewardPopup, Image (2), Content, StarGrp, TapSoundManager, StarGrp, 6, Image (2), Image (2), StarGrp, StageLabel, MilestoneText, Image, Image (1), lcvangbvac, Image (1), Redot, Image (1), Image (2), Stage1, Image (1), Chest 10 (1), Image, Image (2), Image (1), ProgressFill, StageLabel, Image (2), MilestoneText, bg, Chest 10, Canvas, Image (2), Main Camera, Global Light 2D, EventSystem, Text (TMP), Image, StageLabel, 3, Image, PopupBox, iconpw, StageLabel, Redot, StageLabel, StarGrp, StarCountGrp, vip
+    ... (+57 more)
+  TMP Texts (19): ['"L\\xE2n Y\\xEAu"', '30', '"Chu\\u1ED9t Qu\\u1EF7 "', "'20", '"\\u1EA4n b\\u1EA5t k\\xEC \\u0111\\u1EC3 tho\\xE1t "', '"Y\\xEAu C\\xF2"', '"Y\\xEAu C\\xF2"', '"Y\\xEAu C\\xF2"', "'VIP 1 '", "'123456789", '"Y\\xEAu C\\xF2"', '10', '"Y\\xEAu C\\xF2"', "'123456789", '"Y\\xEAu C\\xF2"', '"Y\\xEAu C\\xF2"', '0/30', "'123456789", '"Y\\xEAu C\\xF2"']
+  Scripts: ['Assets/Scripts/GlobalTapSound.cs', 'pkg:01614664', 'pkg:073797af', 'pkg:0cd44c10', 'pkg:1aa08ab6', 'pkg:30649d3a', 'pkg:31a19414', 'pkg:3312d773', 'pkg:4e29b1a8', 'pkg:76c392e4', 'pkg:a79441f3', 'pkg:dc42784c', 'pkg:f4688fdb', 'pkg:fe87c0e1']
+  Canvases: 1, ScrollRects: 1, OnClicks: ['m_Mode: 1', 'SetActive'], Videos: 0, Animators: 1, AudioSources: 2
+=== UICombat.unity ===
+  GOs (32): ContinueBtn, BottomHUD, Main Camera, PopupBox, BackToMap, TopHUD, Text (TMP), Image, PlayerTeam, bgUI, StageNameText, Text (TMP), CloseBtn, RewardGrid, PauseUI, Battlefield, SpeedButton, pausebg, ResultPopup, RoundText, PauseButton, DamageTextSpawn, Global Light 2D, SkipButton, StarPB, Image, EnemyTeam, bg, DamageTextSpawn, Canvas, Image, EventSystem
+  TMP Texts (4): ['"\\u1EA4n b\\u1EA5t k\\xEC \\u0111\\u1EC3 tho\\xE1t"', '"H\\u1ED3i 1 - \\u1EA2i 1"', '"Chi\\u1EBFn Th\\u1EAFng"', '"Hi\\u1EC7p 1/20"']
+  Scripts: ['pkg:01614664', 'pkg:073797af', 'pkg:0cd44c10', 'pkg:30649d3a', 'pkg:4e29b1a8', 'pkg:76c392e4', 'pkg:8a869552', 'pkg:dc42784c', 'pkg:f4688fdb', 'pkg:fe87c0e1']
+  Canvases: 1, ScrollRects: 0, OnClicks: ['SetActive', 'm_Mode: 1', 'SetActive', 'SetActive'], Videos: 0, Animators: 0, AudioSources: 0
+=== bagscreen.unity ===
+  GOs (46): Text (Legacy), Content, lcvangbvac, Btn all, Text (TMP), Image, hero, bg, Text (Legacy), Canvas, Text (Legacy), Main Camera, Button, Global Light 2D, Text (Legacy), EventSystem, bt2, iconpw, mainscreen, item Scroll View, btn chess, vip, Viewport, Text (TMP), TopTabs, vang, Text (TMP), Text (TMP), bac, Text (Legacy), bag, bg, sum, lc, phuban, bt4, bt1, ic, ic, musicbg, text, bt5, BagPanel, Image, bt3, Btn meter
+  TMP Texts (7): ['"T\\u1EA5t C\\u1EA3 "', "'VIP 1 '", "'123456789", '"Nguy\\xEAn Li\\u1EC7u"', '"V\\u1EADt Ph\\u1EA9m"', "'123456789", "'123456789"]
+  Scripts: ['pkg:01614664', 'pkg:073797af', 'pkg:0cd44c10', 'pkg:1aa08ab6', 'pkg:30649d3a', 'pkg:31a19414', 'pkg:3245ec92', 'pkg:4e29b1a8', 'pkg:59f81469', 'pkg:5f7201a1', 'pkg:76c392e4', 'pkg:a79441f3', 'pkg:dc42784c', 'pkg:f4688fdb', 'pkg:fe87c0e1']
+  Canvases: 1, ScrollRects: 1, OnClicks: [], Videos: 0, Animators: 1, AudioSources: 1
+=== daocuscreen.unity ===
+  GOs (46): Text (Legacy), TapSoundManager, Text (TMP), lcvangbvac, batyeu, Text (TMP), Scroll View, Image, Viewport, hero, bg, Text (Legacy), Canvas, Text (Legacy), Main Camera, Button, Global Light 2D, Text (Legacy), EventSystem, bt2, iconpw, mainscreen, daocu, vip, Text (TMP), bg, vang, bac, Text (Legacy), bag, qua, shop, bg, sum, lc, Text (TMP), phuban, bt4, bt1, ic, ic, Content, musicbg, text, bt5, bt3
+  TMP Texts (7): ['"Qu\\xE0"', '"\\u0110\\u1EA1o c\\u1EE5\\n"', "'VIP 1 '", "'123456789", "'123456789", '"B\\u1EAFt Y\\xEAu"', "'123456789"]
+  Scripts: ['Assets/Scripts/GlobalTapSound.cs', 'pkg:01614664', 'pkg:073797af', 'pkg:0cd44c10', 'pkg:1aa08ab6', 'pkg:30649d3a', 'pkg:31a19414', 'pkg:3245ec92', 'pkg:4e29b1a8', 'pkg:59f81469', 'pkg:5f7201a1', 'pkg:76c392e4', 'pkg:a79441f3', 'pkg:cfabb044', 'pkg:dc42784c', 'pkg:f4688fdb', 'pkg:fe87c0e1']
+  Canvases: 1, ScrollRects: 1, OnClicks: [], Videos: 0, Animators: 1, AudioSources: 2
+=== dogiamscreen.unity ===
+  GOs (68): Text (Legacy), XepTran, Slot4, p5, TapSoundManager, lcvangbvac, p2, Content, Viewport, Image, hero, Text (TMP), bg, HeroStor, Text (Legacy), Canvas, Text (Legacy), Main Camera, Button, Global Light 2D, TranHinhSlot, Text (Legacy), EventSystem, Panel (1), bt2, iconpw, Content, Panel, Text (TMP), mainscreen, vip, p6, Text (TMP), bg, yeuma, p3, vang, Slot6, Scroll View, bac, Viewport, Slot3, Unowned, Text (Legacy), dogiam, bag, bg, sum, TranHinhBox, lc
+    ... (+18 more)
+  TMP Texts (6): ['"\\u0110\\u1ED3 gi\\xE1m "', '"Y\\xEAu Ma "', "'VIP 1 '", "'123456789", "'123456789", "'123456789"]
+  Scripts: ['Assets/Scripts/GlobalTapSound.cs', 'pkg:01614664', 'pkg:073797af', 'pkg:0cd44c10', 'pkg:1aa08ab6', 'pkg:30649d3a', 'pkg:31a19414', 'pkg:3245ec92', 'pkg:3312d773', 'pkg:4e29b1a8', 'pkg:59f81469', 'pkg:5f7201a1', 'pkg:76c392e4', 'pkg:8a869552', 'pkg:a79441f3', 'pkg:dc42784c', 'pkg:ef8b9689', 'pkg:f4688fdb', 'pkg:fe87c0e1']
+  Canvases: 1, ScrollRects: 2, OnClicks: ['SetActive', 'SetActive', 'SetActive', 'SetActive', 'SetActive', 'SetActive', 'SetActive', 'SetActive', 'SetActive', 'SetActive', 'SetActive', 'SetActive'], Videos: 0, Animators: 1, AudioSources: 2
+=== heroscreen.unity ===
+  GOs (73): Text (Legacy), UnownedGrid, HeroStorage, Slot3, TapSoundManager, lcvangbvac, Content, p1, Viewport, Image, Close, hero, Text (TMP), bg, Text (Legacy), Divider, Canvas, Text (Legacy), test2, Main Camera, Button, Global Light 2D, Text (Legacy), Slot1, EventSystem, Slot6, bt2, TranHinhBox, iconpw, Panel, Text (TMP), Panel, mainscreen, vip, TranHinhSlot, Text (TMP), bg, yeuma, Content, vang, Scroll View, bac, Slot4, Text (Legacy), p5, dogiam, bag, Slot5, HeroStor, bg
+    ... (+23 more)
+  TMP Texts (7): ['"\\u0110\\u1ED3 gi\\xE1m "', '"Y\\xEAu Ma "', "'VIP 1 '", "'123456789", "'123456789", '"Ch\\u01B0a s\\u1EDF h\\u1EEFu "', "'123456789"]
+  Scripts: ['Assets/Scripts/GlobalTapSound.cs', 'pkg:01614664', 'pkg:073797af', 'pkg:0cd44c10', 'pkg:1aa08ab6', 'pkg:30649d3a', 'pkg:306cc8c2', 'pkg:31a19414', 'pkg:3245ec92', 'pkg:3312d773', 'pkg:4e29b1a8', 'pkg:59f81469', 'pkg:5f7201a1', 'pkg:76c392e4', 'pkg:8a869552', 'pkg:a79441f3', 'pkg:dc42784c', 'pkg:ef8b9689', 'pkg:f4688fdb', 'pkg:fe87c0e1']
+  Canvases: 1, ScrollRects: 2, OnClicks: ['SetActive', 'SetActive', 'SetActive', 'SetActive', 'SetActive', 'SetActive', 'SetActive', 'SetActive', 'SetActive', 'SetActive', 'SetActive', 'SetActive'], Videos: 0, Animators: 1, AudioSources: 2
+=== loadingscene.unity ===
+  GOs (12): EventSystem, Canvas, gamenaem, loading, Main Camera, Global Light 2D, clicksound, Text (TMP), musicbg, Vaogaem, bg, Text (TMP)
+  TMP Texts (3): ['"Y\\xEAu \\nMa \\nL\\u1EE5c "', '"V\\xE0o game"', 'Loading...']
+  Scripts: ['pkg:01614664', 'pkg:073797af', 'pkg:0cd44c10', 'pkg:4e29b1a8', 'pkg:76c392e4', 'pkg:a79441f3', 'pkg:dc42784c', 'pkg:f4688fdb', 'pkg:fe87c0e1']
+  Canvases: 1, ScrollRects: 0, OnClicks: ['Play'], Videos: 0, Animators: 0, AudioSources: 2
+=== mainscreen.unity ===
+  GOs (79): Text (TMP), Text (Legacy), borderglow4, Fill Area, borderglow5, theluc, AvaBg, icon, TaiNguyen, theluc, Image, borderglow3, Text (Legacy), Text (TMP) (1), Frame_Main, sum, ava, vang, Khungnen, setting, name, hero, GameMusic, Text (Legacy), Handle Slide Area, Canvas, Text (Legacy), Main Camera, Text, Button, Global Light 2D, bac, Text (Legacy), EventSystem, bt2, borderglow2, thanh exp, bac, vang, mainscreen, bac, Fill, exp, Setting, hoatluc, Handle, bg, Text (TMP) (1), Text (TMP), Text (TMP)
+    ... (+29 more)
+  TMP Texts (12): ['"C\\xE0i \\u0111\\u1EB7t"', '"\\xC2m thanh game "', 'Name', '999999', '"100 v\\u1EA1n "', "'9999999999", '"C\\xE0i \\u0111\\u1EB7t"', '88', '"Nh\\u1EA1c n\\u1EC1n"', "'60/60", 'Lv.', '100/100']
+  Scripts: ['Assets/Scripts/GlobalTapSound.cs', 'pkg:01614664', 'pkg:073797af', 'pkg:0cd44c10', 'pkg:30649d3a', 'pkg:315d5fa1', 'pkg:4e29b1a8', 'pkg:5f7201a1', 'pkg:67db9e8f', 'pkg:76c392e4', 'pkg:a79441f3', 'pkg:cfabb044', 'pkg:dc42784c', 'pkg:e19747de', 'pkg:f4688fdb', 'pkg:fe87c0e1']
+  Canvases: 1, ScrollRects: 0, OnClicks: ['SetActive', 'SetActive', 'SetActive', 'SetActive'], Videos: 0, Animators: 0, AudioSources: 2
+=== phubanscreen.unity ===
+  GOs (92): map1 (3), Text (Legacy), Content, TapSoundManager, Text (TMP), map1 (1), map1 (13), lcvangbvac, Sliding Area, map1 (7), map1 (14), total map, Image, Image, map1 (5), Image, Image, hero, Text (TMP), bg, Text (Legacy), Text (TMP), Canvas, Text (Legacy), Main Camera, Button, Global Light 2D, Text (Legacy), EventSystem, Image, bt2, iconpw, Image, Handle, mainscreen, Text (TMP), vip, Text (TMP), map1 (11), map1 (6), map1 (10), Text (TMP), Handle, bg, Text (TMP), Text (TMP), Image, vang, Text (TMP), bac
+    ... (+42 more)
+  TMP Texts (19): ['"H\\u1ED3i 13"', '"H\\u1ED3i 8"', '"H\\u1ED3i 9"', '"H\\u1ED3i 10"', "'VIP 1 '", '"H\\u1ED3i 3"', "'123456789", '"H\\u1ED3i 1"', '"H\\u1ED3i 7"', '"H\\u1ED3i 2\\n"', '"H\\u1ED3i 4"', '"H\\u1ED3i 6"', '"H\\u1ED3i 5"', '"H\\u1ED3i 12"', '"H\\u1ED3i 111"', "'123456789", '"H\\u1ED3i 14"', "'123456789", '"H\\u1ED3i 15"']
+  Scripts: ['Assets/Scripts/GlobalTapSound.cs', 'pkg:01614664', 'pkg:073797af', 'pkg:0cd44c10', 'pkg:1aa08ab6', 'pkg:2a4db7a1', 'pkg:30649d3a', 'pkg:31a19414', 'pkg:3312d773', 'pkg:4e29b1a8', 'pkg:5f7201a1', 'pkg:76c392e4', 'pkg:a79441f3', 'pkg:dc42784c', 'pkg:f4688fdb', 'pkg:fe87c0e1']
+  Canvases: 1, ScrollRects: 1, OnClicks: [], Videos: 0, Animators: 1, AudioSources: 2
+=== quascreen.unity ===
+  GOs (47): Text (Legacy), TapSoundManager, Text (TMP), lcvangbvac, batyeu, Content, Text (TMP), Image, hero, bg, Text (Legacy), Canvas, Text (Legacy), Main Camera, Button, Global Light 2D, Text (Legacy), EventSystem, bt2, iconpw, mainscreen, daocu, vip, Text (TMP), bg, PackScrollView, vang, bac, Text (Legacy), bag, qua, shop, bg, sum, lc, Text (TMP), phuban, bg (1), bt4, bt1, ic, ic, musicbg, text, bt5, bt3, Viewport
+  TMP Texts (7): ['"Qu\\xE0 KNB "', '"\\u0110\\u1EA1o c\\u1EE5\\n"', "'VIP 1 '", "'123456789", "'123456789", '"B\\u1EAFt Y\\xEAu"', "'123456789"]
+  Scripts: ['Assets/Scripts/GlobalTapSound.cs', 'pkg:01614664', 'pkg:073797af', 'pkg:0cd44c10', 'pkg:1aa08ab6', 'pkg:30649d3a', 'pkg:31a19414', 'pkg:3245ec92', 'pkg:4e29b1a8', 'pkg:5f7201a1', 'pkg:76c392e4', 'pkg:8a869552', 'pkg:a79441f3', 'pkg:cfabb044', 'pkg:dc42784c', 'pkg:f4688fdb', 'pkg:fe87c0e1']
+  Canvases: 1, ScrollRects: 1, OnClicks: [], Videos: 0, Animators: 1, AudioSources: 2
+=== sumscreen.unity ===
+  GOs (71): Icon sum, Text (Legacy), TapSoundManager, Text (TMP), Label, solgsum, SummonResultPopup, lcvangbvac, Toggle, Label, batyeu, Text (TMP), Text (TMP), Checkmark, Image, charsum, hero, bg, Text (Legacy), Canvas, Text (Legacy), Main Camera, Button, Global Light 2D, Text (Legacy), Text (TMP), x1, Text (TMP), EventSystem, SumButton, bt2, iconpw, Checkmark, Text (TMP), Text (TMP), mainscreen, daocu, vip, Text (TMP), Background, bg, x1 (1), x10(2), sum1, vang, bac, Text (Legacy), bag, qua, shop
+    ... (+21 more)
+  TMP Texts (12): ['"Qu\\xE0"', "'1/1", '"\\u0110\\u1EA1o c\\u1EE5\\n"', "'10/10", '"B\\u1EAFt Y\\xEAu 1 l\\u1EA7n "', '"Ch\\xFAc M\\u1EEBng Nh\\u1EADn \\u0110\\u01B0\\u1EE3c "', '"B\\u1EAFt Y\\xEAu 10 l\\u1EA7n "', "'VIP 1 '", "'123456789", "'123456789", '"B\\u1EAFt Y\\xEAu"', "'123456789"]
+  Scripts: ['Assets/Scripts/GlobalTapSound.cs', 'pkg:01614664', 'pkg:073797af', 'pkg:0cd44c10', 'pkg:30649d3a', 'pkg:4e29b1a8', 'pkg:5f7201a1', 'pkg:76c392e4', 'pkg:8a869552', 'pkg:9085046f', 'pkg:a79441f3', 'pkg:cfabb044', 'pkg:dc42784c', 'pkg:f4688fdb', 'pkg:fe87c0e1']
+  Canvases: 1, ScrollRects: 0, OnClicks: [], Videos: 0, Animators: 1, AudioSources: 2
+=== updatehero.unity ===
+  GOs (60): Text (TMP), Btn_Back, StatBox, Text (TMP), HeroStats, Text (TMP), Previous, TopHUD, Text (TMP), UpLVAndBreak, lcvangbvac, bg2, Break, Char, Text (TMP), UpgradePanelAndStats, Attack, Image, Image, bg, Canvas, Main Camera, Global Light 2D, EventSystem, ResourceGroup, Text (TMP), Lv, iconpw, Text (TMP), vip, Image, Text (TMP), Text (TMP), bg, Speed, BreakStone, HP, vang, Back, HeroHUD, bac, HeroStage, Equip, LvUp, UpgradePanel, EXP, bg, Text (TMP), lc, Next
+    ... (+10 more)
+  TMP Texts (16): ['"\\u0110\\u1ED9t ph\\xE1"', '1000/1M', "'2000", "'10000", '1M', '"Y\\xEAu H\\u1ED5 "', '100/100', '5000', "'VIP 1 '", '50/5000', "'123456789", '67', "'123456789", '"N\\xE2ng c\\u1EA5p "', "'500", "'123456789"]
+  Scripts: ['pkg:01614664', 'pkg:073797af', 'pkg:0cd44c10', 'pkg:30649d3a', 'pkg:4e29b1a8', 'pkg:76c392e4', 'pkg:8a869552', 'pkg:a79441f3', 'pkg:cfabb044', 'pkg:dc42784c', 'pkg:f4688fdb', 'pkg:fe87c0e1']
+  Canvases: 1, ScrollRects: 0, OnClicks: ['Play', 'Play', 'Play', 'Play', 'Play'], Videos: 0, Animators: 1, AudioSources: 3
+=== EquipmentSlot.prefab ===
+  GOs (9): Button (3), Image, Button (1), Image, Button (2), Image, EquipmentSlot, Button, Image
+  Scripts: ['pkg:4e29b1a8', 'pkg:8a869552', 'pkg:cfabb044', 'pkg:fe87c0e1']
+  Canvases: 0, ScrollRects: 0, OnClicks: [], Videos: 0, Animators: 0, AudioSources: 0
+=== HeroCard.prefab ===
+  GOs (2): Text (TMP), HeroCard
+  TMP Texts (1): ['100']
+  Scripts: ['pkg:f4688fdb', 'pkg:fe87c0e1']
+  Canvases: 0, ScrollRects: 0, OnClicks: [], Videos: 0, Animators: 0, AudioSources: 0
+=== HeroDoGiam.prefab ===
+  GOs (2): HeroDoGiam, Text (TMP)
+  TMP Texts (1): ['"Ch\\u01B0a s\\u1EDF h\\u1EEFu"']
+  Scripts: ['pkg:f4688fdb', 'pkg:fe87c0e1']
+  Canvases: 0, ScrollRects: 0, OnClicks: [], Videos: 0, Animators: 0, AudioSources: 0
+=== HeroStor1.prefab ===
+  GOs (2): HeroStor1, Image
+  Scripts: ['pkg:fe87c0e1']
+  Canvases: 0, ScrollRects: 0, OnClicks: [], Videos: 0, Animators: 0, AudioSources: 0
+=== HeroSumResult.prefab ===
+  GOs (1): HeroSumResult
+  Scripts: ['pkg:fe87c0e1']
+  Canvases: 0, ScrollRects: 0, OnClicks: [], Videos: 0, Animators: 0, AudioSources: 0
+=== ItemRow.prefab ===
+  GOs (9): Image, DescText, NameText, ItemRow, Text (TMP), UseButton, ItemSlot, Text (TMP), InfoGr
+  TMP Texts (4): ['New Text', 'New Text', '99', 'm_isRightToLeft: 0']
+  Scripts: ['pkg:4e29b1a8', 'pkg:f4688fdb', 'pkg:fe87c0e1']
+  Canvases: 0, ScrollRects: 0, OnClicks: [], Videos: 0, Animators: 0, AudioSources: 0
+=== PackKNB.prefab ===
+  GOs (6): KNb, PackKNB, Button, Text (TMP), Text (TMP), NameUI
+  TMP Texts (2): ['60 KNB', '"488.000\\u0111"']
+  Scripts: ['pkg:4e29b1a8', 'pkg:cfabb044', 'pkg:f4688fdb', 'pkg:fe87c0e1']
+  Canvases: 0, ScrollRects: 0, OnClicks: [], Videos: 0, Animators: 0, AudioSources: 0
+=== RewardSlot.prefab ===
+  GOs (3): RewardSlot, Image, AmountText
+  TMP Texts (1): ["'x1 '"]
+  Scripts: ['pkg:f4688fdb', 'pkg:fe87c0e1']
+  Canvases: 0, ScrollRects: 0, OnClicks: [], Videos: 0, Animators: 0, AudioSources: 0
+=== ShopItem.prefab ===
+  GOs (9): Text (TMP) (1), Buy, ItemIcon, Price, Text (TMP), InfoGrp, Text (TMP), ShopItem, Text (TMP)
+  TMP Texts (4): ['"D\\xF9ng \\u0111\\u1EC3 b\\u1EAFt y\\xEAu "', "'Mua '", '"Thi\\xEAn Y\\xEAu L\\u1EC7nh "', "'300 '"]
+  Scripts: ['pkg:4e29b1a8', 'pkg:f4688fdb', 'pkg:fe87c0e1']
+  Canvases: 0, ScrollRects: 0, OnClicks: [], Videos: 0, Animators: 0, AudioSources: 0
+=== UniSlot.prefab ===
+  GOs (8): Name, UniSlot, HPFill, RageBar, ShadowImage, HPBar, HPFill, CharacterImage
+  TMP Texts (1): ['"Qu\\u1EF7 D\\u1EA1 Xoa "']
+  Scripts: ['pkg:f4688fdb', 'pkg:fe87c0e1']
+  Canvases: 0, ScrollRects: 0, OnClicks: [], Videos: 0, Animators: 0, AudioSources: 0

@@ -1,0 +1,55 @@
+Created At: 2026-12-03T01:40:57+07:00
+Completed At: 2026-12-03T01:40:59+07:00
+Command exited with code 0.
+
+Command output:
+
+FullName                                                        
+--------                                                        
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khungpackknb.png     
+D:\CompleteBuild\GameCki\Assets\AssetChuan\khungpackknb.png.meta
+D:\CompleteBuild\GameCki\Assets\AssetChuan\packknb.png          
+D:\CompleteBuild\GameCki\Assets\AssetChuan\packknb.png.meta     
+D:\CompleteBuild\GameCki\Assets\AssetChuan\packknb2.png         
+D:\CompleteBuild\GameCki\Assets\AssetChuan\packknb2.png.meta    
+D:\CompleteBuild\GameCki\Assets\Prefabs\PackKNB.prefab          
+D:\CompleteBuild\GameCki\Assets\Prefabs\PackKNB.prefab.meta     
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+                                                                
+
+

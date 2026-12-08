@@ -1,0 +1,15 @@
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+editor	true	{"enabled":true,"intervalMs":16,"persisted":true}	{"enabled":"true"}
+Command	Success	Result	Parameters
+editor.playmode	true	null	{"run-in-background":"true"}
+Command	Success	Result	Parameters
+script	true	{"result":"OK: LoadingFXVerify issues=0","diagnostics":[],"compileMs":2810,"executeMs":6161,"assemblyName":"PipelineRunScript_VerifyLoadingFX_268abd7f28824c5394c87c7008edddd2"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\VerifyLoadingFX.cs","entry":"VerifyLoadingFX.Go"}
+Command	Success	Result	Parameters
+editor.playmode	true	null	
+Command	Success	Result	Parameters
+editor	true	{"enabled":false,"intervalMs":16,"persisted":true}	{"enabled":"false"}
+Command	Success	Result	Parameters
+console	true	{"entries":[],"cursor":528,"session":"142d62d2f2534e10a75f653b35790213","returned":0,"dropped":false,"reset":false,"counts":{"error":17,"warn":11,"log":500},"groundTruth":{"sampledUtc":"2026-12-02T15:19:08.8932187Z","ageMs":107,"compilationFailed":false,"compiling":false,"consoleErrors":0,"consoleWarnings":0,"consoleLogs":5,"seeded":true}}	

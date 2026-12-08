@@ -1,0 +1,27 @@
+﻿[PASS] loadingscene: Vaogaem ready after load
+[PASS] loadingscene -> mainscreen transition
+[PASS] mainscreen: Settings opens
+[PASS] mainscreen: Settings closes
+[PASS] mainscreen -> heroscreen tab
+[PASS] heroscreen: XepTran opens box, keeps HeroStorage hidden
+[PASS] heroscreen: clicking '+' reveals HeroStorage
+[PASS] heroscreen: Close hides box, storage & dim
+[PASS] heroscreen -> dogiamscreen subtab
+[PASS] dogiamscreen -> phubanscreen tab
+[PASS] phubanscreen: Ch1 unlocked, Ch2 locked
+[PASS] phubanscreen Ch1 -> MHoi1
+[PASS] MHoi1: Chest 10 popup opens
+[PASS] MHoi1: Chest popup closes
+[PASS] MHoi1 Stage1 -> UICombat
+[PASS] UICombat: stage title populated
+[PASS] UICombat: Speed toggles to 2x
+[PASS] UICombat: PauseUI opens & timeScale=0
+[PASS] UICombat: Continue restores timeScale=2x
+[PASS] UICombat: Skip opens ResultPopup
+[PASS] UICombat Result -> MHoi1 (timeScale=1)
+[PASS] bagscreen: filter tabs switch cleanly
+[PASS] bagscreen -> sumscreen tab
+[PASS] sumscreen: sumx10 opens popup (x10)
+[PASS] sumscreen: SummonResultPopup closes on click
+[PASS] updatehero: UpdateHeroUI present
+[PASS] updatehero Back -> heroscreen

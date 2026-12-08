@@ -1,0 +1,14 @@
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+editor	true	{"enabled":true,"intervalMs":16,"persisted":true}	{"enabled":"true"}
+Error: ❌ Command 'script' failed:
+Error:    Pipeline command 'script' timed out after 30000ms
+Error: ❌ Command 'script' failed:
+Error:    Pipeline server returned 400 Bad Request: Command Execution Failed. Code compilation failed:
+  line 4, col 33: error CS0117: 'GameDataGenerator' does not contain a definition for 'SyncRarityMonstersAndCampaignSafe'
+Command	Success	Result	Parameters
+editor	true	{"enabled":false,"intervalMs":16,"persisted":true}	{"enabled":"false"}
+Command	Success	Result	Parameters
+console	true	{"entries":[],"cursor":233,"session":"142d62d2f2534e10a75f653b35790213","returned":0,"dropped":false,"reset":false,"counts":{"error":12,"warn":2,"log":219},"groundTruth":{"sampledUtc":"2026-12-02T07:21:37.1654314Z","ageMs":39,"compilationFailed":false,"compiling":true,"consoleErrors":0,"consoleWarnings":0,"consoleLogs":0,"seeded":true}}	

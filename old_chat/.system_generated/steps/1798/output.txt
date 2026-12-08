@@ -1,0 +1,18 @@
+Created At: 2026-12-02T13:16:38+07:00
+Completed At: 2026-12-02T13:16:41+07:00
+Command exited with code 0.
+
+Command output:
+
+Filename               LineNumber Line                                             
+--------               ---------- ----                                             
+monster_chuotquy.asset         15   monsterId: monster_chuotquy                    
+monster_chuotquy.asset         16   monsterName: "Chu\u1ED9t Qu\u1EF7"             
+monster_lanyeu.asset           15   monsterId: monster_lanyeu                      
+monster_lanyeu.asset           16   monsterName: "L\xE2n Y\xEAu"                   
+monster_quytuong.asset         15   monsterId: monster_quytuong                    
+monster_quytuong.asset         16   monsterName: "Qu\u1EF7 Gi\xE1p T\u01B0\u1EDBng"
+monster_yeuco.asset            15   monsterId: monster_yeuco                       
+monster_yeuco.asset            16   monsterName: "Y\xEAu C\xF2"                    
+
+

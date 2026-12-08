@@ -1,0 +1,16 @@
+Lv1 Slot1: lockActive=False, text="-"
+Lv1 Slot2: lockActive=True, text="KHÓA Mở Lv.5"
+Lv1 Slot3: lockActive=True, text="KHÓA Mở Lv.10"
+Lv1 Slot4: lockActive=True, text="KHÓA Mở Lv.15"
+Lv1 Slot5: lockActive=True, text="KHÓA Mở Lv.20"
+Lv1 Slot6: lockActive=True, text="KHÓA Mở Lv.25"
+Lv1 AssignFormationSlot(1)=False
+Boxes: TranHinh offMin=(0.00, 50.10), HeroStorage offMin=(0.00, 264.00), offMax=(0.00, 1004.00), RectMask2D=True
+Lv12 Slot1: lockActive=False
+Lv12 Slot2: lockActive=False
+Lv12 Slot3: lockActive=False
+Lv12 Slot4: lockActive=True
+Lv12 Slot5: lockActive=True
+Lv12 Slot6: lockActive=True
+Lv12 Assigns: slot2=True, slot3=True, slot4(locked)=False
+TOTAL_ISSUES=0

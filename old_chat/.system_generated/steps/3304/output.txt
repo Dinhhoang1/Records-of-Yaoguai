@@ -1,0 +1,46 @@
+Created At: 2026-12-03T01:41:47+07:00
+Completed At: 2026-12-03T01:41:49+07:00
+Command exited with code 0.
+
+Command output:
+
+  Assets\Scenes\daocuscreen.unity:3438:  m_Name: 
+> Assets\Scenes\daocuscreen.unity:3439:  m_EditorClassIdentifier: Assembly-CSharp::SubTabGroupManager
+  Assets\Scenes\daocuscreen.unity:3440:  subTabs:
+  Assets\Scenes\daocuscreen.unity:3441:  - targetSceneName: sumscreen
+  Assets\Scenes\daocuscreen.unity:3442:    button: {fileID: 442222183}
+  Assets\Scenes\dogiamscreen.unity:5277:  m_Name: 
+> Assets\Scenes\dogiamscreen.unity:5278:  m_EditorClassIdentifier: Assembly-CSharp::SubTabGroupManager
+  Assets\Scenes\dogiamscreen.unity:5279:  subTabs:
+  Assets\Scenes\dogiamscreen.unity:5280:  - targetSceneName: heroscreen
+  Assets\Scenes\dogiamscreen.unity:5281:    button: {fileID: 1142300262}
+  Assets\Scenes\heroscreen.unity:636:  m_Name: 
+> Assets\Scenes\heroscreen.unity:637:  m_EditorClassIdentifier: Assembly-CSharp::SubTabGroupManager
+  Assets\Scenes\heroscreen.unity:638:  subTabs:
+  Assets\Scenes\heroscreen.unity:639:  - targetSceneName: heroscreen
+  Assets\Scenes\heroscreen.unity:640:    button: {fileID: 1142300262}
+  Assets\Scenes\quascreen.unity:3500:  m_Name: 
+> Assets\Scenes\quascreen.unity:3501:  m_EditorClassIdentifier: Assembly-CSharp::SubTabGroupManager
+  Assets\Scenes\quascreen.unity:3502:  subTabs:
+  Assets\Scenes\quascreen.unity:3503:  - targetSceneName: sumscreen
+  Assets\Scenes\quascreen.unity:3504:    button: {fileID: 442222183}
+  Assets\Scenes\quascreen.unity:5341:      propertyPath: m_Name
+> Assets\Scenes\quascreen.unity:5342:      value: PackKNB
+  Assets\Scenes\quascreen.unity:5343:      objectReference: {fileID: 0}
+  Assets\Scenes\quascreen.unity:5344:    m_RemovedComponents: []
+  Assets\Scenes\quascreen.unity:5345:    m_RemovedGameObjects: []
+  Assets\Scenes\sumscreen.unity:5250:  m_Name: 
+> Assets\Scenes\sumscreen.unity:5251:  m_EditorClassIdentifier: Assembly-CSharp::SubTabGroupManager
+  Assets\Scenes\sumscreen.unity:5252:  subTabs:
+  Assets\Scenes\sumscreen.unity:5253:  - targetSceneName: sumscreen
+  Assets\Scenes\sumscreen.unity:5254:    button: {fileID: 442222183}
+  Assets\Scenes\sumscreen.unity:5254:    button: {fileID: 442222183}
+  Assets\Scenes\sumscreen.unity:5255:    highlightGraphic: {fileID: 442222184}
+> Assets\Scenes\sumscreen.unity:5256:  - targetSceneName: daocuscreen
+  Assets\Scenes\sumscreen.unity:5257:    button: {fileID: 882954935}
+  Assets\Scenes\sumscreen.unity:5258:    highlightGraphic: {fileID: 882954936}
+> Assets\Scenes\sumscreen.unity:5259:  - targetSceneName: quascreen
+  Assets\Scenes\sumscreen.unity:5260:    button: {fileID: 1437955819}
+  Assets\Scenes\sumscreen.unity:5261:    highlightGraphic: {fileID: 1437955820}
+
+

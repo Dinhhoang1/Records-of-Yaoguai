@@ -1,0 +1,197 @@
+Created At: 2026-12-02T13:17:53+07:00
+Completed At: 2026-12-02T13:17:55+07:00
+Command exited with code 0.
+
+Command output:
+12zhuangbei.png : guid: afe1544b9a33e4140967475377e5514d
+12_zb_yh2.png : guid: b2485195b8c59be468efc294e839ff69
+12_zb_yh3.png : guid: dceaad1f1924e32429d3d224fb73be33
+12_zb_yh4.png : guid: d5783e47c4676cf41a38a467b23f242d
+12_zb_yh5.png : guid: 274dd57a1c75c7e46b0cf644db09a831
+aoset1.png : guid: 8e4d0908ee8bf9f42b5d60debccb337b
+aoset2.png : guid: 8dbc5cd6dbca606478fe8180b3f9fb74
+aoset3.png : guid: 52b7753b29a4b5d47b1de4c0a85b10c2
+attack.png : guid: 063113b3ad9020e40a99d580ee3c7348
+ava.png : guid: b6c521918331fc54fb4ea95260304d37
+backbutton.png : guid: ebefcf136d48e864e88e44b6d6ea68af
+bag.png : guid: 5b9036ecdde34a2429f92a4188f8e792
+battleworld_mission__formation.png : guid: 9bededb7147327d43adce1c8358917a1
+bg ava.png : guid: 542cf1a0622a50a42acb0be57d54764e
+bg bag.png : guid: c0daef2e938a2724ebacf59a7034e3f7
+bg element.png : guid: 1f214ac83f4896e44bf811cbf6d86d87
+bg2.png : guid: 0df4f2347663faa48a968ac1547512c1
+bot2.png : guid: b8bb5661c473cb344831964ee726eeb9
+bottom1hdpi.png : guid: 7c906eba3e1b8534ab4728258378df51
+bottom1ldpi.png : guid: fa8a96e655a155941aee52dd5f950dfb
+bottom1mdpi.png : guid: 2d38e81d16599d942b088d27a2c695bf
+bottom1xhdpi.png : guid: 9b09d50e0010f3248ae1d22beb44d23c
+bottom1xxhdpi.png : guid: 3ee2859b92884024cac65ffbd9d0999b
+bottom1xxxhdpi.png : guid: 581784865e94d0b4b98ce13e9d1d8d69
+breakstone.png : guid: acb32ce50ee779e4c8b8f55e967b351c
+button shop.png : guid: b339d5b08287b414fa8aabfe00adc47d
+button sum.png : guid: 54c2568365023c64393764900df76036
+buttonpack.png : guid: 8c5ec9647cd5c804bab2ada1a55e330f
+change_identity_res__change_identity_add.png : guid: 6f93567a91b12b54f9563faa72d3a0ab
+charge_new_res__icon_1280.png : guid: ade29e4336aa20f49b02f5ec484cb21d
+charge_new_res__icon_2880.png : guid: a7534e33222eb9345831d6d0fb48a5d5
+charge_new_res__icon_300.png : guid: 71253730eca508145999bcd07faa0b17
+charge_new_res__icon_5480.png : guid: db6108e6dfd74d4448b194991b8a1bf3
+charge_new_res__icon_60.png : guid: cc7d1ae96ae0186408b45c8c914198bf
+charge_new_res__icon_6480.png : guid: 97a5b65de3eb72d4ea168b455a1a1599
+charge_new_res__icon_680.png : guid: 9de6cadb7fe60ac4580f41313eb99458
+charge_new_res__icon_chaozhi.png : guid: cc51d144e205e374baf7aac7767702c2
+charge_new_res__icon_first_charge.png : guid: d97bb2ff0d2612f4aa135da1f5ee8b57
+charge_new_res__icon_hot.png : guid: edfcdcb19f683d44ca9958d9b7e21bbc
+charge_new_res__icon_zengsong.png : guid: 15d45eee783c9d14d971d4870f6b28b9
+check-mark-icon-right-side-with-white-background.png : guid: 1c3de3e8605c40e4aa6bab9d674e4a09
+checkbox.png : guid: e3262629337871141b521730bb858540
+chieuhonphien.png : guid: 94f66fe917556104592567bded732f2b
+close icon.png : guid: bdfb31662af95b649b8e4edc39c8c7af
+danhlai.png : guid: 229167196190ce54f83f8976947f8f73
+dao va lua-Photoroom.png : guid: 5f89f723c574abd4c968e3f641dd3dc6
+daychuyen3.png : guid: 695d44f50533b9a4c82d349e77dd6f04
+daychuyenset1.png : guid: 3f1161b5d4910954384ff55a417f330d
+daychuyenset2.png : guid: de0ca036483849347a0a5343d3763f74
+def.png : guid: 64159578da2fdc34eb0a3ab01981ecb8
+evt.png : guid: eed196b75ca212c48b52ce1f3be2f4b6
+exp char.png : guid: 34c6c062030f988469eee4b2bc366f5c
+formation_inspire_progress_dark.png : guid: b123c516521c0c843bfb9d147e042177
+formation_inspire_progress_light.png : guid: 5269194741218074e96816ba6cc8f51b
+frame khung.png : guid: 6de7556f83c0a414ab70f1a38edf8a43
+gamename.png : guid: 2e9109f71acaa1b47aa57db95767e21e
+Gemini_Generated_Image_6c72yr6c72yr6c72.png : guid: b9c609228b126444fb79c939d0a76ae6
+Gemini_Generated_Image_9q9dn39q9dn39q9d-Photoroom.png : guid: b74b4a98f6ac04040b463347d30a63f1
+Gemini_Generated_Image_9q9dn39q9dn39q9d.png : guid: 999c2adeccda59c48ac892966185adf4
+Gemini_Generated_Image_f2hnm7f2hnm7f2hn.png : guid: 724cc766c7ace5e4c96c241626e58c30
+Generated Image December 01, 2026 - 11_32PM-Photoroom.png : guid: 6773858bdeb6b994db235f14708954e0
+Generated Image November 17, 2026 - 6_13PM-Photoroom.png : guid: 476540372e438d5408829724fc222f55
+Generated Image November 24, 2026 - 11_55PM-Photoroom.png : guid: fc6264e72abd24042aad4145c12ba963
+giayset1.png : guid: 1778f512afdd62340a081032465c7720
+giayset2.png : guid: 1f44923f7ec821044b9023b83e8f547d
+giayset3.png : guid: 96d17462291472743a9c1be80ce6ee16
+heroicon.png : guid: 66bbad668a3f8e3448090fb3c666a078
+hp.png : guid: 4481f5c95f9f10e41a3808f648e5bae6
+hpbar.png : guid: 59e2ad80006c323428c781ffbb4e2b89
+iclcsum-Photoroom.png : guid: d00d2a907776aad4abaec0e97786867e
+icon k nen-Photoroom.png : guid: 90b894fab9e001343b20413097a108bc
+icon k nen.png : guid: 2c693fc942118da45957f6df73494587
+iconherotest.png : guid: ec9e3f17d3a77294e866812d5fc318bd
+iconpower.png : guid: 09dda5ff479d8d8409ba3310a1eba556
+kgungqua.png : guid: eacd869ecd371204e903aad575441e70
+khung hero 2-Photoroom.png : guid: ba54fb19902a698439c4ce2d62941512
+khung hero 3-Photoroom.png : guid: 74b4fec3d32ba7244bab492926ac44ff
+khung hero-Photoroom.png : guid: 22ee27dd7fbfcc342baeb9ec753e0ede
+khung hp.png : guid: 1194afd937acee5448023ba62e166756
+khungdaidien no bg.png : guid: ad8be5c15b3846e4e85543cb1722c800
+khungdaidien.png : guid: 9fb545d08b585e04f8874a6c50fa76f6
+khungpackknb.png : guid: ae6f90738687761419b7116c70c3686a
+khungvaogame-Photoroom.png : guid: ed84d11e3a4619f49b72f36d80b5f96c
+khungvatpham.png : guid: 4ad60ae21a9ce4b40ab0ef32f0eef11e
+loading_bg_clean.png : guid: 18deb80a728d9964aa60fdb1d91c387b
+longchauset1.png : guid: 4fd46f6f872594140b7731bbf7c3fb62
+lucchien.png : guid: 179381e0027d71f4a96eea6147951e6e
+lucchien@2x.png : guid: e97381b6d2067ca40a5bc0847c69e738
+lucchien@4x.png : guid: b2fdc5cdaa7172041bcb9159e6b28de8
+lucchiensum.png : guid: d87f927b168ce054ebee7536a0d533f3
+ma1.png : guid: 3b35d2164bd3f19419a11745b43689f3
+ma2.png : guid: e283d04755ed7a94c9cdfe2803d6053c
+mainscreenicon.png : guid: 398102cd2a1fa1d4a889e479503fdc85
+mainscreen_bg_clean.png : guid: 5e046d4976412044f91fe7a55f52191b
+map icon.png : guid: f55f72b877dc11c459ab909f2c2063dc
+map.png : guid: bf5f6ab7b1ff70d4ea4237b81db53cb1
+mapicon.png : guid: f661f4b083c2efb44a13937094c5dab8
+name.png : guid: 89df53baba3357f4596edba22c2985b4
+nen pause.png : guid: 4307f35920a31014ebbec2bd37deeef3
+next_previous.png : guid: 9e36dc2093fe59e4b8dc5e13104141d6
+ngancach2@2x.png : guid: 021be7a66b3a0ca43aac67e39da84690
+ngancach@2x.png : guid: e94919723e5eb434abdd7cfffc6a9d7f
+nv sum-Photoroom.png : guid: 8be60ce35418ecb4180e452c78dca40b
+open_chest_reward.png : guid: 45245c486c4183e489c599a4948501b5
+packknb.png : guid: 8ce210794cbff844e8f2f3cdb589df7c
+packknb2.png : guid: 700d322284e22ad44936039c609632bc
+pausde.png : guid: f5614db3e9383de46b4fc6269a5c2a56
+pbao2.png : guid: 49e208648a8a30a4bad3eac4a6c19932
+phapbao.png : guid: b12c365bdb91e87459500c44c95dc47e
+phapbao1.png : guid: 4bca094042521604ca6b6317de0736d1
+phuban.png : guid: a414dddd4f59c6c4c86068b9230e462c
+quai1.png : guid: aca85c0cfe31ee047a00b2991103d091
+quai2.png : guid: a8de67b83ebdf91469576219f6bdfecf
+quai3.png : guid: 67292a4196b29e0409867ff1a4c6b54c
+quai4.png : guid: 14595e71335951944a4b32b8ded30778
+quy1.png : guid: 0a69a3838b646eb4b895826b0246c148
+quy2.png : guid: 04658d5b36bd2224ab77e047b9a2cb23
+quy3.png : guid: d6badfc59a869964b89a01889569f771
+quy4.png : guid: b10157736967cde4bbf6bf452c74d1ec
+ragebar.png : guid: e48e847fb1f460640b7893f93cf7e824
+renluyen.png : guid: de016b133f4ac514e88a42300061f34e
+saoheroandmap.png : guid: 07213982f61bf714998b46cf87c1e843
+setting 2.png : guid: 2cf62f4bd64497b4fb16151d053bead2
+setting.png : guid: 5cdc6af3e5561c44eabaeb669d5380a1
+settings.png : guid: 74f5de3ec6dfd5846b18f51360e08b7d
+shadowimage.png : guid: b1a3fdc6d4345e241a452d262182602b
+skip.png : guid: 6c7b021044d742f45b7f688271bd5e62
+speed-Photoroom.png : guid: d083ffcc4374f8f44bd2bbbb21a509ce
+speed.png : guid: 41c996d2e6c8912478f152f838850c7c
+starhero-Photoroom.png : guid: 95722b0d64b47974a81b56454e8367df
+startg2.png : guid: 1b0f0bd79858501448ef8d81d16b7bb6
+sumhero.png : guid: c4eedce075ba6a24ebc99d5a27c1c227
+ten cai dat.png : guid: d96a821ae3a5552439c6b8300d9d7df9
+ten map.png : guid: c013c7c1ace665841a08501fe362bd0c
+test khungdaidien.png : guid: 458c36edb14569d4eb8dfa4d39f73e42
+test2.png : guid: 90bea4abf129c5a4db9b335eb3ba6bcb
+testframecarrd.png : guid: 8071a4c18acc00842a1f504aac3a9380
+thanh exp.png : guid: 035d7cfa3b86da045a0a9a214bae2bc1
+theluc.png : guid: aa7805063fd353a408caa0d9a27d482a
+thong tin nvc.png : guid: 5b890b09ebef45f4981d503190ccba12
+tickcheck.png : guid: 14be2ca85d3fea74c837fbe3c4b02af2
+tieptuc.png : guid: 16589400a136de74e8c9c0be14219104
+tile lucchien.png : guid: 2163d82ee6aedc04f97bce09e748b01b
+title power2.png : guid: c2cda4dd4cdda1749b7715af3836b076
+tranhinh__formation_res__equip0.png : guid: c6fc541e11e8c63439a8033a34b4de8e
+tranhinh__formation_res__equip1.png : guid: 50ec94c92bbd68a4ea8a41e4a43ee79a
+tranhinh__formation_res__equip2.png : guid: 7a01df776a8c8954cab6511d07d5195c
+tranhinh__formation_res__equip3.png : guid: 089e6a7876fd6f5438f19f62db172165
+tranhinh__formation_res__huanxian_border.png : guid: 64722cb3788914e40ad05856ac0be3f6
+ts_ft.png : guid: 1768efb4e95baab4bbd586d94ca046de
+vangbac__base_res__money.png : guid: 9dc3bc7656f4be949b9050b6a49b8b5d
+vangbac__base_res__yuanbao.png : guid: 1b172e88c384bcf4899454dd6e4c6bb6
+vaogame@2x.png : guid: d2ec42c49c6d2cc4a969fd56394317b2
+vien trang.png : guid: 920835d633d490b439c825e41ba6d4b9
+vien2@2x.png : guid: 4df4c98dbfd9ccf4e9bfd6c1ac8ab0b2
+vien3@2x.png : guid: 37347fd83f7964e4a8a8339262cd3c70
+vien@2x.png : guid: fb7732eb7e8ac6448b955af5f110168d
+vkset12.png : guid: 0e8268c9fd0f8404581edd7a1d41205f
+vkset1@4x.png : guid: 20447cada12bfb34c8b8c2d53fb541c3
+vkset2.png : guid: 106062c4b3a41d1448b04c62c55f49fb
+vkset3.png : guid: fd0bc04c1a395d147965b23e4e459101
+vuotai__unionmission_res__main_progress1.png : guid: 9c967dfc7fa9d7b4eac9e503138c546c
+x1 speed.png : guid: 90670e916106c7e43922948b1b0531ac
+xxb.png : guid: 04d592fbd5216d94c90f8a49a01a70e6
+yeu1-Photoroom.png : guid: 745cd529840f49544853ec1e6fd5eb05
+yeu2.png : guid: ec9a7fb4f4ef7a244b9a8f21980730e8
+yeu3-Photoroom.png : guid: a8bb55c859242e94a82bbd1621c89ff6
+yeu4.png : guid: 28685bb56b67b6343bf6b69c19ce19b2
+yeu5-Photoroom.png : guid: bcbcae506bb23ed48a9506591c6828de
+yeu6.png : guid: fe09457eb7171ea49b247183d92d9ff4
+yeu66.png : guid: 500d227fadb14c4488845388d060814b
+yeu7.png : guid: 377028d87dad90544ac83ce9794ab005
+yuanbao.png : guid: b4fc5a6b7b5549443a0bfd643784aede
+yuanbao_mohu.png : guid: fa53d8ad3c2598042a9999de24643dde
+千岛-3(qiandao-3)_爱给网_aigei_com.png : guid: 27ce18a014a28354aa41040ae617a14a
+国风 水墨 游戏界面UI素材图集 (35)_爱给网_aigei_com.png : guid: 226f546e18545df45bb388db85e689dc
+宝箱 游戏道具 游戏UI图标8_爱给网_aigei_com.png : guid: 53d857b4a244cfb408d6cff13af32b6a
+游戏界面水墨UI素材图集 (339)_爱给网_aigei_com.png : guid: eac7330c90876f04a9c11a1ad7f82c20
+金色星星五角星游戏素材_爱给网_aigei_com.png : guid: c9e08d6ba9531f043bfcc0580baeaa89
+macaycard.png : guid: a182dc1d92e7d054ea33364ff074e303
+mamecon.png : guid: 8f4ec09ab48436e4a8c5365349f83c8d
+quanmacard.png : guid: abd2ff6ad20645748bf1b1fa68614079
+bachmucquycard.png : guid: 397d8a7fef8d3cc4da9415bc4af29426
+quydaxoa.png : guid: 0f8c3639112323948b79583f532f8445
+quytannuongcard.png : guid: 621006ecf172aca4c973fad6529d263b
+conhau.png : guid: 2a53ce044d7fd154c90203eddf966bd7
+hoyeu.png : guid: e54563b7534d15742a7bd8ba619cc650
+quancu.png : guid: 602b4a2dd8527364ebcaf0f2629a4a49
+ruayeu.png : guid: cbdffdd113865614ea6a8621ea4d1a32
+thantrung.png : guid: ebcf3ddaa1d5f01469ca50c32c67b8ca
+yeuho.png : guid: 70f820fd61a3eda4397efc461c06cbfd
+yeuke.png : guid: 78139404f92ad0f45bf77232c5900c30

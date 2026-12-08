@@ -1,0 +1,11 @@
+Created At: 2026-12-02T20:03:28+07:00
+Completed At: 2026-12-02T20:03:34+07:00
+Command exited with code 0.
+
+Command output:
+
+Filename             LineNumber Line                                                                     
+--------             ---------- ----                                                                     
+PlayerDataManager.cs        697     public bool AssignFormationSlot(int slotIndex, string heroInstanceId)
+
+

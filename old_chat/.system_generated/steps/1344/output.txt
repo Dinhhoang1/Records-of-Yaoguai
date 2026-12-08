@@ -1,0 +1,34 @@
+Created At: 2026-12-02T10:28:01+07:00
+Completed At: 2026-12-02T10:28:03+07:00
+Command exited with code 0.
+
+Command output:
+224 &1408160593
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1408160592}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2039644799}
+  m_Father: {fileID: 1330992333}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0.5}
+  m_AnchorMax: {x: 1, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: -199.41}
+  m_SizeDelta: {x: 0, y: 160.84}
+  m_Pivot: {x: 0.5, y: 0.5}
+
+---
+224 &2039644799 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 996763405388328549, guid: 75ddf368ebf2fb34d9a6d5a6416d4950, type: 3}
+  m_PrefabInstance: {fileID: 784944568149166318}
+  m_PrefabAsset: {fileID: 0}
+
+---

@@ -1,0 +1,15 @@
+Created At: 2026-12-02T13:05:37+07:00
+Completed At: 2026-12-02T13:05:42+07:00
+Command exited with code 1.
+
+Command output:
+Error: Invalid arguments for script:
+  --timeout expects Double but got texRect={sp.textureRect},.
+  --dry-run expects Boolean but got offset={sp.textureRectOffset},.
+  --auto-import expects Boolean but got bMin={sp.bounds.min},.
+  --internals expects Boolean but got bMax={sp.bounds.max});
+}
+foreach (var m in db.monsters) {
+  var sp = m.sprite;
+  if (sp != null) sb.AppendLine(${m.monsterId}:.
+  script takes 6 positional values but got 11. There is no slot for rect={sp.rect.size},. Name the extra values with flags.

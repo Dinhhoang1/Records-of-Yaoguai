@@ -1,0 +1,18 @@
+Created At: 2026-12-02T14:02:33+07:00
+Completed At: 2026-12-02T14:02:37+07:00
+Command exited with code 0.
+
+Command output:
+hero_bachmuc | rarity=2 | role=3
+hero_conhau | rarity=1 | role=1
+hero_hoyeu | rarity=3 | role=3
+hero_macay | rarity=1 | role=0
+hero_mamecon | rarity=3 | role=2
+hero_quancu | rarity=1 | role=0
+hero_quanma | rarity=1 | role=1
+hero_quydaxoa | rarity=3 | role=1
+hero_quytannuong | rarity=3 | role=3
+hero_ruayeu | rarity=1 | role=0
+hero_thantrung | rarity=3 | role=2
+hero_yeuho | rarity=3 | role=1
+hero_yeuke | rarity=2 | role=1

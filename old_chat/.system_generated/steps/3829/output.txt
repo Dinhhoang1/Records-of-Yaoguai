@@ -1,0 +1,8 @@
+Created At: 2026-12-03T03:28:55+07:00
+Completed At: 2026-12-03T03:28:57+07:00
+Command exited with code 0.
+
+Command output:
+/Yêu/yeuho.png nameplate y_from_bottom: (0.073, 0.165)
+/Quỷ/bachmucquycard.png nameplate y_from_bottom: (0.062, 0.156)
+/Ma/macaycard.png nameplate y_from_bottom: (0.051, 0.157)

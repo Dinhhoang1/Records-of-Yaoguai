@@ -1,0 +1,11 @@
+Created At: 2026-12-02T10:04:39+07:00
+Completed At: 2026-12-02T10:04:49+07:00
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+editor	true	{"enabled":false,"intervalMs":16,"persisted":true}	{"enabled":"false"}
+Command	Success	Result	Parameters
+script	true	{"result":"OK: Generated Part 2 configs (Rarity entries=5, Breakthrough=10, StarUp=9). | issues=0 | SSR=6,SR=2,R=5","diagnostics":[],"compileMs":2363,"executeMs":599,"assemblyName":"PipelineRunScript_RunDataGenOnce_26e144eb45524804bd7da87120139c3d"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\RunDataGenOnce.cs","entry":"RunDataGenOnce.RunPart2AndVerify"}
+Command	Success	Result	Parameters
+console	true	{"entries":[],"cursor":55,"session":"142d62d2f2534e10a75f653b35790213","returned":0,"dropped":false,"reset":false,"counts":{"error":5,"warn":1,"log":49},"groundTruth":{"sampledUtc":"2026-12-02T03:04:48.8273192Z","ageMs":247,"compilationFailed":false,"compiling":false,"consoleErrors":0,"consoleWarnings":0,"consoleLogs":5,"seeded":true}}	

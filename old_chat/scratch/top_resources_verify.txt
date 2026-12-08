@@ -1,0 +1,5 @@
+theluc: text="97/100", lines=1, renderedFontSize=25.0, rectPos=(-72.00, 82.12), rectSize=(112.00, 44.00)
+hoatluc: text="60/60", lines=1, renderedFontSize=25.0, rectPos=(150.00, 82.12), rectSize=(112.00, 44.00)
+bac: text="11.2 vạn", lines=1, renderedFontSize=25.0, rectPos=(-72.00, -19.00), rectSize=(112.00, 44.00)
+vang: text="12.5 vạn", lines=1, renderedFontSize=25.0, rectPos=(150.00, -19.00), rectSize=(112.00, 44.00)
+MULTILINE_COUNT=0

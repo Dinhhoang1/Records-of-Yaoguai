@@ -1,0 +1,9 @@
+Created At: 2026-12-02T02:39:51+07:00
+Completed At: 2026-12-02T02:39:57+07:00
+Command exited with code 0.
+
+Command output:
+Project	Path	PID	Running	Pipeline	Version	Update Available	Server Port	Server Reachable	Safe Mode
+GameCki	D:\CompleteBuild\GameCki	2368	true	true	1.0.0	true	7801	true	
+Command	Success	Result	Parameters
+editor.status	true	{"status":"ready","compiling":false,"domainReloadInProgress":false,"codeLoadCount":71,"autoRefresh":"enabled","playMode":"stopped","runInBackground":false,"lastHeartbeat":"2026-12-01T19:39:56.6197488Z","projectPath":"D:\\CompleteBuild\\GameCki","unityVersion":"6000.3.13f1","role":"main","instanceName":"Main Editor"}	

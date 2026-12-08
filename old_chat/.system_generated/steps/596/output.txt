@@ -1,0 +1,136 @@
+Created At: 2026-12-02T01:11:22+07:00
+Completed At: 2026-12-02T01:11:24+07:00
+Command exited with code 0.
+
+Command output:
+--- !u!1 &61638082
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 61638083}
+  - component: {fileID: 61638085}
+  - component: {fileID: 61638084}
+  m_Layer: 5
+  m_Name: ChestRewardPopup
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+
+--- !u!1 &498996948
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 498996949}
+  - component: {fileID: 498996952}
+  - component: {fileID: 498996951}
+  - component: {fileID: 498996950}
+  m_Layer: 5
+  m_Name: Chest 10 (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFl
+--- !u!1 &620036652
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 620036653}
+  - component: {fileID: 620036656}
+  - component: {fileID: 620036655}
+  - component: {fileID: 620036654}
+  m_Layer: 5
+  m_Name: Chest 10
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags:
+--- !u!1 &2138085531
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2138085532}
+  - component: {fileID: 2138085535}
+  - component: {fileID: 2138085534}
+  - component: {fileID: 2138085533}
+  m_Layer: 5
+  m_Name: Chest 10 (2)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEdi
+Assets/AssetChuan/open_chest_reward.png.meta guid= 45245c486c4183e489c599a4948501b5 sprites= ['4906206702576003387', '-5753978504750498685']
+Assets/AssetChuan/宝箱 游戏道具 游戏UI图标8_爱给网_aigei_com.png.meta guid= 53d857b4a244cfb408d6cff13af32b6a sprites= ['1928476028870304132', '-2018894813647099125', '-4514760835073543091']
+UICombat: 1 &103914555
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 103914556}
+  - component: {fileID: 103914559}
+  - component: {fileID: 103914558}
+  - component: {fileID: 103914557}
+  m_Layer: 5
+  m_Nam
+UICombat: 1 &1026806869
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1026806870}
+  - component: {fileID: 1026806873}
+  - component: {fileID: 1026806872}
+  - component: {fileID: 1026806871}
+  m_Layer: 5
+  
+UICombat: 1 &1245971953
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1245971954}
+  - component: {fileID: 1245971957}
+  - component: {fileID: 1245971956}
+  - component: {fileID: 1245971955}
+  m_Layer: 5
+  
+UICombat: 1 &1429679098
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1429679099}
+  - component: {fileID: 1429679102}
+  - component: {fileID: 1429679101}
+  - component: {fileID: 1429679100}
+  m_Layer: 5
+  

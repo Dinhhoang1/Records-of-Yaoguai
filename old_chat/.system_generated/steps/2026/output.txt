@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+editor	true	{"enabled":true,"intervalMs":16,"persisted":true}	{"enabled":"true"}
+Command	Success	Result	Parameters
+script	true	{"result":"OK: wrote C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\sum_dogiam_inspect.txt","diagnostics":[],"compileMs":2407,"executeMs":3697,"assemblyName":"PipelineRunScript_InspectSumAndDoGiam_283d021b3e6b49aa81dd5c4a1832fc30"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\InspectSumAndDoGiam.cs","entry":"InspectSumAndDoGiam.Run"}
+Command	Success	Result	Parameters
+editor	true	{"enabled":false,"intervalMs":16,"persisted":true}	{"enabled":"false"}

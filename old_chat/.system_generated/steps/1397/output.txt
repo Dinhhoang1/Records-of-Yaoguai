@@ -1,0 +1,9 @@
+Created At: 2026-12-02T10:35:58+07:00
+Completed At: 2026-12-02T10:36:02+07:00
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+scene.list_open	true	[{"name":"updatehero","path":"Assets/Scenes/updatehero.unity","isLoaded":true,"isDirty":false,"isActive":true,"rootCount":8}]	
+Command	Success	Result	Parameters
+editor	true	{"enabled":false,"intervalMs":16,"persisted":true}	{"enabled":"false"}

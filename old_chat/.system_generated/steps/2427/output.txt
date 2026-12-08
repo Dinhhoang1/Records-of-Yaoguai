@@ -1,0 +1,46 @@
+Created At: 2026-12-02T21:23:11+07:00
+Completed At: 2026-12-02T21:23:14+07:00
+Command exited with code 0.
+
+Command output:
+chest_equip_r.asset
+chest_equip_sr.asset
+chest_starter.asset
+equip_acc_1.asset
+equip_acc_2.asset
+equip_acc_3.asset
+equip_armor_1.asset
+equip_armor_2.asset
+equip_armor_3.asset
+equip_boots_1.asset
+equip_boots_2.asset
+equip_boots_3.asset
+equip_weapon_1.asset
+equip_weapon_2.asset
+equip_weapon_3.asset
+frag_bachmuc.asset
+frag_conhau.asset
+frag_hoyeu.asset
+frag_macay.asset
+frag_mamecon.asset
+frag_quancu.asset
+frag_quanma.asset
+frag_quydaxoa.asset
+frag_quytannuong.asset
+frag_ruayeu.asset
+frag_thantrung.asset
+frag_yeuho.asset
+frag_yeuke.asset
+item_activity_elixir.asset
+item_break_stone.asset
+item_exp_pill.asset
+item_silver_pouch.asset
+item_stamina_peach.asset
+item_summon_ticket.asset
+
+chieuhonphien.png
+chieuhonphien.png.meta
+ts_ft.png
+ts_ft.png.meta
+
+

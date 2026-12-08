@@ -1,0 +1,10 @@
+Spawned cards: 7
+  [0] pack_60: title="60 KNB", price="22.000đ", hot=False
+  [1] pack_300: title="300 KNB", price="109.000đ", hot=False
+  [2] pack_680: title="680 KNB", price="249.000đ", hot=True
+  [3] pack_1280: title="1280 KNB", price="449.000đ", hot=False
+  [4] pack_2880: title="2880 KNB", price="999.000đ", hot=False
+  [5] pack_5480: title="5480 KNB", price="1.799.000đ", hot=False
+  [6] pack_6480: title="6480 KNB", price="2.199.000đ", hot=True
+Gold progression: start=500 -> +60=560 -> +680=1240 -> +6480=7720, TopBar="7.720"
+TOTAL_ISSUES=0

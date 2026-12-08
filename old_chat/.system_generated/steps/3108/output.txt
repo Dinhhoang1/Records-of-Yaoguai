@@ -1,0 +1,20 @@
+Command exited with code 0.
+
+Command output:
+Error: Found a running Unity Editor with the Pipeline package installed, but its Pipeline server isn't reachable:
+
+  1. GameCki - D:\CompleteBuild\GameCki
+
+This can happen if the Editor just started, a domain reload is in progress, or the Pipeline package is too old. Check with unity pipeline list.
+Error: Found a running Unity Editor with the Pipeline package installed, but its Pipeline server isn't reachable:
+
+  1. GameCki - D:\CompleteBuild\GameCki
+
+This can happen if the Editor just started, a domain reload is in progress, or the Pipeline package is too old. Check with unity pipeline list.
+Error: Found a running Unity Editor with the Pipeline package installed, but its Pipeline server isn't reachable:
+
+  1. GameCki - D:\CompleteBuild\GameCki
+
+This can happen if the Editor just started, a domain reload is in progress, or the Pipeline package is too old. Check with unity pipeline list.
+Command	Success	Result	Parameters
+editor	true	{"status":"ready","compiling":false,"domainReloadInProgress":false,"codeLoadCount":133,"autoRefresh":"enabled","playMode":"stopped","runInBackground":false,"lastHeartbeat":"2026-12-02T17:42:43.5343391Z","projectPath":"D:\\CompleteBuild\\GameCki","unityVersion":"6000.3.13f1","role":"main","instanceName":"Main Editor"}	

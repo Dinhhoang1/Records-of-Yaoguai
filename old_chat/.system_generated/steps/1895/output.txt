@@ -1,0 +1,26 @@
+Created At: 2026-12-02T14:07:48+07:00
+Completed At: 2026-12-02T14:07:50+07:00
+Command exited with code 0.
+
+Command output:
+
+Filename             LineNumber Line                                                                                   
+--------             ---------- ----                                                                                   
+BattleController.cs         480         Sprite frameSprite = db != null && db.rarityConfig != null                     
+BattleController.cs         481             ? db.rarityConfig.GetConfig(HeroRarity.R)?.itemFrameSprite                 
+GameDatabase.cs              42     public RarityConfigSO rarityConfig;                                                
+GameDatabase.cs             179     public RarityConfigSO.RarityEntry GetRarityConfig(HeroRarity rarity)               
+GameDatabase.cs             181         return rarityConfig != null ? rarityConfig.GetConfig(rarity) : null;           
+GameDatabase.cs             186         int rarityCap = rarityConfig != null ? rarityConfig.GetMaxLevelCap(rarity) :...
+RarityConfigSO.cs             8 [CreateAssetMenu(fileName = "RarityConfig", menuName = "Game Data/Rarity Config")]     
+RarityConfigSO.cs             9 public class RarityConfigSO : ScriptableObject                                         
+GameDataGenerator.cs        596         var rarityCfg = LoadOrCreate<RarityConfigSO>($"{DataRoot}/RarityConfig.asset");
+GameDataGenerator.cs        602         rarityCfg.entries = new List<RarityConfigSO.RarityEntry>                       
+GameDataGenerator.cs        604             new RarityConfigSO.RarityEntry                                             
+GameDataGenerator.cs        614             new RarityConfigSO.RarityEntry                                             
+GameDataGenerator.cs        624             new RarityConfigSO.RarityEntry                                             
+GameDataGenerator.cs        634             new RarityConfigSO.RarityEntry                                             
+GameDataGenerator.cs        644             new RarityConfigSO.RarityEntry                                             
+GameDataGenerator.cs        693         db.rarityConfig = rarityCfg;                                                   
+
+

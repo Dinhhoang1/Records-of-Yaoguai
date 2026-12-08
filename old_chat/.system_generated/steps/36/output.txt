@@ -1,0 +1,64 @@
+Created At: 2026-12-01T22:38:52+07:00
+Completed At: 2026-12-01T22:38:54+07:00
+Command exited with code 0.
+
+Command output:
+--- TextMesh Pro Fonts ---
+  Assets/TextMesh Pro\Fonts\Fz-Thu-Phap-Giao-Long-Full SDF.asset
+  Assets/TextMesh Pro\Fonts\Fz-Thu-Phap-Giao-Long-Full.ttf
+  Assets/TextMesh Pro\Fonts\LiberationSans.ttf
+  Assets/TextMesh Pro\Resources\TMP Settings.asset
+  Assets/TextMesh Pro\Resources\Fonts & Materials\LiberationSans SDF - Fallback.asset
+  Assets/TextMesh Pro\Resources\Fonts & Materials\LiberationSans SDF.asset
+  Assets/TextMesh Pro\Resources\Fonts & Materials\vip.asset
+  Assets/TextMesh Pro\Resources\Sprite Assets\EmojiOne.asset
+  Assets/TextMesh Pro\Resources\Style Sheets\Default Style Sheet.asset
+
+--- Scene OnClick target component types ---
+  Assets/Scenes\MHoi1.unity:
+    BackButton -> fileID:0.m_Mode:
+    Button -> GO:ChestRewardPopup.SetActive
+  Assets/Scenes\UICombat.unity:
+    ContinueBtn -> GO:PauseUI.SetActive
+    BackToMap -> fileID:0.m_Mode:
+    CloseBtn -> GO:PauseUI.SetActive
+    PauseButton -> GO:PauseUI.SetActive
+  Assets/Scenes\dogiamscreen.unity:
+    XepTran -> fileID:0.SetActive
+    XepTran -> fileID:0.SetActive
+    XepTran -> fileID:0.SetActive
+    p5 -> GO:HeroStorage.SetActive
+    p2 -> GO:HeroStorage.SetActive
+    p6 -> GO:HeroStorage.SetActive
+    p3 -> GO:HeroStorage.SetActive
+    Close -> GO:HeroStorage.SetActive
+    Close -> GO:TranHinhBox.SetActive
+    Close -> GO:Close.SetActive
+    p4 -> GO:HeroStorage.SetActive
+    p1 -> GO:HeroStorage.SetActive
+  Assets/Scenes\heroscreen.unity:
+    p1 -> GO:HeroStorage.SetActive
+    Close -> GO:HeroStorage.SetActive
+    Close -> GO:TranHinhBox.SetActive
+    Close -> GO:Close.SetActive
+    p5 -> GO:HeroStorage.SetActive
+    p3 -> GO:HeroStorage.SetActive
+    p2 -> GO:HeroStorage.SetActive
+    p4 -> GO:HeroStorage.SetActive
+    p6 -> GO:HeroStorage.SetActive
+    XepTran -> GO:Panel.SetActive
+    XepTran -> GO:TranHinhBox.SetActive
+    XepTran -> GO:Close.SetActive
+  Assets/Scenes\loadingscene.unity:
+    Vaogaem -> clicksound (comp 82).Play
+  Assets/Scenes\mainscreen.unity:
+    Setting -> GO:Panel.SetActive
+    Setting -> GO:setting.SetActive
+    Button -> GO:setting.SetActive
+    Button -> GO:Panel.SetActive
+  Assets/Scenes\updatehero.unity:
+    Btn_Back -> TapSound (comp 82).Play
+    Previous -> TapSound (comp 82).Play
+    Break -> UpLVAndBreak (comp 82).Play
+    LvUp -> UpLVAndBreak (comp 82).Play
+    Next -> TapSound (comp 82).Play

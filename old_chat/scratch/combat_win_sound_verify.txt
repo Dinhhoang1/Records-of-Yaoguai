@@ -1,0 +1,6 @@
+Clips: victory='stage_win_fanfare' (2.41s), defeat='stage_lose_sound' (2.81s)
+BgmDuringCombat: isPlaying=True, clip='musicbgcb'
+OnWin: sfxPlaying=True, bgmPlaying=False
+OnLose: sfxPlaying=True, bgmPlaying=False
+BackToMap: bgmResumed=True, clip='nhac-nen'
+TOTAL_ISSUES=0

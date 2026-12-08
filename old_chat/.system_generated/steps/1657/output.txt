@@ -1,0 +1,18 @@
+Created At: 2026-12-02T12:54:47+07:00
+Completed At: 2026-12-02T12:54:50+07:00
+Command exited with code 0.
+
+Command output:
+- UniSlot
+  - ShadowImage
+  - CharacterImage
+  - HPBar
+    - HPFill
+  - RageBar
+    - HPFill
+  - Name
+---UNISLOT META---
+
+Assets\Prefabs\UniSlot.prefab.meta:2:guid: 0caf1d39cf2ac074aa86686845c4832a
+
+

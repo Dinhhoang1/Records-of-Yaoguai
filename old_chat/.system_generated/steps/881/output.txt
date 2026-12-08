@@ -1,0 +1,34 @@
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+editor.set_auto_tick	true	{"enabled":true,"intervalMs":16,"persisted":true}	{"enabled":"true"}
+Command	Success	Result	Parameters
+script	true	{"result":"OK: Applied non-data UI polish across sumscreen, UICombat, heroscreen, dogiamscreen, MHoi1, mainscreen, updatehero.","diagnostics":[],"compileMs":385,"executeMs":5837,"assemblyName":"PipelineRunScript_ApplyNonDataUIPolish_7bb3618ffa124e70887f313dc945fb98"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\ApplyNonDataUIPolish.cs","entry":"ApplyNonDataUIPolish.ApplyAll"}
+Command	Success	Result	Parameters
+editor.playmode	true	null	
+Error: Found a running Unity Editor with the Pipeline package installed, but its Pipeline server isn't reachable:
+
+  1. GameCki - D:\CompleteBuild\GameCki
+
+This can happen if the Editor just started, a domain reload is in progress, or the Pipeline package is too old. Check with unity pipeline list.
+Command	Success	Result	Parameters
+script	true	{"result":"sum_popup","diagnostics":[],"compileMs":2947,"executeMs":407,"assemblyName":"PipelineRunScript_VerifyPolishedTour_633566fe8d6948d7b49c946449b1a5c8"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\VerifyPolishedTour.cs","entry":"VerifyPolishedTour.TriggerSum10"}
+Command	Success	Result	Parameters
+capture	true	{"width":540,"height":960,"encoding":"png","bytes":442004,"source":"camera:Main Camera","savedPath":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\v_sum_popup.png"}	{"source":"camera","width":"540","height":"960","overlay":"true","output-path":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\v_sum_popup.png"}
+Command	Success	Result	Parameters
+script	true	{"result":"combat_normal","diagnostics":[],"compileMs":80,"executeMs":2542,"assemblyName":"PipelineRunScript_VerifyPolishedTour_d41889ac20c44795befe16138eeb39c8"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\VerifyPolishedTour.cs","entry":"VerifyPolishedTour.GoCombat"}
+Command	Success	Result	Parameters
+script	true	{"result":"combat_result","diagnostics":[],"compileMs":39,"executeMs":356,"assemblyName":"PipelineRunScript_VerifyPolishedTour_d5ab93d716c441ddb63e000dcdbb7368"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\VerifyPolishedTour.cs","entry":"VerifyPolishedTour.TriggerCombatSkip"}
+Command	Success	Result	Parameters
+capture	true	{"width":1280,"height":720,"encoding":"png","bytes":492038,"source":"screen","savedPath":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\v_combat_result.png"}	{"source":"screen","output-path":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\v_combat_result.png"}
+Command	Success	Result	Parameters
+script	true	{"result":"main_setting","diagnostics":[],"compileMs":34,"executeMs":2271,"assemblyName":"PipelineRunScript_VerifyPolishedTour_4a72588ac871411488670280fa801e88"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\VerifyPolishedTour.cs","entry":"VerifyPolishedTour.GoMainSetting"}
+Command	Success	Result	Parameters
+capture	true	{"width":540,"height":960,"encoding":"png","bytes":542363,"source":"camera:Main Camera","savedPath":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\v_main_setting.png"}	{"source":"camera","width":"540","height":"960","overlay":"true","output-path":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\v_main_setting.png"}
+Command	Success	Result	Parameters
+editor.playmode	true	null	
+Command	Success	Result	Parameters
+editor.set_auto_tick	true	{"enabled":false,"intervalMs":16,"persisted":true}	{"enabled":"false"}
+Command	Success	Result	Parameters
+console	true	{"entries":[],"cursor":343,"session":"2a63a28ac3e44d2b8e75d46c4a578537","returned":0,"dropped":false,"reset":false,"counts":{"error":14,"warn":0,"log":329},"groundTruth":{"sampledUtc":"2026-12-01T19:07:12.8219791Z","ageMs":138,"compilationFailed":false,"compiling":false,"consoleErrors":0,"consoleWarnings":0,"consoleLogs":5,"seeded":true}}	

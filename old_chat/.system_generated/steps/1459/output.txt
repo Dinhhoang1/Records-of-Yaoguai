@@ -1,0 +1,28 @@
+Created At: 2026-12-02T11:12:23+07:00
+Completed At: 2026-12-02T11:12:27+07:00
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+scene.list_open	true	[{"name":"heroscreen","path":"Assets/Scenes/heroscreen.unity","isLoaded":true,"isDirty":false,"isActive":true,"rootCount":7}]	
+---SCENES---
+bagscreen.unity
+daocuscreen.unity
+dogiamscreen.unity
+heroscreen.unity
+loadingscene.unity
+mainscreen.unity
+MHoi1.unity
+phubanscreen.unity
+quascreen.unity
+sumscreen.unity
+UICombat.unity
+updatehero.unity
+---HEROCARD PREFAB---
+m_Name: Text (TMP)
+m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+m_Name:
+m_text: 100
+m_Name: HeroCard
+m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+m_Name:

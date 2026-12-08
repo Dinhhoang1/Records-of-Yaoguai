@@ -1,0 +1,17 @@
+Command exited with code 0.
+
+Command output:
+Cleaned [SSR] Assets\AssetChuan\Thetuong\Yêu\hoyeu.png
+Cleaned [SSR] Assets\AssetChuan\Thetuong\Ma\mamecon.png
+Cleaned [SSR] Assets\AssetChuan\Thetuong\Quỷ\quydaxoa.png
+Cleaned [SSR] Assets\AssetChuan\Thetuong\Quỷ\quytannuongcard.png
+Cleaned [SSR] Assets\AssetChuan\Thetuong\Yêu\thantrung.png
+Cleaned [SSR] Assets\AssetChuan\Thetuong\Yêu\yeuho.png
+Cleaned [SR] Assets\AssetChuan\Thetuong\Quỷ\bachmucquycard.png
+Cleaned [SR] Assets\AssetChuan\Thetuong\Yêu\yeuke.png
+Cleaned [R] Assets\AssetChuan\Thetuong\Yêu\conhau.png
+Cleaned [R] Assets\AssetChuan\Thetuong\Ma\macaycard.png
+Cleaned [R] Assets\AssetChuan\Thetuong\Yêu\quancu.png
+Cleaned [R] Assets\AssetChuan\Thetuong\Ma\quanmacard.png
+Cleaned [R] Assets\AssetChuan\Thetuong\Yêu\ruayeu.png
+Total cleaned: 13

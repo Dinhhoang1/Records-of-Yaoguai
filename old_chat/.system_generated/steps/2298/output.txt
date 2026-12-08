@@ -1,0 +1,132 @@
+Created At: 2026-12-02T20:33:19+07:00
+Completed At: 2026-12-02T20:33:21+07:00
+Command exited with code 0.
+
+Command output:
+
+> Assets\Scenes\MHoi1.unity:1062:  m_text: "L\xE2n Y\xEAu"
+  Assets\Scenes\MHoi1.unity:1063:  m_isRightToLeft: 0
+  Assets\Scenes\MHoi1.unity:1064:  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  Assets\Scenes\MHoi1.unity:1065:  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+> Assets\Scenes\MHoi1.unity:1199:  m_text: 30
+  Assets\Scenes\MHoi1.unity:1200:  m_isRightToLeft: 0
+  Assets\Scenes\MHoi1.unity:1201:  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  Assets\Scenes\MHoi1.unity:1202:  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+> Assets\Scenes\MHoi1.unity:1315:  closePopupButton: {fileID: 1994728687}
+  Assets\Scenes\MHoi1.unity:1316:  popupTitleText: {fileID: 1014763055}
+  Assets\Scenes\MHoi1.unity:1317:  openChestSound: {fileID: 8300000, guid: 845670fec4bd0234eb0aea7f17e9691e, type: 3}
+  Assets\Scenes\MHoi1.unity:1318:  closeSound: {fileID: 8300000, guid: f90c08c923611684c8296708e07fb6ad, type: 3}
+> Assets\Scenes\MHoi1.unity:2558:  m_text: "Chu\u1ED9t Qu\u1EF7 "
+  Assets\Scenes\MHoi1.unity:2559:  m_isRightToLeft: 0
+  Assets\Scenes\MHoi1.unity:2560:  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  Assets\Scenes\MHoi1.unity:2561:  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+> Assets\Scenes\MHoi1.unity:2770:  m_text: '20
+  Assets\Scenes\MHoi1.unity:2771:
+  Assets\Scenes\MHoi1.unity:2772:'
+  Assets\Scenes\MHoi1.unity:2773:  m_isRightToLeft: 0
+> Assets\Scenes\MHoi1.unity:3598:  m_text: "\u1EA4n b\u1EA5t k\xEC \u0111\u1EC3 tho\xE1t "
+  Assets\Scenes\MHoi1.unity:3599:  m_isRightToLeft: 0
+  Assets\Scenes\MHoi1.unity:3600:  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  Assets\Scenes\MHoi1.unity:3601:  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+> Assets\Scenes\MHoi1.unity:3810:  m_text: "Y\xEAu C\xF2"
+  Assets\Scenes\MHoi1.unity:3811:  m_isRightToLeft: 0
+  Assets\Scenes\MHoi1.unity:3812:  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  Assets\Scenes\MHoi1.unity:3813:  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+> Assets\Scenes\MHoi1.unity:4320:  m_text: "Y\xEAu C\xF2"
+  Assets\Scenes\MHoi1.unity:4321:  m_isRightToLeft: 0
+  Assets\Scenes\MHoi1.unity:4322:  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  Assets\Scenes\MHoi1.unity:4323:  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+> Assets\Scenes\MHoi1.unity:4607:  m_text: "Y\xEAu C\xF2"
+  Assets\Scenes\MHoi1.unity:4608:  m_isRightToLeft: 0
+  Assets\Scenes\MHoi1.unity:4609:  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  Assets\Scenes\MHoi1.unity:4610:  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+> Assets\Scenes\MHoi1.unity:4846:  m_text: VIP 0
+  Assets\Scenes\MHoi1.unity:4847:  m_isRightToLeft: 0
+  Assets\Scenes\MHoi1.unity:4848:  m_fontAsset: {fileID: 11400000, guid: e7e46fe3126fed344b7d242feab2fde7, type: 2}
+  Assets\Scenes\MHoi1.unity:4849:  m_sharedMaterial: {fileID: 2180264, guid: e7e46fe3126fed344b7d242feab2fde7, type: 2}
+> Assets\Scenes\MHoi1.unity:5286:  m_text: "R\u01B0\u01A1ng M\u1ED1c 10 Sao"
+  Assets\Scenes\MHoi1.unity:5287:  m_isRightToLeft: 0
+  Assets\Scenes\MHoi1.unity:5288:  m_fontAsset: {fileID: 11400000, guid: 0a67335a5098bff4780cbb0d59593462, type: 2}
+  Assets\Scenes\MHoi1.unity:5289:  m_sharedMaterial: {fileID: 8535012933278852390, guid: 
+0a67335a5098bff4780cbb0d59593462, type: 2}
+> Assets\Scenes\MHoi1.unity:5517:  m_text: 50.000
+  Assets\Scenes\MHoi1.unity:5518:  m_isRightToLeft: 0
+  Assets\Scenes\MHoi1.unity:5519:  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  Assets\Scenes\MHoi1.unity:5520:  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+> Assets\Scenes\MHoi1.unity:6135:  m_text: "Y\xEAu C\xF2"
+  Assets\Scenes\MHoi1.unity:6136:  m_isRightToLeft: 0
+  Assets\Scenes\MHoi1.unity:6137:  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  Assets\Scenes\MHoi1.unity:6138:  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+> Assets\Scenes\MHoi1.unity:6683:  m_text: 10
+  Assets\Scenes\MHoi1.unity:6684:  m_isRightToLeft: 0
+  Assets\Scenes\MHoi1.unity:6685:  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  Assets\Scenes\MHoi1.unity:6686:  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+> Assets\Scenes\MHoi1.unity:7304:  m_text: "Y\xEAu C\xF2"
+  Assets\Scenes\MHoi1.unity:7305:  m_isRightToLeft: 0
+  Assets\Scenes\MHoi1.unity:7306:  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  Assets\Scenes\MHoi1.unity:7307:  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+> Assets\Scenes\MHoi1.unity:7395:  m_Name: StageSelectManager
+  Assets\Scenes\MHoi1.unity:7396:  m_TagString: Untagged
+  Assets\Scenes\MHoi1.unity:7397:  m_Icon: {fileID: 0}
+  Assets\Scenes\MHoi1.unity:7398:  m_NavMeshLayer: 0
+> Assets\Scenes\MHoi1.unity:7412:  m_EditorClassIdentifier: Assembly-CSharp::StageSelectManager
+> Assets\Scenes\MHoi1.unity:7413:  stages:
+> Assets\Scenes\MHoi1.unity:7414:  - stageNumber: 1
+> Assets\Scenes\MHoi1.unity:7415:    button: {fileID: 477534169}
+> Assets\Scenes\MHoi1.unity:7416:    labelText: {fileID: 1981195825}
+> Assets\Scenes\MHoi1.unity:7417:  - stageNumber: 2
+> Assets\Scenes\MHoi1.unity:7418:    button: {fileID: 1753432046}
+> Assets\Scenes\MHoi1.unity:7419:    labelText: {fileID: 810689099}
+> Assets\Scenes\MHoi1.unity:7420:  - stageNumber: 3
+> Assets\Scenes\MHoi1.unity:7421:    button: {fileID: 759947494}
+> Assets\Scenes\MHoi1.unity:7422:    labelText: {fileID: 1753404684}
+> Assets\Scenes\MHoi1.unity:7423:  - stageNumber: 4
+> Assets\Scenes\MHoi1.unity:7424:    button: {fileID: 1219209434}
+> Assets\Scenes\MHoi1.unity:7425:    labelText: {fileID: 1857699298}
+> Assets\Scenes\MHoi1.unity:7426:  - stageNumber: 5
+> Assets\Scenes\MHoi1.unity:7427:    button: {fileID: 954113039}
+> Assets\Scenes\MHoi1.unity:7428:    labelText: {fileID: 241689548}
+> Assets\Scenes\MHoi1.unity:7429:  - stageNumber: 6
+> Assets\Scenes\MHoi1.unity:7430:    button: {fileID: 134884054}
+> Assets\Scenes\MHoi1.unity:7431:    labelText: {fileID: 853466852}
+> Assets\Scenes\MHoi1.unity:7432:  - stageNumber: 7
+> Assets\Scenes\MHoi1.unity:7433:    button: {fileID: 1623296112}
+> Assets\Scenes\MHoi1.unity:7434:    labelText: {fileID: 1260575958}
+> Assets\Scenes\MHoi1.unity:7435:  - stageNumber: 8
+> Assets\Scenes\MHoi1.unity:7436:    button: {fileID: 1463191401}
+> Assets\Scenes\MHoi1.unity:7437:    labelText: {fileID: 1512350371}
+> Assets\Scenes\MHoi1.unity:7438:  - stageNumber: 9
+> Assets\Scenes\MHoi1.unity:7439:    button: {fileID: 1843540738}
+> Assets\Scenes\MHoi1.unity:7440:    labelText: {fileID: 743713730}
+> Assets\Scenes\MHoi1.unity:7441:  - stageNumber: 10
+> Assets\Scenes\MHoi1.unity:7442:    button: {fileID: 1323159798}
+> Assets\Scenes\MHoi1.unity:7443:    labelText: {fileID: 552805951}
+  Assets\Scenes\MHoi1.unity:7444:  mapScrollRect: {fileID: 1582977798}
+  Assets\Scenes\MHoi1.unity:7445:  clickSound: {fileID: 8300000, guid: f90c08c923611684c8296708e07fb6ad, type: 3}
+  Assets\Scenes\MHoi1.unity:7446:  combatSceneName: UICombat
+> Assets\Scenes\MHoi1.unity:7626:  m_text: 0
+  Assets\Scenes\MHoi1.unity:7627:  m_isRightToLeft: 0
+  Assets\Scenes\MHoi1.unity:7628:  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  Assets\Scenes\MHoi1.unity:7629:  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+> Assets\Scenes\MHoi1.unity:8100:  m_text: "Y\xEAu C\xF2"
+  Assets\Scenes\MHoi1.unity:8101:  m_isRightToLeft: 0
+  Assets\Scenes\MHoi1.unity:8102:  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  Assets\Scenes\MHoi1.unity:8103:  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+> Assets\Scenes\MHoi1.unity:8771:  m_text: "Y\xEAu C\xF2"
+  Assets\Scenes\MHoi1.unity:8772:  m_isRightToLeft: 0
+  Assets\Scenes\MHoi1.unity:8773:  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  Assets\Scenes\MHoi1.unity:8774:  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+> Assets\Scenes\MHoi1.unity:9048:  m_text: 0/30
+  Assets\Scenes\MHoi1.unity:9049:  m_isRightToLeft: 0
+  Assets\Scenes\MHoi1.unity:9050:  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  Assets\Scenes\MHoi1.unity:9051:  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+> Assets\Scenes\MHoi1.unity:9467:  m_text: 500
+  Assets\Scenes\MHoi1.unity:9468:  m_isRightToLeft: 0
+  Assets\Scenes\MHoi1.unity:9469:  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  Assets\Scenes\MHoi1.unity:9470:  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+> Assets\Scenes\MHoi1.unity:9604:  m_text: "Y\xEAu C\xF2"
+  Assets\Scenes\MHoi1.unity:9605:  m_isRightToLeft: 0
+  Assets\Scenes\MHoi1.unity:9606:  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  Assets\Scenes\MHoi1.unity:9607:  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+
+

@@ -1,0 +1,181 @@
+Created At: 2026-12-02T12:42:54+07:00
+Completed At: 2026-12-02T12:42:57+07:00
+Command exited with code 0.
+
+Command output:
+
+> Assets\AssetChuan\aoset1.png.meta:22:    borderMipMap: 0
+  Assets\AssetChuan\aoset1.png.meta:23:    mipMapsPreserveCoverage: 0
+  Assets\AssetChuan\aoset1.png.meta:24:    alphaTestReferenceValue: 0.5
+  Assets\AssetChuan\aoset1.png.meta:25:    mipMapFadeDistanceStart: 1
+  Assets\AssetChuan\aoset1.png.meta:26:    mipMapFadeDistanceEnd: 3
+> Assets\AssetChuan\aoset1.png.meta:55:  spriteMode: 1
+  Assets\AssetChuan\aoset1.png.meta:56:  spriteExtrude: 1
+  Assets\AssetChuan\aoset1.png.meta:57:  spriteMeshType: 1
+> Assets\AssetChuan\aoset1.png.meta:58:  alignment: 0
+  Assets\AssetChuan\aoset1.png.meta:59:  spritePivot: {x: 0.5, y: 0.5}
+  Assets\AssetChuan\aoset1.png.meta:60:  spritePixelsToUnits: 100
+> Assets\AssetChuan\aoset1.png.meta:61:  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  Assets\AssetChuan\aoset1.png.meta:62:  spriteGenerateFallbackPhysicsShape: 1
+  Assets\AssetChuan\aoset1.png.meta:63:  alphaUsage: 1
+  Assets\AssetChuan\aoset1.png.meta:64:  alphaIsTransparency: 1
+  Assets\AssetChuan\aoset1.png.meta:65:  spriteTessellationDetail: -1
+> Assets\AssetChuan\aoset1.png.meta:110:      rect:
+  Assets\AssetChuan\aoset1.png.meta:111:        serializedVersion: 2
+  Assets\AssetChuan\aoset1.png.meta:112:        x: 174
+  Assets\AssetChuan\aoset1.png.meta:113:        y: 265
+> Assets\AssetChuan\aoset1.png.meta:114:        width: 269
+> Assets\AssetChuan\aoset1.png.meta:115:        height: 262
+> Assets\AssetChuan\aoset1.png.meta:116:      alignment: 0
+  Assets\AssetChuan\aoset1.png.meta:117:      pivot: {x: 0, y: 0}
+> Assets\AssetChuan\aoset1.png.meta:118:      border: {x: 0, y: 0, z: 0, w: 0}
+  Assets\AssetChuan\aoset1.png.meta:119:      customData: 
+  Assets\AssetChuan\aoset1.png.meta:120:      outline: []
+  Assets\AssetChuan\aoset1.png.meta:121:      physicsShape: []
+  Assets\AssetChuan\aoset1.png.meta:122:      tessellationDetail: -1
+> Assets\AssetChuan\aoset1.png.meta:132:      rect:
+  Assets\AssetChuan\aoset1.png.meta:133:        serializedVersion: 2
+  Assets\AssetChuan\aoset1.png.meta:134:        x: 183
+  Assets\AssetChuan\aoset1.png.meta:135:        y: 521
+> Assets\AssetChuan\aoset1.png.meta:136:        width: 16
+> Assets\AssetChuan\aoset1.png.meta:137:        height: 6
+> Assets\AssetChuan\aoset1.png.meta:138:      alignment: 0
+  Assets\AssetChuan\aoset1.png.meta:139:      pivot: {x: 0, y: 0}
+> Assets\AssetChuan\aoset1.png.meta:140:      border: {x: 0, y: 0, z: 0, w: 0}
+  Assets\AssetChuan\aoset1.png.meta:141:      customData: 
+  Assets\AssetChuan\aoset1.png.meta:142:      outline: []
+  Assets\AssetChuan\aoset1.png.meta:143:      physicsShape: []
+  Assets\AssetChuan\aoset1.png.meta:144:      tessellationDetail: -1
+> Assets\AssetChuan\aoset1.png.meta:154:      rect:
+  Assets\AssetChuan\aoset1.png.meta:155:        serializedVersion: 2
+  Assets\AssetChuan\aoset1.png.meta:156:        x: 263
+  Assets\AssetChuan\aoset1.png.meta:157:        y: 518
+> Assets\AssetChuan\aoset1.png.meta:158:        width: 33
+> Assets\AssetChuan\aoset1.png.meta:159:        height: 9
+> Assets\AssetChuan\aoset1.png.meta:160:      alignment: 0
+  Assets\AssetChuan\aoset1.png.meta:161:      pivot: {x: 0, y: 0}
+> Assets\AssetChuan\aoset1.png.meta:162:      border: {x: 0, y: 0, z: 0, w: 0}
+  Assets\AssetChuan\aoset1.png.meta:163:      customData: 
+  Assets\AssetChuan\aoset1.png.meta:164:      outline: []
+  Assets\AssetChuan\aoset1.png.meta:165:      physicsShape: []
+  Assets\AssetChuan\aoset1.png.meta:166:      tessellationDetail: -1
+> Assets\AssetChuan\giayset1.png.meta:16:    borderMipMap: 0
+  Assets\AssetChuan\giayset1.png.meta:17:    mipMapsPreserveCoverage: 0
+  Assets\AssetChuan\giayset1.png.meta:18:    alphaTestReferenceValue: 0.5
+  Assets\AssetChuan\giayset1.png.meta:19:    mipMapFadeDistanceStart: 1
+  Assets\AssetChuan\giayset1.png.meta:20:    mipMapFadeDistanceEnd: 3
+> Assets\AssetChuan\giayset1.png.meta:49:  spriteMode: 2
+  Assets\AssetChuan\giayset1.png.meta:50:  spriteExtrude: 1
+  Assets\AssetChuan\giayset1.png.meta:51:  spriteMeshType: 1
+> Assets\AssetChuan\giayset1.png.meta:52:  alignment: 0
+  Assets\AssetChuan\giayset1.png.meta:53:  spritePivot: {x: 0.5, y: 0.5}
+  Assets\AssetChuan\giayset1.png.meta:54:  spritePixelsToUnits: 100
+> Assets\AssetChuan\giayset1.png.meta:55:  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  Assets\AssetChuan\giayset1.png.meta:56:  spriteGenerateFallbackPhysicsShape: 1
+  Assets\AssetChuan\giayset1.png.meta:57:  alphaUsage: 1
+  Assets\AssetChuan\giayset1.png.meta:58:  alphaIsTransparency: 1
+  Assets\AssetChuan\giayset1.png.meta:59:  spriteTessellationDetail: -1
+> Assets\AssetChuan\giayset1.png.meta:104:      rect:
+  Assets\AssetChuan\giayset1.png.meta:105:        serializedVersion: 2
+  Assets\AssetChuan\giayset1.png.meta:106:        x: 185
+  Assets\AssetChuan\giayset1.png.meta:107:        y: 261
+> Assets\AssetChuan\giayset1.png.meta:108:        width: 242
+> Assets\AssetChuan\giayset1.png.meta:109:        height: 238
+> Assets\AssetChuan\giayset1.png.meta:110:      alignment: 0
+  Assets\AssetChuan\giayset1.png.meta:111:      pivot: {x: 0, y: 0}
+> Assets\AssetChuan\giayset1.png.meta:112:      border: {x: 0, y: 0, z: 0, w: 0}
+  Assets\AssetChuan\giayset1.png.meta:113:      customData: 
+  Assets\AssetChuan\giayset1.png.meta:114:      outline: []
+  Assets\AssetChuan\giayset1.png.meta:115:      physicsShape: []
+  Assets\AssetChuan\giayset1.png.meta:116:      tessellationDetail: -1
+---EQUIP BUTTON SIZES---
+> Assets\Prefabs\EquipmentSlot.prefab:31:  m_LocalScale: {x: 1, y: 1, z: 1}
+  Assets\Prefabs\EquipmentSlot.prefab:32:  m_ConstrainProportionsScale: 0
+  Assets\Prefabs\EquipmentSlot.prefab:33:  m_Children:
+  Assets\Prefabs\EquipmentSlot.prefab:34:  - {fileID: 1420004642983264957}
+> Assets\Prefabs\EquipmentSlot.prefab:40:  m_SizeDelta: {x: 0, y: 0}
+  Assets\Prefabs\EquipmentSlot.prefab:41:  m_Pivot: {x: 0.5, y: 0.5}
+  Assets\Prefabs\EquipmentSlot.prefab:42:--- !u!222 &7097455974003098167
+  Assets\Prefabs\EquipmentSlot.prefab:43:CanvasRenderer:
+> Assets\Prefabs\EquipmentSlot.prefab:137:  m_Name: Image
+  Assets\Prefabs\EquipmentSlot.prefab:138:  m_TagString: Untagged
+  Assets\Prefabs\EquipmentSlot.prefab:139:  m_Icon: {fileID: 0}
+  Assets\Prefabs\EquipmentSlot.prefab:140:  m_NavMeshLayer: 0
+> Assets\Prefabs\EquipmentSlot.prefab:152:  m_LocalScale: {x: 1, y: 1, z: 1}
+  Assets\Prefabs\EquipmentSlot.prefab:153:  m_ConstrainProportionsScale: 0
+  Assets\Prefabs\EquipmentSlot.prefab:154:  m_Children: []
+  Assets\Prefabs\EquipmentSlot.prefab:155:  m_Father: {fileID: 2025873579730823289}
+> Assets\Prefabs\EquipmentSlot.prefab:160:  m_SizeDelta: {x: 100, y: 100}
+  Assets\Prefabs\EquipmentSlot.prefab:161:  m_Pivot: {x: 0.5, y: 0.5}
+  Assets\Prefabs\EquipmentSlot.prefab:162:--- !u!222 &8084349951295280238
+  Assets\Prefabs\EquipmentSlot.prefab:163:CanvasRenderer:
+> Assets\Prefabs\EquipmentSlot.prefab:243:  m_LocalScale: {x: 1, y: 1, z: 1}
+  Assets\Prefabs\EquipmentSlot.prefab:244:  m_ConstrainProportionsScale: 0
+  Assets\Prefabs\EquipmentSlot.prefab:245:  m_Children:
+  Assets\Prefabs\EquipmentSlot.prefab:246:  - {fileID: 7803522038741185561}
+> Assets\Prefabs\EquipmentSlot.prefab:252:  m_SizeDelta: {x: 0, y: 0}
+  Assets\Prefabs\EquipmentSlot.prefab:253:  m_Pivot: {x: 0.5, y: 0.5}
+  Assets\Prefabs\EquipmentSlot.prefab:254:--- !u!222 &7293561636474574943
+  Assets\Prefabs\EquipmentSlot.prefab:255:CanvasRenderer:
+> Assets\Prefabs\EquipmentSlot.prefab:349:  m_Name: Image
+  Assets\Prefabs\EquipmentSlot.prefab:350:  m_TagString: Untagged
+  Assets\Prefabs\EquipmentSlot.prefab:351:  m_Icon: {fileID: 0}
+  Assets\Prefabs\EquipmentSlot.prefab:352:  m_NavMeshLayer: 0
+> Assets\Prefabs\EquipmentSlot.prefab:364:  m_LocalScale: {x: 1, y: 1, z: 1}
+  Assets\Prefabs\EquipmentSlot.prefab:365:  m_ConstrainProportionsScale: 0
+  Assets\Prefabs\EquipmentSlot.prefab:366:  m_Children: []
+  Assets\Prefabs\EquipmentSlot.prefab:367:  m_Father: {fileID: 7743458403561935308}
+> Assets\Prefabs\EquipmentSlot.prefab:372:  m_SizeDelta: {x: 100, y: 100}
+  Assets\Prefabs\EquipmentSlot.prefab:373:  m_Pivot: {x: 0.5, y: 0.5}
+  Assets\Prefabs\EquipmentSlot.prefab:374:--- !u!222 &7300217315637393318
+  Assets\Prefabs\EquipmentSlot.prefab:375:CanvasRenderer:
+> Assets\Prefabs\EquipmentSlot.prefab:455:  m_LocalScale: {x: 1, y: 1, z: 1}
+  Assets\Prefabs\EquipmentSlot.prefab:456:  m_ConstrainProportionsScale: 0
+  Assets\Prefabs\EquipmentSlot.prefab:457:  m_Children:
+  Assets\Prefabs\EquipmentSlot.prefab:458:  - {fileID: 299484340507654668}
+> Assets\Prefabs\EquipmentSlot.prefab:464:  m_SizeDelta: {x: 0, y: 0}
+  Assets\Prefabs\EquipmentSlot.prefab:465:  m_Pivot: {x: 0.5, y: 0.5}
+  Assets\Prefabs\EquipmentSlot.prefab:466:--- !u!222 &1997482545291460703
+  Assets\Prefabs\EquipmentSlot.prefab:467:CanvasRenderer:
+> Assets\Prefabs\EquipmentSlot.prefab:561:  m_Name: Image
+  Assets\Prefabs\EquipmentSlot.prefab:562:  m_TagString: Untagged
+  Assets\Prefabs\EquipmentSlot.prefab:563:  m_Icon: {fileID: 0}
+  Assets\Prefabs\EquipmentSlot.prefab:564:  m_NavMeshLayer: 0
+> Assets\Prefabs\EquipmentSlot.prefab:576:  m_LocalScale: {x: 1, y: 1, z: 1}
+  Assets\Prefabs\EquipmentSlot.prefab:577:  m_ConstrainProportionsScale: 0
+  Assets\Prefabs\EquipmentSlot.prefab:578:  m_Children: []
+  Assets\Prefabs\EquipmentSlot.prefab:579:  m_Father: {fileID: 283032033363847553}
+> Assets\Prefabs\EquipmentSlot.prefab:584:  m_SizeDelta: {x: 100, y: 100}
+  Assets\Prefabs\EquipmentSlot.prefab:585:  m_Pivot: {x: 0.5, y: 0.5}
+  Assets\Prefabs\EquipmentSlot.prefab:586:--- !u!222 &2611819559333116469
+  Assets\Prefabs\EquipmentSlot.prefab:587:CanvasRenderer:
+> Assets\Prefabs\EquipmentSlot.prefab:665:  m_LocalScale: {x: 1, y: 1, z: 1}
+  Assets\Prefabs\EquipmentSlot.prefab:666:  m_ConstrainProportionsScale: 0
+  Assets\Prefabs\EquipmentSlot.prefab:667:  m_Children:
+  Assets\Prefabs\EquipmentSlot.prefab:668:  - {fileID: 9198595135388280900}
+> Assets\Prefabs\EquipmentSlot.prefab:677:  m_SizeDelta: {x: 0, y: 0}
+  Assets\Prefabs\EquipmentSlot.prefab:678:  m_Pivot: {x: 0.5, y: 0.5}
+  Assets\Prefabs\EquipmentSlot.prefab:679:--- !u!114 &3275822077365837709
+  Assets\Prefabs\EquipmentSlot.prefab:680:MonoBehaviour:
+> Assets\Prefabs\EquipmentSlot.prefab:731:  m_LocalScale: {x: 1, y: 1, z: 1}
+  Assets\Prefabs\EquipmentSlot.prefab:732:  m_ConstrainProportionsScale: 0
+  Assets\Prefabs\EquipmentSlot.prefab:733:  m_Children:
+  Assets\Prefabs\EquipmentSlot.prefab:734:  - {fileID: 3250609141463403397}
+> Assets\Prefabs\EquipmentSlot.prefab:740:  m_SizeDelta: {x: 0, y: 0}
+  Assets\Prefabs\EquipmentSlot.prefab:741:  m_Pivot: {x: 0.5, y: 0.5}
+  Assets\Prefabs\EquipmentSlot.prefab:742:--- !u!222 &1429048751535818716
+  Assets\Prefabs\EquipmentSlot.prefab:743:CanvasRenderer:
+> Assets\Prefabs\EquipmentSlot.prefab:837:  m_Name: Image
+  Assets\Prefabs\EquipmentSlot.prefab:838:  m_TagString: Untagged
+  Assets\Prefabs\EquipmentSlot.prefab:839:  m_Icon: {fileID: 0}
+  Assets\Prefabs\EquipmentSlot.prefab:840:  m_NavMeshLayer: 0
+> Assets\Prefabs\EquipmentSlot.prefab:852:  m_LocalScale: {x: 1, y: 1, z: 1}
+  Assets\Prefabs\EquipmentSlot.prefab:853:  m_ConstrainProportionsScale: 0
+  Assets\Prefabs\EquipmentSlot.prefab:854:  m_Children: []
+  Assets\Prefabs\EquipmentSlot.prefab:855:  m_Father: {fileID: 9198595135388280900}
+> Assets\Prefabs\EquipmentSlot.prefab:860:  m_SizeDelta: {x: 100, y: 100}
+  Assets\Prefabs\EquipmentSlot.prefab:861:  m_Pivot: {x: 0.5, y: 0.5}
+  Assets\Prefabs\EquipmentSlot.prefab:862:--- !u!222 &4740527591042183344
+  Assets\Prefabs\EquipmentSlot.prefab:863:CanvasRenderer:
+
+

@@ -1,0 +1,11 @@
+Created At: 2026-12-02T00:25:15+07:00
+Completed At: 2026-12-02T00:25:25+07:00
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+editor	true	{"enabled":true,"intervalMs":16,"persisted":true}	{"enabled":"true"}
+Command	Success	Result	Parameters
+script	true	Assets/Scenes/mainscreen.unity	{"code":"return UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene().path;"}
+Command	Success	Result	Parameters
+script	true	false	{"code":"return UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene().isDirty;"}

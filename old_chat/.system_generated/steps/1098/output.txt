@@ -1,0 +1,11 @@
+Created At: 2026-12-02T09:16:42+07:00
+Completed At: 2026-12-02T09:16:53+07:00
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+editor.status	true	{"status":"ready","compiling":false,"domainReloadInProgress":false,"codeLoadCount":5,"autoRefresh":"enabled","playMode":"stopped","runInBackground":false,"lastHeartbeat":"2026-12-02T02:16:46.0346994Z","projectPath":"D:\\CompleteBuild\\GameCki","unityVersion":"6000.3.13f1","role":"main","instanceName":"Main Editor"}	
+Command	Success	Result	Parameters
+script	true	{"result":"OK: Generated 13 heroes, 4 monsters, 18 items, ShopCatalog, SummonPool, CampaignCatalog (15 chapters), and GameDatabase. | monsters=4, nullMonsterSprites=0","diagnostics":[],"compileMs":1859,"executeMs":1410,"assemblyName":"PipelineRunScript_RunDataGenOnce_86b0b10ab9054e2e95637ca664aa394d"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\RunDataGenOnce.cs","entry":"RunDataGenOnce.CheckDb"}
+Command	Success	Result	Parameters
+console	true	{"entries":[],"cursor":27,"session":"142d62d2f2534e10a75f653b35790213","returned":0,"dropped":false,"reset":false,"counts":{"error":0,"warn":0,"log":27},"groundTruth":{"sampledUtc":"2026-12-02T02:16:52.3270302Z","ageMs":138,"compilationFailed":false,"compiling":false,"consoleErrors":0,"consoleWarnings":0,"consoleLogs":5,"seeded":true}}	

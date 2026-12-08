@@ -1,0 +1,9 @@
+Created At: 2026-12-03T03:29:40+07:00
+Completed At: 2026-12-03T03:29:43+07:00
+Command exited with code 0.
+
+Command output:
+/Yêu/yeuho.png min_x_bright: 0.247 max_x_bright: 0.755
+/Quỷ/bachmucquycard.png min_x_bright: 0.266 max_x_bright: 0.734
+/Ma/macaycard.png min_x_bright: 0.247 max_x_bright: 0.709
+/Ma/mamecon.png min_x_bright: 0.263 max_x_bright: 0.755

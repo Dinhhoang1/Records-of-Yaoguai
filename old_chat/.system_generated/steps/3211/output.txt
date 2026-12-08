@@ -1,0 +1,30 @@
+Created At: 2026-12-03T01:25:56+07:00
+Completed At: 2026-12-03T01:25:58+07:00
+Command exited with code 0.
+
+Command output:
+
+
+ProcessId   : 37100
+CommandLine : "C:\Program Files\Unity Hub\resources\unity.exe" serve
+
+ProcessId   : 16464
+CommandLine : "C:\Program Files\Unity\Hub\Editor\6000.3.13f1\Editor\Unity.exe" -projectpath D:\CompleteBuild\GameCki 
+              -acceptSoftwareTermsForThisRunOnly -useHub -hubIPC -cloudEnvironment production -licensingIpc 
+              LicenseClient-dinhhoang -hubSessionId 671dc425-dbdb-4b05-a47b-c1a9bdf2f269 -accessToken 
+              VdZB3TjSR9BPBfWGQK2qigUHZSQb_w8wmZQpNKLYQsg011f
+
+ProcessId   : 31820
+CommandLine : "C:\Program Files\Unity\Hub\Editor\6000.3.13f1\Editor\Unity.exe" "-adb2" "-batchMode" "-noUpm" "-name" 
+              "AssetImportWorker8" "-projectPath" "D:/CompleteBuild/GameCki" "-logFile" "Logs/AssetImportWorker8.log" 
+              "-srvPort" "53983" "-licensingIpc" "LicenseClient-dinhhoang" "-job-worker-count" "7" 
+              "-background-job-worker-count" "8" "-gc-helper-count" "1" "-name" "AssetImport"
+
+ProcessId   : 34420
+CommandLine : "C:\Program Files\Unity\Hub\Editor\6000.3.13f1\Editor\Unity.exe" "-adb2" "-batchMode" "-noUpm" "-name" 
+              "AssetImportWorker10" "-projectPath" "D:/CompleteBuild/GameCki" "-logFile" 
+              "Logs/AssetImportWorker10.log" "-srvPort" "53983" "-licensingIpc" "LicenseClient-dinhhoang" 
+              "-job-worker-count" "7" "-background-job-worker-count" "8" "-gc-helper-count" "1" "-name" "AssetImport"
+
+
+

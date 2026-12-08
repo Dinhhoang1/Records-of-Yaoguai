@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11bdabe00bd94e1438f81005955a7c15, type: 3}
+  m_Name: equip_weapon_2
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDataSO
+  itemId: equip_weapon_2
+  itemName: "Ph\xE1 Thi\xEAn K\xEDch"
+  category: 2
+  rarity: 2
+  icon: {fileID: 2642952019929683098, guid: 106062c4b3a41d1448b04c62c55f49fb, type: 3}
+  maxStack: 9999
+  description: "Th\u1EA7n k\xEDch r\xE8n t\u1EEB h\u1ECFa thi\u1EBFt."
+  equipSlot: 1
+  bonusHp: 0
+  bonusAtk: 260
+  bonusDef: 0
+  bonusSpd: 8
+  staminaRestore: 0
+  activityRestore: 0
+  silverGrant: 0
+  goldGrant: 0
+  expGrant: 0

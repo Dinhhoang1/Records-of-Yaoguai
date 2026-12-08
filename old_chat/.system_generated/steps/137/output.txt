@@ -1,0 +1,21 @@
+Created At: 2026-12-01T23:01:37+07:00
+Completed At: 2026-12-01T23:01:41+07:00
+Command exited with code 0.
+
+Command output:
+Image size: 768 1376
+Flame candidate (px, x1, y1, x2, y2): (7424, 72, 840, 252, 1011)
+Flame candidate (px, x1, y1, x2, y2): (6371, 206, 1079, 280, 1209)
+Flame candidate (px, x1, y1, x2, y2): (4513, 83, 732, 283, 824)
+Flame candidate (px, x1, y1, x2, y2): (4158, 579, 1017, 646, 1120)
+Flame candidate (px, x1, y1, x2, y2): (2120, 636, 897, 687, 964)
+Flame candidate (px, x1, y1, x2, y2): (2118, 5, 685, 148, 755)
+Flame candidate (px, x1, y1, x2, y2): (1932, 126, 694, 201, 755)
+Flame candidate (px, x1, y1, x2, y2): (1641, 443, 944, 485, 1007)
+Flame candidate (px, x1, y1, x2, y2): (1442, 384, 889, 476, 959)
+Flame candidate (px, x1, y1, x2, y2): (1394, 162, 834, 229, 874)
+Flame candidate (px, x1, y1, x2, y2): (983, 468, 1014, 540, 1062)
+Flame candidate (px, x1, y1, x2, y2): (574, 104, 1217, 130, 1251)
+Flame candidate (px, x1, y1, x2, y2): (491, 225, 851, 260, 880)
+Flame candidate (px, x1, y1, x2, y2): (456, 39, 979, 57, 1011)
+Flame candidate (px, x1, y1, x2, y2): (370, 637, 1189, 665, 1211)

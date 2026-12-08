@@ -1,0 +1,7 @@
+Created At: 2026-12-02T11:01:32+07:00
+Completed At: 2026-12-02T11:01:35+07:00
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+console	true	{"entries":[{"seq":80,"timestampUtc":"2026-12-02T04:00:54.6427213Z","level":"error","logType":"Error","message":"Assets\\Scripts\\Editor\\GameDataGenerator.cs(793,40): error CS0103: The name 'StringComparer' does not exist in the current context","stackTrace":"","seeded":false}],"cursor":80,"session":"142d62d2f2534e10a75f653b35790213","returned":1,"dropped":false,"reset":false,"counts":{"error":10,"warn":1,"log":69},"groundTruth":{"sampledUtc":"2026-12-02T04:01:34.8232414Z","ageMs":105,"compilationFailed":true,"compiling":false,"consoleErrors":1,"consoleWarnings":0,"consoleLogs":0,"seeded":true}}	{"since":"79"}

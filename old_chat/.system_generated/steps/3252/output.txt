@@ -1,0 +1,51 @@
+Command exited with code 0.
+
+Command output:
+
+   Id Responding MainWindowTitle         
+   -- ---------- ---------------         
+23364       True                         
+37100       True                         
+39912       True Recovering Scene Backups
+Process architecture: x64
+Date: 2026-12-02T18:29:44Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 8436, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              7e96e68033154b56bc8fc603a1e55252
+  Correlation Id:          081f281a8a45e4c8951660c64e164eb0
+  External correlation Id: 4714161386271692283
+  Machine Id:              QigxdPwjNDFc648gUd4Dhk3YZs4=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-dinhhoang" (connect: 0.00s, validation: 0.00s, handshake: 0.03s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-dinhhoang-notifications" at "2026-12-02T18:29:44.7528166Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968263798237-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.05s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.13f1\Editor\Unity.exe
+-projectpath
+D:\CompleteBuild\GameCki
+-acceptSoftwareTermsForThisRunOnly
+-logFile
+C:\Users\dinhhoang\.gemini\antigravity\brain\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\scratch\unity_open.log
+-useHub
+-hubIPC
+-cloudEnvironment
+production
+-hubSessionId
+6f316fed-3807-4d36-a482-7560c863ada2
+-accessToken
+-KfeosE1DsWwguIpF5PxkJVFdRFP9y7WZn_T2Z16v9w011f
+Successfully changed project path to: D:\CompleteBuild\GameCki
+D:/CompleteBuild/GameCki
+
+

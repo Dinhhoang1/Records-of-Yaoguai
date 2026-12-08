@@ -1,0 +1,7 @@
+Created At: 2026-12-03T02:07:08+07:00
+Completed At: 2026-12-03T02:07:11+07:00
+Command exited with code 0.
+
+Command output:
+Saved D:/CompleteBuild/GameCki/Assets/AssetChuan/longchau.png: crop=(280x277)
+Saved D:/CompleteBuild/GameCki/Assets/AssetChuan/hondang.png: crop=(267x278)

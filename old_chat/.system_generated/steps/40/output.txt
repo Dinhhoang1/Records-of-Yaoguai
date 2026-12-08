@@ -1,0 +1,13 @@
+Created At: 2026-12-01T22:42:31+07:00
+Completed At: 2026-12-01T22:42:33+07:00
+Command exited with code 0.
+
+Command output:
+Line 2648: --- !u!1 &634920488
+Line 2658:   - component: {fileID: 634920491}
+Line 2672:   m_GameObject: {fileID: 634920488}
+Line 2696:   m_GameObject: {fileID: 634920488}
+Line 2716: --- !u!114 &634920491
+Line 2722:   m_GameObject: {fileID: 634920488}
+Line 2725:   m_Script: {fileID: 11500000, guid: 315d5fa1f8ce43345acadaa8b72ff97c, type: 3}
+Hierarchy path: Canvas (GO:621178230, T:621178234) -> Button (GO:634920488, T:634920489)

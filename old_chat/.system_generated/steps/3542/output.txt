@@ -1,0 +1,6 @@
+Created At: 2026-12-03T02:33:14+07:00
+Completed At: 2026-12-03T02:33:17+07:00
+Command exited with code 0.
+
+Command output:
+Trimmed Assets/Sound/uplv(1).WAV -> Assets/Sound/shop_buy_sfx.wav: skipped 128.8ms, newDur=1.10s

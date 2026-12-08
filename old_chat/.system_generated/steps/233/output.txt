@@ -1,0 +1,9 @@
+Created At: 2026-12-01T23:44:08+07:00
+Completed At: 2026-12-01T23:44:15+07:00
+Command exited with code 0.
+
+Command output:
+Command	Success	Result	Parameters
+editor	true	{"enabled":true,"intervalMs":16,"persisted":true}	{"enabled":"true"}
+Command	Success	Result	Parameters
+script	true	{"result":"Scene=Assets/Scenes/loadingscene.unity, isDirty=True\r\n- Main Camera\r\n- Global Light 2D\r\n- Canvas\r\n  - bg\r\n    - Flames\r\n      - Flame_CyanLeft\r\n      - Flame_VioletCenter\r\n      - Flame_CyanRight\r\n      - Flame_PurpleBig\r\n      - Flame_RedBig\r\n      - Flame_RedSmall\r\n      - Flame_OrangeSmall\r\n  - SafeArea\r\n    - GameName\r\n    - loading\r\n      - ProgressFill\r\n      - Text (TMP)\r\n    - Vaogaem [inactive]\r\n      - Text (TMP)\r\n  - FadeOverlay\r\n- EventSystem\r\n- musicbg\r\n- clicksound\r\n- LoadingManager\r\n","diagnostics":[],"compileMs":456,"executeMs":1,"assemblyName":"PipelineRunScript_InspectOpenScene_78a83aa4d89c42b4ab785acfb55fa53c"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\InspectOpenScene.cs","entry":"InspectOpenScene.Dump"}
