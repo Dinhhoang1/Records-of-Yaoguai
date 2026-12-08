@@ -1,3 +1,0 @@
-Created At: 2026-12-02T10:59:07+07:00
-Completed At: 2026-12-02T10:59:10+07:00
-Made 1 replacement in d:\CompleteBuild\GameCki\Assets\Scripts\Data\ItemDataSO.cs starting at line 1 (+9/-0 lines).

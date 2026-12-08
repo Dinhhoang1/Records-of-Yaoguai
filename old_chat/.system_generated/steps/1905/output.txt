@@ -1,3 +1,0 @@
-Created At: 2026-12-02T14:12:11+07:00
-Completed At: 2026-12-02T14:12:20+07:00
-Made 1 replacement in d:\CompleteBuild\GameCki\Assets\Scripts\Data\RarityConfigSO.cs starting at line 58 (+52/-0 lines).

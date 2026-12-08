@@ -1,3 +1,0 @@
-Created At: 2026-12-03T03:30:13+07:00
-Completed At: 2026-12-03T03:30:22+07:00
-Made 1 replacement in d:\CompleteBuild\GameCki\Assets\Scripts\Data\HeroUpgradeConfigSO.cs starting at line 21 (+2/-2 lines).

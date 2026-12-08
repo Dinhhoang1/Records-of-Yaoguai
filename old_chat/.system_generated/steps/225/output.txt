@@ -1,8 +1,0 @@
-Created At: 2026-12-01T23:42:38+07:00
-Completed At: 2026-12-01T23:42:42+07:00
-Command exited with code 1.
-
-Command output:
-Error: Invalid arguments for script:
-  --timeout expects Double but got ".
-  --dry-run expects Boolean but got [CLEAN]\);.

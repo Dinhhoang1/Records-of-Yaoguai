@@ -1,7 +1,0 @@
-Command exited with code 0.
-
-Command output:
-Scripts in Assets/Scripts: ['Assets/Scripts\\GlobalTapSound.cs']
-Missing script references: []
-315d5fa1 still in mainscreen.unity? False
-BottomTabManager still in mainscreen.unity? False

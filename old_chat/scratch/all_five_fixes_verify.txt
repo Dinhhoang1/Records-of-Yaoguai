@@ -1,4 +1,0 @@
-All4Equips: w=equip_weapon_1, a=equip_armor_1, b=equip_boots_1, acc=equip_acc_1, slotSize=(160.00, 160.00)
-CombatRewards: stam=100->95, playerLv=1->2, silver=48150->54650, gold=500->500, stones=20->23, litGoldStars=3
-MHoi1_Stars: barText='3/30', fill=0.10, stage1LitStars=3
-TOTAL_ISSUES=0

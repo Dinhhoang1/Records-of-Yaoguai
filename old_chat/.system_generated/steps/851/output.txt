@@ -1,7 +1,0 @@
-Command exited with code 0.
-
-Command output:
-Command	Success	Result	Parameters
-script	true	{"result":"OK: Applied non-data UI polish across sumscreen, UICombat, heroscreen, dogiamscreen, MHoi1, mainscreen, updatehero.","diagnostics":[],"compileMs":4213,"executeMs":14465,"assemblyName":"PipelineRunScript_ApplyNonDataUIPolish_01e0aeb9f2b84527ade58c9f75faa21c"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\ApplyNonDataUIPolish.cs","entry":"ApplyNonDataUIPolish.ApplyAll"}
-Command	Success	Result	Parameters
-editor.set_auto_tick	true	{"enabled":false,"intervalMs":16,"persisted":true}	{"enabled":"false"}

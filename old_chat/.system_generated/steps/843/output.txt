@@ -1,7 +1,0 @@
-Created At: 2026-12-02T02:00:37+07:00
-Completed At: 2026-12-02T02:00:42+07:00
-Command exited with code 0.
-
-Command output:
-Command	Description	Param Count	Parameters
-resolve	Resolve/refresh packages from the manifest (re-fetch and re-link). May trigger a recompile/domain reload — poll script recompile_status. Its outcome is recorded for package status.	0	

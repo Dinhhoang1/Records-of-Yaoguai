@@ -1,4 +1,0 @@
-HeroScreen: ownedCards=2, unownedCards=11
-UpdateHeroOpened: scene=updatehero, name='Hồ Yêu', lv='5/120', sprite=yeu2_0
-AfterLvUp: lv='6/120'
-TOTAL_ISSUES=0

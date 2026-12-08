@@ -1,9 +1,0 @@
-Created At: 2026-12-02T10:03:05+07:00
-Completed At: 2026-12-02T10:03:10+07:00
-Command exited with code 1.
-
-Command output:
-Error: ❌ Command 'console' failed:
-Error:    Pipeline server returned 400 Bad Request: Command Not Found. No command named 'console read' is available. Did you mean 'console get'?
-Error: ❌ Command 'editor' failed:
-Error:    Pipeline server returned 400 Bad Request: Command Not Found. No command named 'editor refresh' is available. Run 'unity command' to list the commands this instance exposes.

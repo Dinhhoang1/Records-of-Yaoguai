@@ -1,4 +1,0 @@
-Clips: normal='sfxcombat', rage='sfxcbrage', srcReady=True
-Playback: normalSfx=True, rageSfx=True, chargeGlowPhase=True, castClearedGlow=True
-SkipCleanup: combatSfxStopped=True
-TOTAL_ISSUES=0

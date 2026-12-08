@@ -1,4 +1,0 @@
-InitialLv1: pillCost=10, lvSilver=0, lvBtnInteractable=True, silver=0
-AtLv10: level=10, pillsSpent=270, btReqLv=10, stoneCost=5, btSilver=0, btBtnInteractable=True, silver=0
-AfterBreakthrough: btTier=1, stonesSpent=5, silver=0, lvBtnInteractable=True
-TOTAL_ISSUES=0

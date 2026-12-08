@@ -1,9 +1,0 @@
-Created At: 2026-12-03T10:14:12+07:00
-Completed At: 2026-12-03T10:14:21+07:00
-Command exited with code 0.
-
-Command output:
-Command	Success	Result	Parameters
-editor.playmode	true	null	
-Command	Success	Result	Parameters
-editor	true	{"status":"ready","compiling":false,"domainReloadInProgress":false,"codeLoadCount":2,"autoRefresh":"enabled","playMode":"stopped","runInBackground":false,"lastHeartbeat":"2026-12-03T03:14:21.0297054Z","projectPath":"D:\\CompleteBuild\\GameCki","unityVersion":"6000.3.13f1","role":"main","instanceName":"Main Editor"}	

@@ -1,4 +1,0 @@
-loadingscene: GlobalTap=False, ShouldPlayUiClickInCode=True
-mainscreen: GlobalTap=True, ShouldPlayInCode=False, amSfxTriggered=False
-updatehero: lvHasAudioSource=True, prevHasAudioSource=True, ShouldPlayInCode=False
-TOTAL_ISSUES=0

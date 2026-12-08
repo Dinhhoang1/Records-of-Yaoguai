@@ -1,3 +1,0 @@
-Created At: 2026-12-02T10:01:10+07:00
-Completed At: 2026-12-02T10:01:22+07:00
-Made 1 replacement in d:\CompleteBuild\GameCki\Assets\Scripts\Data\GameDatabase.cs starting at line 36 (+2/-0 lines).

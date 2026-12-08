@@ -1,7 +1,0 @@
-Created At: 2026-12-02T01:40:30+07:00
-Completed At: 2026-12-02T01:40:38+07:00
-Command exited with code 0.
-
-Command output:
-Command	Success	Result	Parameters
-script	true	{"result":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\details_report.txt","diagnostics":[],"compileMs":147,"executeMs":3125,"assemblyName":"PipelineRunScript_InspectRemainingDetails_36fab58f864f4e69a9ff715a9812a1f7"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\InspectRemainingDetails.cs","entry":"InspectRemainingDetails.Run"}

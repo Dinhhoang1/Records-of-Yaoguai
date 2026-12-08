@@ -1,3 +1,0 @@
-Created At: 2026-12-03T03:31:27+07:00
-Completed At: 2026-12-03T03:31:38+07:00
-Made 1 replacement in d:\CompleteBuild\GameCki\Assets\Scripts\UI\HeroScreenUI.cs starting at line 158 (+7/-0 lines).

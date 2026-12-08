@@ -1,3 +1,0 @@
-Created At: 2026-12-02T22:31:01+07:00
-Completed At: 2026-12-02T22:31:10+07:00
-Made 1 replacement in d:\CompleteBuild\GameCki\Assets\Scripts\UI\MainScreenUI.cs starting at line 29 (+6/-0 lines).

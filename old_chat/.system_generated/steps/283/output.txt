@@ -1,9 +1,0 @@
-Created At: 2026-12-01T23:50:07+07:00
-Completed At: 2026-12-01T23:50:12+07:00
-Command exited with code 0.
-
-Command output:
-Port	State	Project	Version	PID
-7801	ready	D:\CompleteBuild\GameCki	6000.3.13f1	2368
-Command	Success	Result	Parameters
-console	true	{"entries":[],"cursor":92,"session":"2a63a28ac3e44d2b8e75d46c4a578537","returned":0,"dropped":false,"reset":false,"counts":{"error":0,"warn":0,"log":92},"groundTruth":{"sampledUtc":"2026-12-01T16:50:11.753247Z","ageMs":157,"compilationFailed":false,"compiling":false,"consoleErrors":0,"consoleWarnings":0,"consoleLogs":5,"seeded":true}}	

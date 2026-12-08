@@ -1,9 +1,0 @@
-Created At: 2026-12-01T23:54:00+07:00
-Completed At: 2026-12-01T23:54:08+07:00
-Command exited with code 1.
-
-Command output:
-Command	Success	Result	Parameters
-editor	true	{"enabled":true,"intervalMs":16,"persisted":true}	{"enabled":"true"}
-Error: Invalid arguments for script:
-  --timeout expects Double but got \_CLEAN\);.

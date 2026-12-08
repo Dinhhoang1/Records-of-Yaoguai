@@ -1,3 +1,0 @@
-Created At: 2026-12-02T00:08:04+07:00
-Completed At: 2026-12-02T00:08:08+07:00
-Made 1 replacement in d:\CompleteBuild\GameCki\Assets\Scripts\UI\BottomTabManager.cs starting at line 155 (+2/-20 lines).

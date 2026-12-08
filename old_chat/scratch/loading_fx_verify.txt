@@ -1,5 +1,0 @@
-BgColor: r=[1.000..1.000] (unchanged bright)
-UpperLamp: glow.a=[0.080..0.860], dim.a=[0.046..0.634]
-Clouds: uvStart=0.8626, uvEnd=0.7429, uvDelta=0.1197
-Captures: dimGlowA=0.129, brightGlowA=0.836
-TOTAL_ISSUES=0

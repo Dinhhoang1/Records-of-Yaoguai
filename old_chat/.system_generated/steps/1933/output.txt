@@ -1,9 +1,0 @@
-Command exited with code 0.
-
-Command output:
-Command	Success	Result	Parameters
-editor	true	{"enabled":true,"intervalMs":16,"persisted":true}	{"enabled":"true"}
-Command	Success	Result	Parameters
-editor	true	{"enabled":false,"intervalMs":16,"persisted":true}	{"enabled":"false"}
-Command	Success	Result	Parameters
-console	true	{"entries":[],"cursor":234,"session":"142d62d2f2534e10a75f653b35790213","returned":0,"dropped":false,"reset":false,"counts":{"error":13,"warn":2,"log":219},"groundTruth":{"sampledUtc":"2026-12-02T07:23:06.9689546Z","ageMs":233,"compilationFailed":true,"compiling":false,"consoleErrors":1,"consoleWarnings":0,"consoleLogs":0,"seeded":true}}	

@@ -1,6 +1,0 @@
-mainscreen: barSize=(1080.00, 262.40), overflowIcons=0
-phubanscreen: barSize=(1080.00, 262.40), overflowIcons=0
-bagscreen: barSize=(1080.00, 262.40), overflowIcons=0
-heroscreen: barSize=(1080.00, 262.40), overflowIcons=0
-sumscreen: barSize=(1080.00, 262.40), overflowIcons=0
-TOTAL_ISSUES=0

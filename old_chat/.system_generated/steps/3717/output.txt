@@ -1,9 +1,0 @@
-Created At: 2026-12-03T03:17:42+07:00
-Completed At: 2026-12-03T03:17:47+07:00
-Command exited with code 0.
-
-Command output:
-Command	Success	Result	Parameters
-editor	true	{"status":"ready","compiling":false,"domainReloadInProgress":false,"codeLoadCount":31,"autoRefresh":"enabled","playMode":"stopped","runInBackground":false,"lastHeartbeat":"2026-12-02T20:17:45.6657308Z","projectPath":"D:\\CompleteBuild\\GameCki","unityVersion":"6000.3.13f1","role":"main","instanceName":"Main Editor"}	
-Command	Success	Result	Parameters
-console	true	{"entries":[],"cursor":154,"session":"2910491a648e41bdad50a81219f69c25","returned":0,"dropped":false,"reset":false,"counts":{"error":0,"warn":0,"log":154},"groundTruth":{"sampledUtc":"2026-12-02T20:17:47.198209Z","ageMs":18,"compilationFailed":false,"compiling":false,"consoleErrors":0,"consoleWarnings":0,"consoleLogs":5,"seeded":true}}	

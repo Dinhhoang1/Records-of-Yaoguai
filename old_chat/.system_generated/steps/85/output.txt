@@ -1,9 +1,0 @@
-Created At: 2026-12-01T22:55:46+07:00
-Completed At: 2026-12-01T22:55:52+07:00
-Command exited with code 1.
-
-Command output:
-Command	Success	Result	Parameters
-console	true	{"entries":[],"cursor":7,"session":"2a63a28ac3e44d2b8e75d46c4a578537","returned":0,"dropped":false,"reset":false,"counts":{"error":0,"warn":0,"log":7},"groundTruth":{"sampledUtc":"2026-12-01T15:55:48.6981836Z","ageMs":41,"compilationFailed":false,"compiling":false,"consoleErrors":0,"consoleWarnings":0,"consoleLogs":7,"seeded":true}}	
-Error: Invalid arguments for script:
-  --timeout expects Double but got dirty={s.isDirty};.

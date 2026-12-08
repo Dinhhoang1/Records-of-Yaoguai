@@ -1,3 +1,0 @@
-Created At: 2026-12-03T10:14:12+07:00
-Completed At: 2026-12-03T10:14:14+07:00
-Made 1 replacement in d:\CompleteBuild\GameCki\Assets\Scripts\UI\DoGiamUI.cs starting at line 207 (+82/-81 lines).

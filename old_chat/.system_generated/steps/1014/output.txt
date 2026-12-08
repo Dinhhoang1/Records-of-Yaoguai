@@ -1,3 +1,0 @@
-Created At: 2026-12-02T08:39:36+07:00
-Completed At: 2026-12-02T08:39:43+07:00
-Made 1 replacement in d:\CompleteBuild\GameCki\Assets\Scenes\mainscreen.unity starting at line 5189 (+1/-1 lines).

@@ -1,3 +1,0 @@
-Created At: 2026-12-02T14:13:19+07:00
-Completed At: 2026-12-02T14:13:28+07:00
-Made 1 replacement in d:\CompleteBuild\GameCki\Assets\Scripts\Battle\BattleSimulation.cs starting at line 358 (+14/-6 lines).

@@ -1,3 +1,0 @@
-Created At: 2026-12-03T03:03:48+07:00
-Completed At: 2026-12-03T03:04:05+07:00
-Made 1 replacement in d:\CompleteBuild\GameCki\Assets\Scripts\UI\FormationUI.cs starting at line 461 (+2/-1 lines).

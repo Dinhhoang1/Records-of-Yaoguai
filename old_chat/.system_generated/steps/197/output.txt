@@ -1,3 +1,0 @@
-Created At: 2026-12-01T23:07:45+07:00
-Completed At: 2026-12-01T23:07:48+07:00
-Made 1 replacement in d:\CompleteBuild\GameCki\Assets\Scripts\UI\LoadingManager.cs starting at line 31 (+2/-28 lines).

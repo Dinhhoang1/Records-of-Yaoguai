@@ -1,6 +1,0 @@
-Created At: 2026-12-03T01:31:47+07:00
-Completed At: 2026-12-03T01:31:50+07:00
-Command exited with code 1.
-
-Command output:
-Error: The --wait option isn't supported on Windows yet.

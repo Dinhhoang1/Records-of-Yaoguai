@@ -1,9 +1,0 @@
-Created At: 2026-12-02T10:34:17+07:00
-Completed At: 2026-12-02T10:34:23+07:00
-Command exited with code 0.
-
-Command output:
-Command	Success	Result	Parameters
-script	true	{"result":"c0WorldX=[-1.09,-0.49] c0WorldY=[-0.53,0.07] eqBtnWorldX=[-1.92,-1.09] eqBtnWorldY=[-1.45,-0.62] c0ImgEn=True c0Col=RGBA(1.000, 1.000, 1.000, 1.000) z=90.00 eqZ=90.00","diagnostics":[],"compileMs":59,"executeMs":2,"assemblyName":"PipelineRunScript_AddUpdateHeroSkillSlots_8b12d8c7dd0e437aa2d0e0fc7e249ae5"}	{"file":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\AddUpdateHeroSkillSlots.cs","entry":"AddUpdateHeroSkillSlots.DebugInspect"}
-Command	Success	Result	Parameters
-capture.game_view	true	{"width":1280,"height":720,"encoding":"png","bytes":428385,"source":"camera:Main Camera","savedPath":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\updatehero_cam.png"}	{"source":"camera","output-path":"C:\\Users\\dinhhoang\\.gemini\\antigravity\\brain\\434a7dc4-4dc0-4e35-b4d8-9db3d10c5c2a\\scratch\\updatehero_cam.png"}

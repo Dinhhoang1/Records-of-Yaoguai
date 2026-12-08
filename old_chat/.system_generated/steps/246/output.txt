@@ -1,9 +1,0 @@
-Command exited with code 0.
-
-Command output:
-Command	Success	Result	Parameters
-script	true	{"status":"compiling"}	
-Port	State	Project	Version	PID
-7801	ready	D:\CompleteBuild\GameCki	6000.3.13f1	2368
-Command	Success	Result	Parameters
-script	true	{"status":"compiling","failed":false,"errors":[],"compilationFailed":false}	

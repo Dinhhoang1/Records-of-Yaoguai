@@ -1,9 +1,0 @@
-Created At: 2026-12-03T03:20:01+07:00
-Completed At: 2026-12-03T03:20:06+07:00
-Command exited with code 1.
-
-Command output:
-Error: ❌ Command 'script' failed:
-Error:    Pipeline server returned 400 Bad Request: Command Execution Failed. Code compilation failed:
-  line 85, col 21: error CS1061: 'DoGiamUI' does not contain a definition for 'RefreshGrid' and no accessible extension method 'RefreshGrid' accepting a first argument of type 'DoGiamUI' could be found (are you missing a using directive or an assembly reference?)
-  line 159, col 86: error CS1503: Argument 1: cannot convert from 'UnityEngine.FindObjectsInactive' to 'UnityEngine.FindObjectsSortMode'

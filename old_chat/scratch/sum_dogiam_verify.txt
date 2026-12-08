@@ -1,7 +1,0 @@
-SumInit: x1='1/1', x10='10/10'
-SumX1: tickets=9, resultCards=1, x1='1/1', x10='<color=#FF4444>9</color>/10'
-SumX10GoldFallback: tickets=9, gold=1200, resultCards=10
-SumZeroTickets: x1='<color=#FF4444>0</color>/1', x10='<color=#FF4444>0</color>/10'
-DoGiamGrid: total=13, yeuho='Kích hoạt +100 KNB', quancu='Chưa nhận'
-DoGiamActivate: gold=500->600, yeuhoAfter='Đã kích hoạt', reActivateBlocked=True
-TOTAL_ISSUES=0

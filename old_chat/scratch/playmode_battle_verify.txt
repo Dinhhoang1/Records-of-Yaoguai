@@ -1,7 +1,0 @@
-Part2_LvUp: ok=True, lv=2, maxLv=120, pills=100->90, silver=50000->49500
-Part2_BT_BlockedAtLv2=True
-Part2_NoSilverBlocked=True
-Part2_BT0To1: ok=True, tier=1, reqLv=10, stones=20->15, silver=18000
-UICombat_Slots: player=6, enemy=6, activeRound='Hiệp 1/20'
-UICombat_Result: popupActive=True, won=True, stars=3, rewardSlots=3
-TOTAL_ISSUES=0

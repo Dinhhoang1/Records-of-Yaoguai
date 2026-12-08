@@ -1,3 +1,0 @@
-Created At: 2026-12-02T01:59:07+07:00
-Completed At: 2026-12-02T01:59:08+07:00
-Made 1 replacement in d:\CompleteBuild\GameCki\Assets\Scripts\UI\StageSelectManager.cs starting at line 18 (+7/-0 lines).

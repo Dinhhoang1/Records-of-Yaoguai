@@ -1,9 +1,0 @@
-Command exited with code 1.
-
-Command output:
-Error: ❌ Command 'editor' failed:
-Error:    Pipeline server returned 504 Gateway Timeout: Request Timed Out. 'editor status' did not complete within its 30 s timeout. It may still be running and its effects may still land. Pass a larger --timeout (seconds).
-Error: ❌ Command 'editor.playmode' failed:
-Error:    Pipeline command 'editor.playmode' timed out after 30000ms
-Error: ❌ Command 'editor' failed:
-Error:    Pipeline command 'editor' timed out after 30000ms

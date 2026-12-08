@@ -1,7 +1,0 @@
-Created At: 2026-12-03T02:09:36+07:00
-Completed At: 2026-12-03T02:09:39+07:00
-Command exited with code 0.
-
-Command output:
-Saved D:/CompleteBuild/GameCki/Assets/AssetChuan/longchau.png: sub=(282x282)
-Saved D:/CompleteBuild/GameCki/Assets/AssetChuan/hondang.png: sub=(269x280)

@@ -1,7 +1,0 @@
-Created At: 2026-12-02T10:08:42+07:00
-Completed At: 2026-12-02T10:08:45+07:00
-Command exited with code 0.
-
-Command output:
-Command	Success	Result	Parameters
-console	true	{"entries":[{"seq":56,"timestampUtc":"2026-12-02T03:08:12.9436781Z","level":"error","logType":"Error","message":"Assets\\Scripts\\Battle\\BattleSimulation.cs(878,40): error CS1061: 'PlayerDataManager' does not contain a definition for 'AddPlayerExp' and no accessible extension method 'AddPlayerExp' accepting a first argument of type 'PlayerDataManager' could be found (are you missing a using directive or an assembly reference?)","stackTrace":"","seeded":false}],"cursor":56,"session":"142d62d2f2534e10a75f653b35790213","returned":1,"dropped":false,"reset":false,"counts":{"error":6,"warn":1,"log":49},"groundTruth":{"sampledUtc":"2026-12-02T03:08:44.9664425Z","ageMs":62,"compilationFailed":true,"compiling":false,"consoleErrors":1,"consoleWarnings":0,"consoleLogs":0,"seeded":true}}	{"since":"55"}

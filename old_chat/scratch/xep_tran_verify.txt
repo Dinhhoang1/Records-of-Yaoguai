@@ -1,5 +1,0 @@
-OpenXepTran: activeOwnedInStorage=5
-AfterDeploy3: slot0=True, slot1=True, slot2=True, cp=8019
-AfterRemoveSlot2: slot1Empty=True, cp=6436
-CombatActivePlayers=2
-TOTAL_ISSUES=0

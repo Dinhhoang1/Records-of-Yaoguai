@@ -1,4 +1,0 @@
-FreshSaveVisibleStages=1
-AfterClear1VisibleStages=2
-AfterClear4VisibleStages=5
-TOTAL_ISSUES=0

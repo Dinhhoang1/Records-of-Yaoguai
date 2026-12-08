@@ -1,8 +1,0 @@
-Created At: 2026-12-01T23:54:41+07:00
-Completed At: 2026-12-01T23:54:47+07:00
-Command exited with code 0.
-
-Command output:
-Command	Success	Result	Parameters
-script	true	Assets/Scenes/loadingscene.unity	{"code":"return UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene().path;"}
-background mainscreen.jpg: (768, 1376)

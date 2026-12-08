@@ -1,7 +1,0 @@
-Created At: 2026-12-02T01:39:06+07:00
-Completed At: 2026-12-02T01:39:11+07:00
-Command exited with code 1.
-
-Command output:
-Error: ❌ Command 'script' failed:
-Error:    Pipeline server returned 400 Bad Request: Not Found. No static method 'Inspect' on type 'CaptureThreeScreens'.
