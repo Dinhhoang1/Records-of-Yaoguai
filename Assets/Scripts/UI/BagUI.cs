@@ -195,7 +195,7 @@ public class BagUI : MonoBehaviour
         var rowRt = rowGo.GetComponent<RectTransform>();
         if (rowRt != null)
         {
-            rowRt.sizeDelta = new Vector2(rowRt.sizeDelta.x, 164f);
+            rowRt.sizeDelta = new Vector2(rowRt.sizeDelta.x, 184f);
         }
 
         // ItemSlot -> Frame (khungqua), Icon, Quantity
@@ -232,10 +232,10 @@ public class BagUI : MonoBehaviour
                 qtyTmp.text = wornOnly
                     ? "Đang mặc"
                     : (inv.quantity > 0 ? PlayerData.FormatCompactNumber(inv.quantity) : "0");
-                qtyTmp.fontSize = wornOnly ? 22f : 30f;
+                qtyTmp.fontSize = wornOnly ? 26f : 36f;
                 qtyTmp.enableAutoSizing = true;
-                qtyTmp.fontSizeMin = 14f;
-                qtyTmp.fontSizeMax = wornOnly ? 22f : 32f;
+                qtyTmp.fontSizeMin = 16f;
+                qtyTmp.fontSizeMax = wornOnly ? 26f : 36f;
                 qtyTmp.fontStyle = FontStyles.Bold;
                 qtyTmp.color = wornOnly
                     ? new Color(1f, 0.85f, 0.35f, 1f)
@@ -249,23 +249,31 @@ public class BagUI : MonoBehaviour
         Transform infoTf = rowGo.transform.Find("InfoGr");
         if (infoTf != null)
         {
+            var infoRt = infoTf.GetComponent<RectTransform>();
+            if (infoRt != null)
+            {
+                infoRt.anchoredPosition = new Vector2(-6f, 0f);
+                infoRt.sizeDelta = new Vector2(-336f, -24f);
+            }
+
             var nameTmp = infoTf.Find("NameText")?.GetComponent<TextMeshProUGUI>();
             if (nameTmp != null)
             {
                 var rt = nameTmp.rectTransform;
-                rt.anchorMin = new Vector2(0f, 0.56f);
+                rt.anchorMin = new Vector2(0f, 0.58f);
                 rt.anchorMax = new Vector2(1f, 1f);
                 rt.offsetMin = Vector2.zero;
                 rt.offsetMax = Vector2.zero;
 
                 nameTmp.text = meta != null ? meta.itemName : inv.itemId;
-                nameTmp.fontSize = 30f;
+                nameTmp.fontSize = 38f;
                 nameTmp.enableAutoSizing = true;
-                nameTmp.fontSizeMin = 20f;
-                nameTmp.fontSizeMax = 32f;
+                nameTmp.fontSizeMin = 26f;
+                nameTmp.fontSizeMax = 40f;
                 nameTmp.fontStyle = FontStyles.Bold;
                 nameTmp.alignment = TextAlignmentOptions.Left;
-                nameTmp.color = new Color(0.24f, 0.13f, 0.04f, 1f);
+                nameTmp.color = GetItemTitleColor(meta);
+                nameTmp.outlineWidth = 0f;
             }
 
             var descTmp = infoTf.Find("DescText")?.GetComponent<TextMeshProUGUI>();
@@ -273,18 +281,19 @@ public class BagUI : MonoBehaviour
             {
                 var rt = descTmp.rectTransform;
                 rt.anchorMin = new Vector2(0f, 0f);
-                rt.anchorMax = new Vector2(1f, 0.54f);
+                rt.anchorMax = new Vector2(1f, 0.56f);
                 rt.offsetMin = Vector2.zero;
                 rt.offsetMax = Vector2.zero;
 
                 descTmp.text = BuildItemDescription(inv, meta);
                 descTmp.richText = true;
-                descTmp.fontSize = 23f;
+                descTmp.fontSize = 28f;
                 descTmp.enableAutoSizing = true;
-                descTmp.fontSizeMin = 17f;
-                descTmp.fontSizeMax = 24f;
+                descTmp.fontSizeMin = 20f;
+                descTmp.fontSizeMax = 29f;
                 descTmp.alignment = TextAlignmentOptions.TopLeft;
-                descTmp.color = new Color(0.36f, 0.25f, 0.15f, 1f);
+                descTmp.color = new Color(0.28f, 0.25f, 0.22f, 1f);
+                descTmp.outlineWidth = 0f;
             }
         }
 
@@ -316,16 +325,21 @@ public class BagUI : MonoBehaviour
         }
 
         btnTf.gameObject.SetActive(true);
+        var btnRt = btnTf.GetComponent<RectTransform>();
+        if (btnRt != null)
+        {
+            btnRt.sizeDelta = new Vector2(150f, 68f);
+        }
         btn.onClick.RemoveAllListeners();
 
         if (btnTmp != null)
         {
             btnTmp.color = Color.white;
             btnTmp.fontStyle = FontStyles.Bold;
-            btnTmp.fontSize = 24f;
+            btnTmp.fontSize = 28f;
             btnTmp.enableAutoSizing = true;
-            btnTmp.fontSizeMin = 16f;
-            btnTmp.fontSizeMax = 24f;
+            btnTmp.fontSizeMin = 20f;
+            btnTmp.fontSizeMax = 30f;
             btnTmp.outlineWidth = 0.24f;
             btnTmp.outlineColor = Color.black;
         }
@@ -378,14 +392,26 @@ public class BagUI : MonoBehaviour
         }
     }
 
+    private static Color GetItemTitleColor(ItemDataSO meta)
+    {
+        if (meta == null) return new Color(0.16f, 0.14f, 0.12f, 1f);
+        return meta.rarity switch
+        {
+            HeroRarity.SSR or HeroRarity.UR => new Color(0.68f, 0.19f, 0.04f, 1f), // Đỏ cam đậm (SSR/UR)
+            HeroRarity.SR => new Color(0.42f, 0.14f, 0.62f, 1f),                   // Tím đậm (SR)
+            HeroRarity.R => new Color(0.10f, 0.34f, 0.62f, 1f),                    // Xanh lam đậm (R)
+            _ => new Color(0.18f, 0.13f, 0.09f, 1f)
+        };
+    }
+
     private static string BuildItemDescription(InventoryItemData inv, ItemDataSO meta)
     {
         if (meta != null && meta.category == ItemCategory.Equipment)
         {
             var owners = PlayerDataManager.EnsureInstance()?.GetEquippedHeroNames(inv.itemId);
             string ownerLine = owners != null && owners.Count > 0
-                ? $"<color=#A63A00><b>Đang mặc:</b> {string.Join(", ", owners)}</color>"
-                : "<color=#5A422B><i>Chưa tướng nào mặc</i></color>";
+                ? $"<color=#0E6B38><b>Đang mặc:</b> {string.Join(", ", owners)}</color>"
+                : "<color=#6E655B><i>Chưa tướng nào mặc</i></color>";
             string baseDesc = !string.IsNullOrEmpty(meta.description)
                 ? meta.description
                 : $"Số lượng trong túi: {inv.quantity}";
@@ -406,9 +432,10 @@ public class BagUI : MonoBehaviour
 
         var tmp = emptyLabelGo.GetComponent<TextMeshProUGUI>();
         tmp.text = "Túi đồ hiện chưa có vật phẩm nào.";
-        tmp.fontSize = 32f;
+        tmp.fontSize = 36f;
         tmp.alignment = TextAlignmentOptions.Center;
-        tmp.color = new Color(0.35f, 0.25f, 0.16f, 0.85f);
+        tmp.color = new Color(0.28f, 0.25f, 0.22f, 0.90f);
+        tmp.outlineWidth = 0f;
         spawnedRows.Add(emptyLabelGo);
     }
 

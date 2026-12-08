@@ -445,44 +445,8 @@ public class FormationUI : MonoBehaviour
         ClearSpawnedStorage();
         if (heroStorContainer == null) return;
 
-        var ownedList = new List<OwnedHeroData>();
-        if (pdm.Data.ownedHeroes != null)
-        {
-            for (int i = 0; i < pdm.Data.ownedHeroes.Count; i++)
-            {
-                var oh = pdm.Data.ownedHeroes[i];
-                if (oh != null && db.GetHero(oh.heroId) != null)
-                {
-                    ownedList.Add(oh);
-                }
-            }
-        }
-
-        // Map instanceId -> deployed slot index (only unlocked slots)
-        var deployedSlotByInstance = new Dictionary<string, int>(StringComparer.Ordinal);
-        if (pdm.Data.formationSlots != null)
-        {
-            for (int s = 0; s < pdm.Data.formationSlots.Length; s++)
-            {
-                if (!pdm.Data.IsFormationSlotUnlocked(s)) continue;
-                string id = pdm.Data.formationSlots[s];
-                if (!string.IsNullOrEmpty(id))
-                {
-                    deployedSlotByInstance[id] = s;
-                }
-            }
-        }
-
-        ownedList.Sort((a, b) =>
-        {
-            var ha = db.GetHero(a.heroId);
-            var hb = db.GetHero(b.heroId);
-            int rCmp = hb.rarity.CompareTo(ha.rarity);
-            if (rCmp != 0) return rCmp;
-            int lvCmp = b.level.CompareTo(a.level);
-            if (lvCmp != 0) return lvCmp;
-            return string.Compare(ha.heroName, hb.heroName, StringComparison.Ordinal);
-        });
+        var deployedSlotByInstance = HeroCardStarOverlay.BuildDeployedSlotLookup(pdm.Data);
+        var ownedList = HeroCardStarOverlay.BuildSortedOwnedHeroes(pdm.Data, db, deployedSlotByInstance);
 
         for (int i = 0; i < ownedList.Count; i++)
         {
@@ -561,33 +525,14 @@ public class FormationUI : MonoBehaviour
         infoTmp.raycastTarget = false;
 
         // Deployed badge if currently placed in a formation slot
-        if (deployedSlot >= 0)
-        {
-            var depGo = new GameObject("DeployedTag", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image));
-            var depRt = depGo.GetComponent<RectTransform>();
-            depRt.SetParent(cardGo.transform, false);
-            depRt.anchorMin = new Vector2(0.06f, 0.78f);
-            depRt.anchorMax = new Vector2(0.68f, 0.96f);
-            depRt.offsetMin = Vector2.zero;
-            depRt.offsetMax = Vector2.zero;
-            depGo.GetComponent<Image>().color = new Color(0.10f, 0.62f, 0.34f, 0.95f);
-
-            var depTxtGo = new GameObject("Text", typeof(RectTransform), typeof(TextMeshProUGUI));
-            var depTxtRt = depTxtGo.GetComponent<RectTransform>();
-            depTxtRt.SetParent(depRt, false);
-            depTxtRt.anchorMin = Vector2.zero;
-            depTxtRt.anchorMax = Vector2.one;
-            depTxtRt.offsetMin = Vector2.zero;
-            depTxtRt.offsetMax = Vector2.zero;
-            var depTmp = depTxtGo.GetComponent<TextMeshProUGUI>();
-            if (cachedFont != null) depTmp.font = cachedFont;
-            depTmp.text = $"Ô {deployedSlot + 1}";
-            depTmp.fontSize = 18f;
-            depTmp.fontStyle = FontStyles.Bold;
-            depTmp.alignment = TextAlignmentOptions.Center;
-            depTmp.color = Color.white;
-            depTmp.raycastTarget = false;
-        }
+        TMP_FontAsset depFont = cachedFont != null ? cachedFont : db.uiFont;
+        HeroCardStarOverlay.ApplyDeployedBadge(
+            cardGo.transform,
+            deployedSlot >= 0,
+            depFont,
+            deployedSlot >= 0 ? $"Xuất trận · Ô {deployedSlot + 1}" : "Xuất trận",
+            new Vector2(0.06f, 0.78f),
+            new Vector2(0.84f, 0.96f));
 
         var btn = cardGo.GetComponent<Button>() ?? cardGo.AddComponent<Button>();
         btn.onClick.RemoveAllListeners();

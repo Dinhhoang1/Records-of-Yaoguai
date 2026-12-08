@@ -110,23 +110,23 @@ public class HeroScreenUI : MonoBehaviour
             return;
         }
 
-        var ownedList = pdm.Data.ownedHeroes ?? new List<OwnedHeroData>();
+        var deployedSlotByInstance = HeroCardStarOverlay.BuildDeployedSlotLookup(pdm.Data);
+        var ownedList = HeroCardStarOverlay.BuildSortedOwnedHeroes(pdm.Data, db, deployedSlotByInstance);
         var ownedHeroIds = new HashSet<string>();
 
-        // 1. Owned heroes -> clickable cards leading to updatehero with exact hero selected
+        // 1. Owned heroes -> deployed heroes appear first with "Xuất trận" badge
         int ownedShown = 0;
         for (int i = 0; i < ownedList.Count; i++)
         {
             var owned = ownedList[i];
-            if (owned == null || string.IsNullOrEmpty(owned.heroId)) continue;
-
             var heroSo = db.GetHero(owned.heroId);
             if (heroSo == null) continue;
 
             ownedHeroIds.Add(heroSo.heroId);
             if (factionFilterBar != null && !factionFilterBar.Matches(heroSo)) continue;
 
-            SpawnCard(ownedGrid, heroSo, owned, isOwned: true);
+            bool isDeployed = !string.IsNullOrEmpty(owned.instanceId) && deployedSlotByInstance.ContainsKey(owned.instanceId);
+            SpawnCard(ownedGrid, heroSo, owned, isOwned: true, isDeployed: isDeployed);
             ownedShown++;
         }
 
@@ -157,7 +157,7 @@ public class HeroScreenUI : MonoBehaviour
         }
     }
 
-    private void SpawnCard(Transform parent, HeroDataSO heroSo, OwnedHeroData owned, bool isOwned)
+    private void SpawnCard(Transform parent, HeroDataSO heroSo, OwnedHeroData owned, bool isOwned, bool isDeployed = false)
     {
         if (parent == null || heroSo == null) return;
 
@@ -203,6 +203,17 @@ public class HeroScreenUI : MonoBehaviour
             isOwned && owned != null ? owned.starLevel : 0,
             isOwned,
             db != null ? db.litStarSprite : null);
+
+        TMP_FontAsset badgeFont = badgeText != null && badgeText.font != null
+            ? badgeText.font
+            : (db != null ? db.uiFont : null);
+        HeroCardStarOverlay.ApplyDeployedBadge(
+            cardGo.transform,
+            isOwned && isDeployed,
+            badgeFont,
+            "Xuất trận",
+            new Vector2(0.42f, 0.895f),
+            new Vector2(0.955f, 0.978f));
 
         var btn = cardGo.GetComponent<Button>() ?? cardGo.AddComponent<Button>();
         btn.onClick.RemoveAllListeners();

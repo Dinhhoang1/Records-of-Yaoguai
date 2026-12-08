@@ -67,6 +67,7 @@ public class PhuBanManager : MonoBehaviour
         currentFrontierChapter = initialVisibleUnlocked;
 
         SetupChapterNodes(initialVisibleUnlocked);
+        TrimScrollContentToActiveChapters();
         BuildAllDottedPaths(initialVisibleUnlocked);
         ScrollToChapterImmediate(initialVisibleUnlocked);
 
@@ -417,20 +418,93 @@ public class PhuBanManager : MonoBehaviour
         mapScrollRect.verticalNormalizedPosition = target;
     }
 
+    private void TrimScrollContentToActiveChapters()
+    {
+        if (mapScrollRect == null || mapScrollRect.content == null || chapters == null)
+        {
+            return;
+        }
+
+        // Stop scroll cleanly at Map 10 instead of over-stretching into empty space above hidden chapters 11..15.
+        mapScrollRect.movementType = UnityEngine.UI.ScrollRect.MovementType.Clamped;
+
+        RectTransform content = mapScrollRect.content;
+        RectTransform topChapterRoot = null;
+        for (int i = 0; i < chapters.Length; i++)
+        {
+            int chNum = chapters[i].chapterNumber > 0 ? chapters[i].chapterNumber : (i + 1);
+            if (chNum <= CampaignProgress.TotalChapters && chapters[i].root != null)
+            {
+                if (topChapterRoot == null || chapters[i].root.anchoredPosition.y > topChapterRoot.anchoredPosition.y)
+                {
+                    topChapterRoot = chapters[i].root;
+                }
+            }
+        }
+
+        if (topChapterRoot == null)
+        {
+            return;
+        }
+
+        Canvas.ForceUpdateCanvases();
+
+        Vector3 topEdgeWorld = topChapterRoot.TransformPoint(new Vector3(0f, topChapterRoot.rect.yMax, 0f));
+        Vector3 topEdgeInContent = content.InverseTransformPoint(topEdgeWorld);
+        float topPadding = 110f;
+        float distanceFromContentTop = content.rect.yMax - topEdgeInContent.y;
+        float trimTop = distanceFromContentTop - topPadding;
+
+        RectTransform viewport = mapScrollRect.viewport != null
+            ? mapScrollRect.viewport
+            : mapScrollRect.GetComponent<RectTransform>();
+        float minContentHeight = viewport != null ? viewport.rect.height + 20f : 0f;
+        float maxTrimAllowed = Mathf.Max(0f, content.sizeDelta.y - minContentHeight);
+        trimTop = Mathf.Clamp(trimTop, 0f, maxTrimAllowed);
+
+        if (trimTop <= 1f)
+        {
+            return;
+        }
+
+        content.sizeDelta = new Vector2(content.sizeDelta.x, content.sizeDelta.y - trimTop);
+        if (totalMapRoot != null && totalMapRoot != content)
+        {
+            // totalMapRoot stretches (anchor 0..1) inside content, so shrinking content height moves its center up by trimTop/2;
+            // adding trimTop * 0.5f shifts all chapters upward by the full trimTop relative to the content top.
+            totalMapRoot.anchoredPosition += new Vector2(0f, trimTop * 0.5f);
+        }
+
+        Canvas.ForceUpdateCanvases();
+    }
+
     private float ComputeTargetScrollNorm(int chapter)
     {
-        if (chapters == null || chapters.Length <= 1)
+        if (mapScrollRect == null || mapScrollRect.content == null || chapters == null || chapters.Length == 0)
         {
             return 0f;
         }
 
-        int idx = Mathf.Clamp(chapter - 1, 0, chapters.Length - 1);
-        float minY = chapters[0].root != null ? chapters[0].root.anchoredPosition.y : -1000f;
-        float maxY = chapters[chapters.Length - 1].root != null ? chapters[chapters.Length - 1].root.anchoredPosition.y : 1400f;
-        float curY = chapters[idx].root != null ? chapters[idx].root.anchoredPosition.y : minY;
+        int maxActiveIdx = Mathf.Clamp(CampaignProgress.TotalChapters - 1, 0, chapters.Length - 1);
+        int idx = Mathf.Clamp(chapter - 1, 0, maxActiveIdx);
+        RectTransform targetRoot = chapters[idx].root;
+        if (targetRoot == null)
+        {
+            return 0f;
+        }
 
-        // Bias slightly down so early chapters stay comfortably above the bottom bar
-        return Mathf.Clamp01((curY - minY) / Mathf.Max(1f, maxY - minY));
+        RectTransform content = mapScrollRect.content;
+        RectTransform viewport = mapScrollRect.viewport != null
+            ? mapScrollRect.viewport
+            : mapScrollRect.GetComponent<RectTransform>();
+        float viewH = viewport != null ? viewport.rect.height : 0f;
+        float contentH = content.rect.height;
+        float scrollable = Mathf.Max(1f, contentH - viewH);
+
+        Vector3 centerInContent = content.InverseTransformPoint(targetRoot.TransformPoint(targetRoot.rect.center));
+        float distFromTop = content.rect.yMax - centerInContent.y;
+        float desiredTopOffset = Mathf.Clamp(distFromTop - viewH * 0.5f, 0f, scrollable);
+        return Mathf.Clamp01(1f - (desiredTopOffset / scrollable));
     }
 
     public void OnChapterClicked(int chapterNumber)

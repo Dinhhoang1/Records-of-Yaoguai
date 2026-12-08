@@ -15,18 +15,11 @@ public class LoadingManager : MonoBehaviour
     [SerializeField] private TextMeshProUGUI loadingText;
     [SerializeField] private float simulatedLoadDuration = 2.0f;
 
-    [Header("Enter Game Button")]
-    [SerializeField] private UnityEngine.UI.Button enterGameButton;
-    [SerializeField] private CanvasGroup enterButtonCanvasGroup;
-
     [Header("Title & Transition")]
     [SerializeField] private RectTransform gameTitleRect;
     [SerializeField] private CanvasGroup fadeOverlay;
     [SerializeField] private string nextSceneName = "mainscreen";
     [SerializeField] private float fadeDuration = 0.35f;
-
-    [Header("Audio")]
-    [SerializeField] private AudioClip clickSound;
 
     private bool isTransitioning;
 
@@ -37,13 +30,6 @@ public class LoadingManager : MonoBehaviour
 
     private void Start()
     {
-        if (enterGameButton != null)
-        {
-            enterGameButton.gameObject.SetActive(false);
-            enterGameButton.onClick.RemoveAllListeners();
-            enterGameButton.onClick.AddListener(OnEnterGameClicked);
-        }
-
         if (loadingBarRoot != null)
         {
             loadingBarRoot.SetActive(true);
@@ -91,12 +77,11 @@ public class LoadingManager : MonoBehaviour
         UpdateProgressUI(1f);
         yield return new WaitForSecondsRealtime(0.15f);
 
-        if (loadingBarRoot != null)
+        if (!isTransitioning)
         {
-            loadingBarRoot.SetActive(false);
+            isTransitioning = true;
+            yield return StartCoroutine(TransitionToNextScene());
         }
-
-        ShowEnterButton();
     }
 
     private void UpdateProgressUI(float progress)
@@ -115,44 +100,6 @@ public class LoadingManager : MonoBehaviour
         }
     }
 
-    private void ShowEnterButton()
-    {
-        if (enterGameButton == null)
-        {
-            return;
-        }
-
-        enterGameButton.gameObject.SetActive(true);
-        enterGameButton.interactable = true;
-
-        if (enterButtonCanvasGroup != null)
-        {
-            enterButtonCanvasGroup.alpha = 0f;
-            StartCoroutine(FadeCanvasGroup(enterButtonCanvasGroup, 0f, 1f, 0.35f));
-        }
-    }
-
-    private void OnEnterGameClicked()
-    {
-        if (isTransitioning)
-        {
-            return;
-        }
-
-        isTransitioning = true;
-        if (enterGameButton != null)
-        {
-            enterGameButton.interactable = false;
-        }
-
-        if (AudioManager.Instance != null && clickSound != null)
-        {
-            AudioManager.Instance.PlayUiClick(clickSound);
-        }
-
-        StartCoroutine(TransitionToNextScene());
-    }
-
     private IEnumerator TransitionToNextScene()
     {
         if (fadeOverlay != null)
@@ -165,10 +112,6 @@ public class LoadingManager : MonoBehaviour
         {
             Debug.LogError($"[LoadingManager] Scene '{nextSceneName}' cannot be loaded. Check Build Settings.");
             isTransitioning = false;
-            if (enterGameButton != null)
-            {
-                enterGameButton.interactable = true;
-            }
             if (fadeOverlay != null)
             {
                 fadeOverlay.alpha = 0f;
